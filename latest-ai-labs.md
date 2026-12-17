@@ -1,42 +1,47 @@
-# 일간 피드 다이제스트 — AI Labs (2026-12-17)
+# 일간 피드 다이제스트 — AI Labs (2026-12-18)
 
 - **채널**: AI Labs (`ai-labs`)
-- **실행 일시**: 2026-12-17 06:03 KST
-- **대상 기간**: 2026-12-16 06:00:00 ~ 2026-12-17 06:00:00 KST
-- **총 수집 건수**: 8건 (OpenAI News 2건, Google DeepMind 2건, NVIDIA Developer 3건, Anthropic News 1건)
+- **실행 일시**: 2026-12-18 06:03 KST
+- **대상 기간**: 2026-12-17 06:00:00 ~ 2026-12-18 06:00:00 KST
+- **총 수집 건수**: 10건 (OpenAI News 2건, NVIDIA Blog 1건, NVIDIA Developer 5건, Anthropic News 1건, Anthropic Research 1건)
 
 ## OpenAI News (2건)
 
-- [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) — 2026-12-16 09:00 KST
-- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) — 2026-12-16 09:00 KST
+- [Global post-election report](https://openai.com/index/global-post-election-report) — 2026-12-18 02:00 KST
+- [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) — 2026-12-17 09:00 KST
 
-## Google DeepMind (2건)
+## NVIDIA Blog (1건)
 
-- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) — 2026-12-17 05:03 KST
-- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) — 2026-12-17 01:00 KST
+- [Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) — 2026-12-18 02:00 KST
 
-## NVIDIA Developer (3건)
+## NVIDIA Developer (5건)
 
-- [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/) — 2026-12-17 02:00 KST
-- [Streaming Market Data at Scale with NVIDIA Holoscan Finance](https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/) — 2026-12-17 02:00 KST
-- [Build Your Next AI Project Using Open Models on NVIDIA Jetson](https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/) — 2026-12-17 01:00 KST
+- [Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch](https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/) — 2026-12-18 03:00 KST
+- [Flexible Floating Point Precision and Analysis in CCCL](https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/) — 2026-12-18 02:39 KST
+- [Ground Agents in Business Context with NVIDIA Auto-Ontology](https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/) — 2026-12-18 02:00 KST
+- [Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX](https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/) — 2026-12-18 01:00 KST
+- [Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay](https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/) — 2026-12-18 01:00 KST
 
 ## Anthropic News (1건)
 
-- [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm) — 2026-12-16 09:00 KST
+- [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) — 2026-12-17 09:00 KST
 
-> **해당 기간 새 글 없음 (3개 소스)**: NVIDIA Blog, Anthropic Research, Anthropic Engineering
+## Anthropic Research (1건)
+
+- [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) — 2026-12-17 09:00 KST
+
+> **해당 기간 새 글 없음 (2개 소스)**: Google DeepMind, Anthropic Engineering
 
 ## 하루치 트렌드와 방향 요약 및 의견
 
 ### 핵심 흐름
 
-- **AI 보안 적용과 에이전트 배포 신뢰성 강화**: Gemini Titanium 기반 사이버 방어 고도화와 Brex의 Daybreak를 활용한 보안 리뷰 가속화 테스트처럼 보안 업무에 AI를 도입하는 한편, NVIDIA는 검증 가능한 OCI 패키지 스킬로 에이전트 아티팩트 배포 보안을 강화하고 있습니다.
-- **자연스러운 대화형 AI와 기업 활용 확장**: Gemini Live 1·Gemini Live Duplex 1로 자연스러운 대화 경험을 끌어올리는 움직임과 함께, Deutsche Telekom처럼 대화를 연결로 확장하려는 기업 적용 사례가 이어지고 있습니다.
-- **하드웨어 표준화 및 엣지·금융 인프라 최적화**: Anthropic과 Arm의 Model Hardware Standard 협력, NVIDIA Jetson 기반 오픈 모델 활용, Holoscan Finance의 대규모 시장 데이터 스트리밍 등 하드웨어와 특화 도메인 전반의 실행 기반이 넓어지고 있습니다.
+- **AI 에이전트의 시뮬레이션·비즈니스 맥락 확장**: NVIDIA를 중심으로 프론티어 AI 에이전트를 Omniverse 시뮬레이션에 적용하고, Auto-Ontology로 비즈니스 맥락을 연계하며, OpenShell·NeMo Relay로 지속형(durable) 에이전트를 제어·추적하는 흐름이 두드러졌습니다.
+- **모델 파인튜닝 및 연산·추론 효율화**: PyTorch 기반 Nemotron 3.5 Decision 파인튜닝, Torch-TensorRT-RTX를 활용한 RTX GPU 환경의 확산 모델 지연 시간 단축, CCCL의 유연한 부동소수점 정밀도 분석 등 실무 최적화 주제가 집중적으로 다뤄졌습니다.
+- **신규 연구 공개와 AI의 사회적·산업적 확산**: Anthropic이 'Claude Conjectures'를 공식 소개한 한편, OpenAI는 글로벌 선거 이후 보고서를 공개하고 PerfectTed 사례를 통해 구성원 전반으로 AI 활용을 넓히는 방향을 제시했습니다.
 
 ### 종합 의견 및 전망
 
-오늘 피드는 AI 업계의 초점이 **보안·검증, 자연스러운 대화 경험, 하드웨어 및 산업 특화 인프라**라는 실전 적용 단계로 이동하고 있음을 보여줍니다. 특히 사이버 방어·보안 리뷰부터 에이전트 배포 검증까지 보안 전반이 동시에 다뤄진 점은, 기업 환경에서 AI와 에이전트를 안전하게 운용하려는 요구가 커지고 있음을 시사합니다. 앞으로도 모델 개발사·하드웨어 기업·엔터프라이즈 간 협력을 중심으로, 각 도메인에 최적화된 안전한 AI 실행 표준을 선점하려는 경쟁이 본격화될 전망입니다.
+오늘 피드의 중심은 **에이전트의 실전 제어력과 인프라 효율화**입니다. 에이전트에 비즈니스 온톨로지 기반 맥락을 부여하고 시뮬레이션 환경에서 안정적으로 추적·제어하려는 시도가 구체화되고 있으며, 저지연 추론·정밀도 최적화 같은 하단 기술 투자도 병행되고 있습니다. 여기에 연구 성과 공개, 선거 관련 보고서, 기업 도입 사례가 더해지며 업계가 기술 고도화와 함께 **현장 적용성과 사회적 신뢰 확보**를 동시에 추구하는 방향성이 엿보입니다.
 
-_요약 생성: `agy`_
+_요약 생성: `agy (gemini-4-neon-high)`_

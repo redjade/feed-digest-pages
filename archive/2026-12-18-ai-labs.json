@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "digest_date": "2026-12-18",
+    "channel": "ai-labs",
+    "channel_name": "AI Labs",
+    "window_start": "2026-12-17T06:00:00+09:00",
+    "window_end": "2026-12-18T06:00:00+09:00",
+    "built_at": "2026-12-18T06:03:26+09:00",
+    "item_count": 10,
+    "source_counts": {
+      "openai_news": 2,
+      "deepmind_blog": 0,
+      "nvidia_blog": 1,
+      "nvidia_dev": 5,
+      "anthropic_news": 1,
+      "anthropic_research": 1,
+      "anthropic_engineering": 0
+    },
+    "source_names": {
+      "openai_news": "OpenAI News",
+      "deepmind_blog": "Google DeepMind",
+      "nvidia_blog": "NVIDIA Blog",
+      "nvidia_dev": "NVIDIA Developer",
+      "anthropic_news": "Anthropic News",
+      "anthropic_research": "Anthropic Research",
+      "anthropic_engineering": "Anthropic Engineering"
+    },
+    "warnings": []
+  },
+  "items": [
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126718",
+      "channel": "ai-labs",
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "published_at": "2026-12-18T03:00:00+09:00",
+      "published_ts": 1797530400
+    },
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126647",
+      "channel": "ai-labs",
+      "title": "Flexible Floating Point Precision and Analysis in CCCL",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+      "published_at": "2026-12-18T02:39:15+09:00",
+      "published_ts": 1797529155
+    },
+    {
+      "source": "nvidia_blog",
+      "source_name": "NVIDIA Blog",
+      "source_item_id": "https://blogs.nvidia.com/?p=98677",
+      "channel": "ai-labs",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "published_at": "2026-12-18T02:00:35+09:00",
+      "published_ts": 1797526835
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/global-post-election-report",
+      "channel": "ai-labs",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published_at": "2026-12-18T02:00:00+09:00",
+      "published_ts": 1797526800
+    },
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126512",
+      "channel": "ai-labs",
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "published_at": "2026-12-18T02:00:00+09:00",
+      "published_ts": 1797526800
+    },
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126691",
+      "channel": "ai-labs",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "published_at": "2026-12-18T01:00:00+09:00",
+      "published_ts": 1797523200
+    },
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126622",
+      "channel": "ai-labs",
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+      "published_at": "2026-12-18T01:00:00+09:00",
+      "published_ts": 1797523200
+    },
+    {
+      "source": "anthropic_research",
+      "source_name": "Anthropic Research",
+      "source_item_id": "https://www.anthropic.com/conjectures",
+      "channel": "ai-labs",
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "published_ts": 1797465600
+    },
+    {
+      "source": "anthropic_news",
+      "source_name": "Anthropic News",
+      "source_item_id": "https://www.anthropic.com/conjectures",
+      "channel": "ai-labs",
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "published_ts": 1797465600
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/business/customer-stories/perfectted",
+      "channel": "ai-labs",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "published_ts": 1797465600
+    }
+  ],
+  "summary": {
+    "status": "ok",
+    "provider": "agy",
+    "model": "gemini-4-neon-high",
+    "markdown": "### 핵심 흐름\n\n- **AI 에이전트의 시뮬레이션·비즈니스 맥락 확장**: NVIDIA를 중심으로 프론티어 AI 에이전트를 Omniverse 시뮬레이션에 적용하고, Auto-Ontology로 비즈니스 맥락을 연계하며, OpenShell·NeMo Relay로 지속형(durable) 에이전트를 제어·추적하는 흐름이 두드러졌습니다.\n- **모델 파인튜닝 및 연산·추론 효율화**: PyTorch 기반 Nemotron 3.5 Decision 파인튜닝, Torch-TensorRT-RTX를 활용한 RTX GPU 환경의 확산 모델 지연 시간 단축, CCCL의 유연한 부동소수점 정밀도 분석 등 실무 최적화 주제가 집중적으로 다뤄졌습니다.\n- **신규 연구 공개와 AI의 사회적·산업적 확산**: Anthropic이 'Claude Conjectures'를 공식 소개한 한편, OpenAI는 글로벌 선거 이후 보고서를 공개하고 PerfectTed 사례를 통해 구성원 전반으로 AI 활용을 넓히는 방향을 제시했습니다.\n\n### 종합 의견 및 전망\n\n오늘 피드의 중심은 **에이전트의 실전 제어력과 인프라 효율화**입니다. 에이전트에 비즈니스 온톨로지 기반 맥락을 부여하고 시뮬레이션 환경에서 안정적으로 추적·제어하려는 시도가 구체화되고 있으며, 저지연 추론·정밀도 최적화 같은 하단 기술 투자도 병행되고 있습니다. 여기에 연구 성과 공개, 선거 관련 보고서, 기업 도입 사례가 더해지며 업계가 기술 고도화와 함께 **현장 적용성과 사회적 신뢰 확보**를 동시에 추구하는 방향성이 엿보입니다.",
+    "error": "",
+    "auth_expired": false,
+    "summarized_at": "2026-12-18T06:03:53+09:00"
+  }
+}
