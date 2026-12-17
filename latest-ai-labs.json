@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "digest_date": "2026-12-17",
+    "channel": "ai-labs",
+    "channel_name": "AI Labs",
+    "window_start": "2026-12-16T06:00:00+09:00",
+    "window_end": "2026-12-17T06:00:00+09:00",
+    "built_at": "2026-12-17T06:03:27+09:00",
+    "item_count": 8,
+    "source_counts": {
+      "openai_news": 2,
+      "deepmind_blog": 2,
+      "nvidia_blog": 0,
+      "nvidia_dev": 3,
+      "anthropic_news": 1,
+      "anthropic_research": 0,
+      "anthropic_engineering": 0
+    },
+    "source_names": {
+      "openai_news": "OpenAI News",
+      "deepmind_blog": "Google DeepMind",
+      "nvidia_blog": "NVIDIA Blog",
+      "nvidia_dev": "NVIDIA Developer",
+      "anthropic_news": "Anthropic News",
+      "anthropic_research": "Anthropic Research",
+      "anthropic_engineering": "Anthropic Engineering"
+    },
+    "warnings": []
+  },
+  "items": [
+    {
+      "source": "deepmind_blog",
+      "source_name": "Google DeepMind",
+      "source_item_id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "channel": "ai-labs",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "published_at": "2026-12-17T05:03:38+09:00",
+      "published_ts": 1797451418
+    },
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126603",
+      "channel": "ai-labs",
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "published_at": "2026-12-17T02:00:00+09:00",
+      "published_ts": 1797440400
+    },
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126543",
+      "channel": "ai-labs",
+      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+      "published_at": "2026-12-17T02:00:00+09:00",
+      "published_ts": 1797440400
+    },
+    {
+      "source": "deepmind_blog",
+      "source_name": "Google DeepMind",
+      "source_item_id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "channel": "ai-labs",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "published_at": "2026-12-17T01:00:35+09:00",
+      "published_ts": 1797436835
+    },
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126466",
+      "channel": "ai-labs",
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "published_at": "2026-12-17T01:00:00+09:00",
+      "published_ts": 1797436800
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "channel": "ai-labs",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published_at": "2026-12-16T09:00:00+09:00",
+      "published_ts": 1797379200
+    },
+    {
+      "source": "anthropic_news",
+      "source_name": "Anthropic News",
+      "source_item_id": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "channel": "ai-labs",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published_at": "2026-12-16T09:00:00+09:00",
+      "published_ts": 1797379200
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "channel": "ai-labs",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published_at": "2026-12-16T09:00:00+09:00",
+      "published_ts": 1797379200
+    }
+  ],
+  "summary": {
+    "status": "ok",
+    "provider": "agy",
+    "model": "",
+    "markdown": "### 핵심 트렌드\n\n- **보안 영역의 양면적 확장**: Google DeepMind의 Gemini Titanium을 통한 최첨단 사이버 방어 강화와 OpenAI·Brex의 Daybreak 기반 보안 검토 가속화 테스트처럼, AI가 보안 업무에 적극 투입되고 있습니다. 동시에 NVIDIA는 검증 가능한 OCI 패키지 스킬을 통해 에이전트 아티팩트 배포 자체의 보안을 높이는 데 주목했습니다.\n- **자연스러운 대화 경험의 고도화**: Google DeepMind가 Gemini Live 1과 Gemini Live Duplex 1로 자연스러운 대화의 경계를 넓히는 한편, OpenAI는 Deutsche Telekom이 대화를 연결로 전환하는 사례를 공유하며 대화형 AI의 실전 적용을 부각했습니다.\n- **하드웨어 표준화 및 엣지·산업 특화**: Anthropic과 Arm의 모델 하드웨어 표준(Model Hardware Standard) 추진, NVIDIA Jetson에서의 오픈 모델 활용, 대규모 금융 시장 데이터 스트리밍(Holoscan Finance) 등 하드웨어와 산업별 인프라 최적화가 동시다발적으로 진행되고 있습니다.\n\n### 종합 의견 및 전망\n\n오늘의 흐름은 AI 생태계가 단순한 기능 시연을 넘어 **신뢰성(보안·검증)**, **자연스러운 대화**, **하드웨어·산업 맞춤형 인프라** 중심으로 성숙하고 있음을 보여줍니다. 향후에는 사이버 방어와 보안 검토 같은 고신뢰 영역의 AI 활용이 확대되는 동시에, 모델-하드웨어 표준과 안전한 에이전트 배포 체계처럼 운영 기반을 표준화하는 경쟁이 더욱 본격화될 것으로 보입니다.",
+    "error": "",
+    "auth_expired": false,
+    "summarized_at": "2026-12-17T06:03:59+09:00"
+  }
+}

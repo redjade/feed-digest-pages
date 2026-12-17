@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "digest_date": "2026-12-16",
+    "channel": "kr-dev",
+    "channel_name": "KR Dev & AI",
+    "window_start": "2026-12-15T06:00:00+09:00",
+    "window_end": "2026-12-16T06:00:00+09:00",
+    "built_at": "2026-12-16T15:03:30+09:00",
+    "item_count": 6,
+    "source_counts": {
+      "geeknews": 0,
+      "pytorchkr": 6
+    },
+    "source_names": {
+      "geeknews": "긱뉴스",
+      "pytorchkr": "파이토치 KR 읽을거리"
+    },
+    "warnings": [
+      "긱뉴스: 해당 기간 글이 피드/수집 이력에 남아 있지 않습니다 (가장 오래된 확인 글: 2026-12-16 07:47 KST)."
+    ]
+  },
+  "items": [
+    {
+      "source": "pytorchkr",
+      "source_name": "파이토치 KR 읽을거리",
+      "source_item_id": "discuss.pytorch.kr-topic-12869",
+      "channel": "kr-dev",
+      "title": "ACE Music V1 Flash: 8GB GPU에서도 재생보다 빠르게 완성곡을 만드는 로컬 음악 생성 모델 (단, 가중치는 별도 라이선스)",
+      "url": "https://discuss.pytorch.kr/t/ace-music-v1-flash-8gb-gpu/12869",
+      "published_at": "2026-12-15T20:00:22+09:00",
+      "published_ts": 1797332422
+    },
+    {
+      "source": "pytorchkr",
+      "source_name": "파이토치 KR 읽을거리",
+      "source_item_id": "discuss.pytorch.kr-topic-12854",
+      "channel": "kr-dev",
+      "title": "P-Accept: 내가 작성한 논문 초안을 전년도 채택 논문 10편과 블라인드로 비교하여 학회 채택 확률을 추정하는 도구",
+      "url": "https://discuss.pytorch.kr/t/p-accept-10/12854",
+      "published_at": "2026-12-15T15:30:44+09:00",
+      "published_ts": 1797316244
+    },
+    {
+      "source": "pytorchkr",
+      "source_name": "파이토치 KR 읽을거리",
+      "source_item_id": "discuss.pytorch.kr-topic-12855",
+      "channel": "kr-dev",
+      "title": "Pixel Agents: 여러 Claude Code 에이전트의 작업 상태를 픽셀 아트 사무실로 한눈에 보여주는 도구",
+      "url": "https://discuss.pytorch.kr/t/pixel-agents-claude-code/12855",
+      "published_at": "2026-12-15T11:30:26+09:00",
+      "published_ts": 1797301826
+    },
+    {
+      "source": "pytorchkr",
+      "source_name": "파이토치 KR 읽을거리",
+      "source_item_id": "discuss.pytorch.kr-topic-12865",
+      "channel": "kr-dev",
+      "title": "Google, 한국 포함 4개국에 Gemini 에이전트 무료 출시: 하나의 대화에서 백그라운드 작업과 선제 알림 (단, 한국은 전화와 결제 제외)",
+      "url": "https://discuss.pytorch.kr/t/google-4-gemini/12865",
+      "published_at": "2026-12-15T09:30:08+09:00",
+      "published_ts": 1797294608
+    },
+    {
+      "source": "pytorchkr",
+      "source_name": "파이토치 KR 읽을거리",
+      "source_item_id": "discuss.pytorch.kr-topic-12864",
+      "channel": "kr-dev",
+      "title": "DeepSeek, 병렬 도구 호출로 작업 시간을 줄이고 Computer Use를 지원하는 V4.1-Flash-1214 공개 (구조와 API 가격은 그대로)",
+      "url": "https://discuss.pytorch.kr/t/deepseek-computer-use-v4-1-flash-1214-api/12864",
+      "published_at": "2026-12-15T09:00:05+09:00",
+      "published_ts": 1797292805
+    },
+    {
+      "source": "pytorchkr",
+      "source_name": "파이토치 KR 읽을거리",
+      "source_item_id": "discuss.pytorch.kr-topic-12862",
+      "channel": "kr-dev",
+      "title": "OpenAI, 화면을 실시간 영상으로 보며 Mac을 조작하는 ChatGPT Skydive 출시 (Pro, Business 요금제 한정)",
+      "url": "https://discuss.pytorch.kr/t/openai-mac-chatgpt-skydive-pro-business/12862",
+      "published_at": "2026-12-15T08:30:53+09:00",
+      "published_ts": 1797291053
+    }
+  ],
+  "summary": {
+    "status": "ok",
+    "provider": "agy",
+    "model": "",
+    "markdown": "### 핵심 흐름\n\n- **실행형 에이전트와 Computer Use 경쟁 가속**: 실시간 영상으로 Mac을 조작하는 기능, Computer Use와 병렬 도구 호출을 지원해 작업 시간을 줄인 모델, 백그라운드 작업과 선제 알림을 제공하는 에이전트가 동시에 등장하며 AI가 직접 컴퓨터를 다루는 단계로 빠르게 이동하고 있습니다.\n- **접근성·수익화 전략의 분화**: 무료 출시하되 한국에서는 전화·결제 기능을 제외하거나, 유료 요금제(Pro·Business)로 한정하고, 기존 구조와 API 가격을 유지한 채 기능을 확장하는 등 보급 방식이 엇갈립니다.\n- **에이전트 관리와 연구 특화 도구의 세분화**: 여러 코딩 에이전트의 상태를 픽셀 아트 사무실로 시각화하거나, 전년도 채택 논문 10편과 블라인드 비교해 학회 채택 확률을 추정하는 등 구체적 워크플로를 겨냥한 도구가 돋보입니다.\n- **로컬 음악 생성의 고속화와 라이선스 조건**: 8GB GPU에서도 재생보다 빠르게 완성곡을 만드는 로컬 모델이 나오며 경량 환경의 실용성이 커졌지만, 가중치에 별도 라이선스를 두는 제약도 함께 나타납니다.\n\n### 종합 의견 및 전망\n\n하루 전체를 관통하는 축은 **화면을 직접 보고 백그라운드에서 움직이는 실행형 에이전트의 본격화**입니다. 주요 모델사들이 컴퓨터 조작과 작업 시간 단축에 집중하면서, 앞으로의 경쟁은 모델 자체를 넘어 병렬 실행 효율과 다중 에이전트 모니터링 경험으로 넓어질 전망입니다. 다만 국내 일부 기능 제외, 요금제 제한, 별도 가중치 라이선스 사례에서 보듯 실제 도입 단계에서는 **지역 제약과 과금·라이선스 조건**이 핵심 변수가 될 것입니다.",
+    "error": "",
+    "auth_expired": false,
+    "summarized_at": "2026-12-16T15:04:10+09:00"
+  }
+}

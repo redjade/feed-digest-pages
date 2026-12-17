@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "digest_date": "2026-12-16",
+    "channel": "ai-labs",
+    "channel_name": "AI Labs",
+    "window_start": "2026-12-15T06:00:00+09:00",
+    "window_end": "2026-12-16T06:00:00+09:00",
+    "built_at": "2026-12-16T15:03:30+09:00",
+    "item_count": 14,
+    "source_counts": {
+      "openai_news": 4,
+      "deepmind_blog": 3,
+      "nvidia_blog": 0,
+      "nvidia_dev": 2,
+      "anthropic_news": 2,
+      "anthropic_research": 3,
+      "anthropic_engineering": 0
+    },
+    "source_names": {
+      "openai_news": "OpenAI News",
+      "deepmind_blog": "Google DeepMind",
+      "nvidia_blog": "NVIDIA Blog",
+      "nvidia_dev": "NVIDIA Developer",
+      "anthropic_news": "Anthropic News",
+      "anthropic_research": "Anthropic Research",
+      "anthropic_engineering": "Anthropic Engineering"
+    },
+    "warnings": []
+  },
+  "items": [
+    {
+      "source": "deepmind_blog",
+      "source_name": "Google DeepMind",
+      "source_item_id": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "channel": "ai-labs",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "published_at": "2026-12-16T03:01:30+09:00",
+      "published_ts": 1797357690
+    },
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126498",
+      "channel": "ai-labs",
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+      "published_at": "2026-12-16T03:00:00+09:00",
+      "published_ts": 1797357600
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/dynamic-weird-machine-programming",
+      "channel": "ai-labs",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-16T03:00:00+09:00",
+      "published_ts": 1797357600
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/the-judgement-bubble",
+      "channel": "ai-labs",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published_at": "2026-12-16T03:00:00+09:00",
+      "published_ts": 1797357600
+    },
+    {
+      "source": "deepmind_blog",
+      "source_name": "Google DeepMind",
+      "source_item_id": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "channel": "ai-labs",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "published_at": "2026-12-16T02:53:30+09:00",
+      "published_ts": 1797357210
+    },
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126405",
+      "channel": "ai-labs",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "published_at": "2026-12-16T01:00:00+09:00",
+      "published_ts": 1797350400
+    },
+    {
+      "source": "deepmind_blog",
+      "source_name": "Google DeepMind",
+      "source_item_id": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "channel": "ai-labs",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "published_at": "2026-12-15T18:55:26+09:00",
+      "published_ts": 1797328526
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "channel": "ai-labs",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "published_at": "2026-12-15T17:00:00+09:00",
+      "published_ts": 1797321600
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/enterprise-ai-in-2027",
+      "channel": "ai-labs",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published_at": "2026-12-15T15:00:00+09:00",
+      "published_ts": 1797314400
+    },
+    {
+      "source": "anthropic_research",
+      "source_name": "Anthropic Research",
+      "source_item_id": "https://www.anthropic.com/institute/scaling-agents",
+      "channel": "ai-labs",
+      "title": "Evidence from scaling agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "published_ts": 1797292800
+    },
+    {
+      "source": "anthropic_research",
+      "source_name": "Anthropic Research",
+      "source_item_id": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "channel": "ai-labs",
+      "title": "Anthropic Economic Index data release: December 2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "published_ts": 1797292800
+    },
+    {
+      "source": "anthropic_research",
+      "source_name": "Anthropic Research",
+      "source_item_id": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "channel": "ai-labs",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "published_ts": 1797292800
+    },
+    {
+      "source": "anthropic_news",
+      "source_name": "Anthropic News",
+      "source_item_id": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "channel": "ai-labs",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "published_ts": 1797292800
+    },
+    {
+      "source": "anthropic_news",
+      "source_name": "Anthropic News",
+      "source_item_id": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "channel": "ai-labs",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "published_ts": 1797292800
+    }
+  ],
+  "summary": {
+    "status": "ok",
+    "provider": "agy",
+    "model": "",
+    "markdown": "### 핵심 흐름\n\n- **에이전트 의사결정 모델과 실무 적용 확대**: Google DeepMind의 `Gemini Decision 2`, NVIDIA의 `Nemotron 3.5 Decision` 등 의사결정 특화 모델이 나란히 공개되었습니다. Anthropic의 에이전트 확장 연구와 OpenAI가 소개한 Meesho의 저위험 PR 처리 사례까지 더해져, 에이전트의 실전 활용이 본격화하는 흐름입니다.\n- **AI 확산 속 경제적 영향과 기업 간 격차**: OpenAI는 AI 활용 가속화와 함께 벌어지는 기업 간 격차를 짚었고, Anthropic은 12월 Economic Index 데이터와 보고서를 공개하며 AI의 산업·경제적 파급력을 추적했습니다.\n- **악용 대응과 독립 평가 등 거버넌스 구체화**: Anthropic은 러시아-우크라이나 전쟁 관련 기만적 모병 작전에서의 Claude 악용을 차단한 사례를 밝히고, 프런티어 AI 기업 내 독립 평가자 도입 정책 원칙을 제시하며 안전·감독 논의를 구체화했습니다.\n- **과학·창작·그래픽 도메인 협업 고도화**: Google DeepMind는 `Gemini 4`를 통한 과학 연구 가속화와 공동 제작(co-production)으로 진화한 `Lyria 4`를, NVIDIA는 게임 개발자를 위한 DirectX Shader Model 6.10과 RTX Mega Geometry를 선보였습니다.\n\n### 종합 의견 및 전망\n\n오늘 피드는 AI 경쟁의 축이 단순 생성에서 **에이전트 의사결정과 실무 통합**, 그리고 전문 도메인 협업으로 이동하고 있음을 보여줍니다. 동시에 도입이 빨라질수록 기업 간 격차, 악용 차단, 독립 평가 같은 거버넌스 과제가 기술 발표와 나란히 부각되고 있습니다. 향후에는 모델 자체의 성능뿐 아니라 판단의 신뢰성, 검증 체계, 조직의 활용 역량이 핵심 차별화 요소가 될 전망입니다.",
+    "error": "",
+    "auth_expired": false,
+    "summarized_at": "2026-12-16T15:04:50+09:00"
+  }
+}
