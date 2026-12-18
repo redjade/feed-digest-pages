@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "digest_date": "2026-12-19",
+    "channel": "ai-labs",
+    "channel_name": "AI Labs",
+    "window_start": "2026-12-18T06:00:00+09:00",
+    "window_end": "2026-12-19T06:00:00+09:00",
+    "built_at": "2026-12-19T06:03:31+09:00",
+    "item_count": 5,
+    "source_counts": {
+      "openai_news": 4,
+      "deepmind_blog": 0,
+      "nvidia_blog": 0,
+      "nvidia_dev": 1,
+      "anthropic_news": 0,
+      "anthropic_research": 0,
+      "anthropic_engineering": 0
+    },
+    "source_names": {
+      "openai_news": "OpenAI News",
+      "deepmind_blog": "Google DeepMind",
+      "nvidia_blog": "NVIDIA Blog",
+      "nvidia_dev": "NVIDIA Developer",
+      "anthropic_news": "Anthropic News",
+      "anthropic_research": "Anthropic Research",
+      "anthropic_engineering": "Anthropic Engineering"
+    },
+    "warnings": []
+  },
+  "items": [
+    {
+      "source": "nvidia_dev",
+      "source_name": "NVIDIA Developer",
+      "source_item_id": "https://developer.nvidia.com/blog/?p=126653",
+      "channel": "ai-labs",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "published_at": "2026-12-19T02:00:00+09:00",
+      "published_ts": 1797613200
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/human-oversight-of-ai-research",
+      "channel": "ai-labs",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T20:30:00+09:00",
+      "published_ts": 1797593400
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/how-we-built-intelligent-ui",
+      "channel": "ai-labs",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_at": "2026-12-18T17:00:00+09:00",
+      "published_ts": 1797580800
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/introducing-gpt-live-1-2",
+      "channel": "ai-labs",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18T17:00:00+09:00",
+      "published_ts": 1797580800
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/market-beyond-your-means",
+      "channel": "ai-labs",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    }
+  ],
+  "summary": {
+    "status": "ok",
+    "provider": "agy",
+    "model": "gemini-4-neon-high",
+    "markdown": "### 핵심 트렌드\n\n- **실시간 멀티모달과 지능형 UI 확장**: 풀-듀플렉스(full-duplex) 비디오를 지원하는 GPT-Live-1.2 공개와 ChatGPT의 Intelligent UI 구축 사례가 함께 나오며, AI 사용자 경험이 실시간 영상 상호작용과 지능형 인터페이스로 넓어지는 흐름이 뚜렷합니다.\n- **에이전트 기반 연구의 인간 감독 측정**: 에이전트가 매개하는 AI 연구에서 인간이 통제 루프에 머무는 수준을 측정하려는 논의가 등장하며, 자율성 확대에 따른 감독·검증 체계가 핵심 과제로 부상하고 있습니다.\n- **모듈형·컨테이너 기반 추론 인프라**: 더욱 모듈화된 Dynamo를 통해 다양한 추론 엔진을 각자의 컨테이너에서 실행하려는 시도는, 특정 엔진에 종속되지 않는 유연한 서빙 환경의 중요성을 보여줍니다.\n- **비즈니스·마케팅 영역의 실용성 강조**: 기술 소식과 나란히 자원의 한계를 넘는 마케팅 관점의 메시지도 다뤄지며, AI의 실질적 사업 활용에 대한 관심이 이어지고 있습니다.\n\n### 종합 의견 및 전망\n\n오늘 피드는 하단의 모듈형 추론 인프라부터 에이전트 연구의 인간 감독, 상단의 실시간 비디오·Intelligent UI와 마케팅 활용까지 AI 스택 전반의 움직임을 압축적으로 보여줍니다. 향후에는 실시간 멀티모달과 에이전트 활용이 본격화될수록, 제품 경험의 혁신 못지않게 이를 뒷받침하는 유연한 추론 아키텍처와 신뢰할 수 있는 인간 감독 기준이 핵심 경쟁력이 될 전망입니다.",
+    "error": "",
+    "auth_expired": false,
+    "summarized_at": "2026-12-19T06:03:59+09:00"
+  }
+}

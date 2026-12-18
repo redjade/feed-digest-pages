@@ -1,47 +1,34 @@
-# 일간 피드 다이제스트 — AI Labs (2026-12-18)
+# 일간 피드 다이제스트 — AI Labs (2026-12-19)
 
 - **채널**: AI Labs (`ai-labs`)
-- **실행 일시**: 2026-12-18 06:03 KST
-- **대상 기간**: 2026-12-17 06:00:00 ~ 2026-12-18 06:00:00 KST
-- **총 수집 건수**: 10건 (OpenAI News 2건, NVIDIA Blog 1건, NVIDIA Developer 5건, Anthropic News 1건, Anthropic Research 1건)
+- **실행 일시**: 2026-12-19 06:03 KST
+- **대상 기간**: 2026-12-18 06:00:00 ~ 2026-12-19 06:00:00 KST
+- **총 수집 건수**: 5건 (OpenAI News 4건, NVIDIA Developer 1건)
 
-## OpenAI News (2건)
+## OpenAI News (4건)
 
-- [Global post-election report](https://openai.com/index/global-post-election-report) — 2026-12-18 02:00 KST
-- [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) — 2026-12-17 09:00 KST
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — 2026-12-18 20:30 KST
+- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) — 2026-12-18 17:00 KST
+- [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) — 2026-12-18 17:00 KST
+- [Market beyond your means](https://openai.com/index/market-beyond-your-means) — 2026-12-18 09:00 KST
 
-## NVIDIA Blog (1건)
+## NVIDIA Developer (1건)
 
-- [Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) — 2026-12-18 02:00 KST
+- [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/) — 2026-12-19 02:00 KST
 
-## NVIDIA Developer (5건)
-
-- [Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch](https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/) — 2026-12-18 03:00 KST
-- [Flexible Floating Point Precision and Analysis in CCCL](https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/) — 2026-12-18 02:39 KST
-- [Ground Agents in Business Context with NVIDIA Auto-Ontology](https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/) — 2026-12-18 02:00 KST
-- [Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX](https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/) — 2026-12-18 01:00 KST
-- [Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay](https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/) — 2026-12-18 01:00 KST
-
-## Anthropic News (1건)
-
-- [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) — 2026-12-17 09:00 KST
-
-## Anthropic Research (1건)
-
-- [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) — 2026-12-17 09:00 KST
-
-> **해당 기간 새 글 없음 (2개 소스)**: Google DeepMind, Anthropic Engineering
+> **해당 기간 새 글 없음 (5개 소스)**: Google DeepMind, NVIDIA Blog, Anthropic News, Anthropic Research, Anthropic Engineering
 
 ## 하루치 트렌드와 방향 요약 및 의견
 
-### 핵심 흐름
+### 핵심 트렌드
 
-- **AI 에이전트의 시뮬레이션·비즈니스 맥락 확장**: NVIDIA를 중심으로 프론티어 AI 에이전트를 Omniverse 시뮬레이션에 적용하고, Auto-Ontology로 비즈니스 맥락을 연계하며, OpenShell·NeMo Relay로 지속형(durable) 에이전트를 제어·추적하는 흐름이 두드러졌습니다.
-- **모델 파인튜닝 및 연산·추론 효율화**: PyTorch 기반 Nemotron 3.5 Decision 파인튜닝, Torch-TensorRT-RTX를 활용한 RTX GPU 환경의 확산 모델 지연 시간 단축, CCCL의 유연한 부동소수점 정밀도 분석 등 실무 최적화 주제가 집중적으로 다뤄졌습니다.
-- **신규 연구 공개와 AI의 사회적·산업적 확산**: Anthropic이 'Claude Conjectures'를 공식 소개한 한편, OpenAI는 글로벌 선거 이후 보고서를 공개하고 PerfectTed 사례를 통해 구성원 전반으로 AI 활용을 넓히는 방향을 제시했습니다.
+- **실시간 멀티모달과 지능형 UI 확장**: 풀-듀플렉스(full-duplex) 비디오를 지원하는 GPT-Live-1.2 공개와 ChatGPT의 Intelligent UI 구축 사례가 함께 나오며, AI 사용자 경험이 실시간 영상 상호작용과 지능형 인터페이스로 넓어지는 흐름이 뚜렷합니다.
+- **에이전트 기반 연구의 인간 감독 측정**: 에이전트가 매개하는 AI 연구에서 인간이 통제 루프에 머무는 수준을 측정하려는 논의가 등장하며, 자율성 확대에 따른 감독·검증 체계가 핵심 과제로 부상하고 있습니다.
+- **모듈형·컨테이너 기반 추론 인프라**: 더욱 모듈화된 Dynamo를 통해 다양한 추론 엔진을 각자의 컨테이너에서 실행하려는 시도는, 특정 엔진에 종속되지 않는 유연한 서빙 환경의 중요성을 보여줍니다.
+- **비즈니스·마케팅 영역의 실용성 강조**: 기술 소식과 나란히 자원의 한계를 넘는 마케팅 관점의 메시지도 다뤄지며, AI의 실질적 사업 활용에 대한 관심이 이어지고 있습니다.
 
 ### 종합 의견 및 전망
 
-오늘 피드의 중심은 **에이전트의 실전 제어력과 인프라 효율화**입니다. 에이전트에 비즈니스 온톨로지 기반 맥락을 부여하고 시뮬레이션 환경에서 안정적으로 추적·제어하려는 시도가 구체화되고 있으며, 저지연 추론·정밀도 최적화 같은 하단 기술 투자도 병행되고 있습니다. 여기에 연구 성과 공개, 선거 관련 보고서, 기업 도입 사례가 더해지며 업계가 기술 고도화와 함께 **현장 적용성과 사회적 신뢰 확보**를 동시에 추구하는 방향성이 엿보입니다.
+오늘 피드는 하단의 모듈형 추론 인프라부터 에이전트 연구의 인간 감독, 상단의 실시간 비디오·Intelligent UI와 마케팅 활용까지 AI 스택 전반의 움직임을 압축적으로 보여줍니다. 향후에는 실시간 멀티모달과 에이전트 활용이 본격화될수록, 제품 경험의 혁신 못지않게 이를 뒷받침하는 유연한 추론 아키텍처와 신뢰할 수 있는 인간 감독 기준이 핵심 경쟁력이 될 전망입니다.
 
 _요약 생성: `agy (gemini-4-neon-high)`_

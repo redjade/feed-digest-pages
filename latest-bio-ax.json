@@ -1,24 +1,24 @@
 {
   "meta": {
-    "digest_date": "2026-12-18",
+    "digest_date": "2026-12-19",
     "channel": "bio-ax",
     "channel_name": "Bio × AX",
-    "window_start": "2026-12-17T06:00:00+09:00",
-    "window_end": "2026-12-18T06:00:00+09:00",
-    "built_at": "2026-12-18T06:03:53+09:00",
-    "item_count": 55,
+    "window_start": "2026-12-18T06:00:00+09:00",
+    "window_end": "2026-12-19T06:00:00+09:00",
+    "built_at": "2026-12-19T06:03:59+09:00",
+    "item_count": 66,
     "source_counts": {
-      "decodingbio": 1,
-      "medchemash": 1,
+      "decodingbio": 0,
+      "medchemash": 0,
       "bitsinbio": 0,
       "owlposting": 0,
       "asimov_press": 0,
-      "bowtiedbiotech": 0,
+      "bowtiedbiotech": 1,
       "endpoints": 10,
-      "stat_biotech": 4,
-      "drugdisc_trends": 3,
-      "nature_drug_discovery": 6,
-      "nature_compbio": 26,
+      "stat_biotech": 2,
+      "drugdisc_trends": 0,
+      "nature_drug_discovery": 12,
+      "nature_compbio": 37,
       "arxiv_qbio_bm": 4
     },
     "source_names": {
@@ -41,561 +41,671 @@
     {
       "source": "endpoints",
       "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=603412",
+      "source_item_id": "https://endpoints.news/?p=603569",
       "channel": "bio-ax",
-      "title": "Merck and Moderna’s vaccine is working. The next hurdle is making enough of it",
-      "url": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
-      "published_at": "2026-12-18T05:14:15+09:00",
-      "published_ts": 1797538455
-    },
-    {
-      "source": "drugdisc_trends",
-      "source_name": "Drug Discovery Trends",
-      "source_item_id": "https://www.drugdiscoverytrends.com/?p=36457",
-      "channel": "bio-ax",
-      "title": "Genomics in drug discovery: What happens to the rest of the genome while you engineer a cell into a medicine?",
-      "url": "https://www.drugdiscoverytrends.com/t-cell-structural-variation-cell-therapy-baseline/",
-      "published_at": "2026-12-18T02:35:14+09:00",
-      "published_ts": 1797528914
-    },
-    {
-      "source": "drugdisc_trends",
-      "source_name": "Drug Discovery Trends",
-      "source_item_id": "https://www.drugdiscoverytrends.com/?p=36439",
-      "channel": "bio-ax",
-      "title": "Immunai and Crohn’s & Colitis Foundation plan single-cell map of IBD drug response",
-      "url": "https://www.drugdiscoverytrends.com/immunai-crohns-colitis-foundation-single-cell-ibd-drug-response/",
-      "published_at": "2026-12-18T02:00:46+09:00",
-      "published_ts": 1797526846
+      "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+      "url": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
+      "published_at": "2026-12-19T03:39:39+09:00",
+      "published_ts": 1797619179
     },
     {
       "source": "endpoints",
       "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=603264",
+      "source_item_id": "https://endpoints.news/?p=603580",
       "channel": "bio-ax",
-      "title": "Anthropic launches Claude Conjectures, AI-made catalog of research ideas",
-      "url": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
-      "published_at": "2026-12-18T02:00:37+09:00",
-      "published_ts": 1797526837
-    },
-    {
-      "source": "decodingbio",
-      "source_name": "Decoding Bio",
-      "source_item_id": "https://decodingbio.substack.com/p/biobyte-184-molecular-sociology",
-      "channel": "bio-ax",
-      "title": "BioByte 184: Molecular Sociology",
-      "url": "https://decodingbio.substack.com/p/biobyte-184-molecular-sociology",
-      "published_at": "2026-12-18T01:30:52+09:00",
-      "published_ts": 1797525052
+      "title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
+      "url": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
+      "published_at": "2026-12-19T03:31:34+09:00",
+      "published_ts": 1797618694
     },
     {
       "source": "endpoints",
       "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=603377",
+      "source_item_id": "https://endpoints.news/?p=603563",
       "channel": "bio-ax",
-      "title": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech",
-      "url": "https://endpoints.news/former-novo-manufacturing-chief-to-advise-thermo-lonza-acquires-adc-tech/",
-      "published_at": "2026-12-18T01:17:38+09:00",
-      "published_ts": 1797524258
-    },
-    {
-      "source": "endpoints",
-      "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=603270",
-      "channel": "bio-ax",
-      "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
-      "url": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
-      "published_at": "2026-12-18T00:50:57+09:00",
-      "published_ts": 1797522657
-    },
-    {
-      "source": "endpoints",
-      "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=603325",
-      "channel": "bio-ax",
-      "title": "Health Tech’s 2026 superlatives",
-      "url": "https://endpoints.news/health-techs-2026-superlatives/",
-      "published_at": "2026-12-18T00:42:42+09:00",
-      "published_ts": 1797522162
-    },
-    {
-      "source": "endpoints",
-      "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=603313",
-      "channel": "bio-ax",
-      "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
-      "url": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/",
-      "published_at": "2026-12-18T00:21:05+09:00",
-      "published_ts": 1797520865
+      "title": "Germany takes a step to make its drug market more appealing to pharma companies",
+      "url": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
+      "published_at": "2026-12-19T03:17:08+09:00",
+      "published_ts": 1797617828
     },
     {
       "source": "stat_biotech",
       "source_name": "STAT Biotech",
-      "source_item_id": "https://www.statnews.com/?p=1562051",
+      "source_item_id": "https://www.statnews.com/?p=1562954",
       "channel": "bio-ax",
-      "title": "STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
-      "url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/",
-      "published_at": "2026-12-17T23:40:01+09:00",
-      "published_ts": 1797518401
+      "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/",
+      "published_at": "2026-12-19T02:21:39+09:00",
+      "published_ts": 1797614499
+    },
+    {
+      "source": "bowtiedbiotech",
+      "source_name": "BowTiedBiotech",
+      "source_item_id": "https://bowtiedbiotech.substack.com/p/your-weekly-biotech-news-fix-ep-1152",
+      "channel": "bio-ax",
+      "title": "Your Weekly Biotech News Fix | Ep. 1152",
+      "url": "https://bowtiedbiotech.substack.com/p/your-weekly-biotech-news-fix-ep-1152",
+      "published_at": "2026-12-19T01:30:46+09:00",
+      "published_ts": 1797611446
     },
     {
       "source": "stat_biotech",
       "source_name": "STAT Biotech",
-      "source_item_id": "https://www.statnews.com/?p=1562054",
+      "source_item_id": "https://www.statnews.com/?p=1562727",
       "channel": "bio-ax",
-      "title": "STAT+: Epic’s lobbying over AI laws in its home state",
-      "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/",
-      "published_at": "2026-12-17T22:59:57+09:00",
-      "published_ts": 1797515997
+      "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+      "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/",
+      "published_at": "2026-12-19T00:58:05+09:00",
+      "published_ts": 1797609485
     },
     {
       "source": "endpoints",
       "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=603302",
+      "source_item_id": "https://endpoints.news/?p=603544",
       "channel": "bio-ax",
-      "title": "Merck, Moderna push mRNA vaccine further into bladder cancer",
-      "url": "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer/",
-      "published_at": "2026-12-17T21:18:56+09:00",
-      "published_ts": 1797509936
+      "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+      "url": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
+      "published_at": "2026-12-19T00:45:08+09:00",
+      "published_ts": 1797608708
     },
     {
       "source": "endpoints",
       "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=602822",
+      "source_item_id": "https://endpoints.news/?p=603517",
       "channel": "bio-ax",
-      "title": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
-      "url": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
-      "published_at": "2026-12-17T21:00:46+09:00",
-      "published_ts": 1797508846
+      "title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
+      "url": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
+      "published_at": "2026-12-18T23:42:32+09:00",
+      "published_ts": 1797604952
     },
     {
       "source": "endpoints",
       "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=603144",
+      "source_item_id": "https://endpoints.news/?p=603427",
       "channel": "bio-ax",
-      "title": "Perceptive Advisors builds $1.9B credit fund to help bring drugs to market",
-      "url": "https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market/",
-      "published_at": "2026-12-17T21:00:03+09:00",
-      "published_ts": 1797508803
-    },
-    {
-      "source": "stat_biotech",
-      "source_name": "STAT Biotech",
-      "source_item_id": "https://www.statnews.com/?p=1561973",
-      "channel": "bio-ax",
-      "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
-      "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
-      "published_at": "2026-12-17T20:45:00+09:00",
-      "published_ts": 1797507900
-    },
-    {
-      "source": "stat_biotech",
-      "source_name": "STAT Biotech",
-      "source_item_id": "https://www.statnews.com/?p=1561592",
-      "channel": "bio-ax",
-      "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
-      "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/",
-      "published_at": "2026-12-17T18:30:00+09:00",
-      "published_ts": 1797499800
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2607.13309v3",
-      "channel": "bio-ax",
-      "title": "Fundamental Relation between Conductance of Biomolecules and the Fukui Function",
-      "url": "https://arxiv.org/abs/2607.13309",
-      "published_at": "2026-12-17T14:00:00+09:00",
-      "published_ts": 1797483600
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2606.01329v2",
-      "channel": "bio-ax",
-      "title": "Conditioned energy density computation using unbalanced solutions to constraint satisfaction problems",
-      "url": "https://arxiv.org/abs/2606.01329",
-      "published_at": "2026-12-17T14:00:00+09:00",
-      "published_ts": 1797483600
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.25654v1",
-      "channel": "bio-ax",
-      "title": "Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla",
-      "url": "https://arxiv.org/abs/2612.25654",
-      "published_at": "2026-12-17T14:00:00+09:00",
-      "published_ts": 1797483600
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.25498v1",
-      "channel": "bio-ax",
-      "title": "Allosteric pathways revisited: conduction without a dominant path",
-      "url": "https://arxiv.org/abs/2612.25498",
-      "published_at": "2026-12-17T14:00:00+09:00",
-      "published_ts": 1797483600
-    },
-    {
-      "source": "drugdisc_trends",
-      "source_name": "Drug Discovery Trends",
-      "source_item_id": "https://www.drugdiscoverytrends.com/?p=36450",
-      "channel": "bio-ax",
-      "title": "What to monitor in autoimmune CAR-T trials after safety setbacks",
-      "url": "https://www.drugdiscoverytrends.com/autoimmune-car-t-trials-immune-monitoring/",
-      "published_at": "2026-12-17T09:50:41+09:00",
-      "published_ts": 1797468641
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-84225-4",
-      "channel": "bio-ax",
-      "title": "ODE-3D: a dataset for multimodal attention-based object detection in human–machine interaction",
-      "url": "https://www.nature.com/articles/s41598-026-84225-4",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-84634-5",
-      "channel": "bio-ax",
-      "title": "Automation in the pathology laboratory from the timings of manual actions",
-      "url": "https://www.nature.com/articles/s41598-026-84634-5",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-82497-4",
-      "channel": "bio-ax",
-      "title": "Integrated experimental and computational analyses characterize β-cyfluthrin-associated cytogenotoxicity in Allium cepa",
-      "url": "https://www.nature.com/articles/s41598-026-82497-4",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-83678-x",
-      "channel": "bio-ax",
-      "title": "Decoding PI3Kδ inhibition through phytochemicals using integrated docking, simulation, and quantum analyses",
-      "url": "https://www.nature.com/articles/s41598-026-83678-x",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-81803-4",
-      "channel": "bio-ax",
-      "title": "Whole-genome sequence analysis reveals the genetic diversity, antimicrobial resistance, and virulence of Streptococcus pneumoniae isolates from Ethiopian hospitals",
-      "url": "https://www.nature.com/articles/s41598-026-81803-4",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-83135-9",
-      "channel": "bio-ax",
-      "title": "Hypertension care continuum in Bangladesh using a SHAP-based machine learning approach and BDHS 2022 data",
-      "url": "https://www.nature.com/articles/s41598-026-83135-9",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/d41586-026-04156-y",
-      "channel": "bio-ax",
-      "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
-      "url": "https://www.nature.com/articles/d41586-026-04156-y",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41746-026-03505-5",
-      "channel": "bio-ax",
-      "title": "Generative active learning for label-efficient pan-organ ultrasound diagnosis",
-      "url": "https://www.nature.com/articles/s41746-026-03505-5",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-78655-3",
-      "channel": "bio-ax",
-      "title": "Machine learning-driven identification of potential VEGFR2-targeting candidates for hepatocellular carcinoma: an integrated computational study",
-      "url": "https://www.nature.com/articles/s41598-026-78655-3",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_drug_discovery",
-      "source_name": "Nature Drug Discovery",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-78655-3",
-      "channel": "bio-ax",
-      "title": "Machine learning-driven identification of potential VEGFR2-targeting candidates for hepatocellular carcinoma: an integrated computational study",
-      "url": "https://www.nature.com/articles/s41598-026-78655-3",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_drug_discovery",
-      "source_name": "Nature Drug Discovery",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-83866-9",
-      "channel": "bio-ax",
-      "title": "Event-based quantification of PTZ-induced seizure-like behaviours in zebrafish larvae: a semi-automated analytical workflow",
-      "url": "https://www.nature.com/articles/s41598-026-83866-9",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/d41586-026-03975-3",
-      "channel": "bio-ax",
-      "title": "Science in 2027: the discoveries to watch for in the coming year",
-      "url": "https://www.nature.com/articles/d41586-026-03975-3",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41746-026-03581-7",
-      "channel": "bio-ax",
-      "title": "From promise to practice: implementing artificial intelligence for malaria elimination in low-resource settings",
-      "url": "https://www.nature.com/articles/s41746-026-03581-7",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41467-026-80509-5",
-      "channel": "bio-ax",
-      "title": "Accurate tiling of spatial single-cell data with Tessera",
-      "url": "https://www.nature.com/articles/s41467-026-80509-5",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41592-026-03353-x",
-      "channel": "bio-ax",
-      "title": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing",
-      "url": "https://www.nature.com/articles/s41592-026-03353-x",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41592-026-03409-y",
-      "channel": "bio-ax",
-      "title": "TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context",
-      "url": "https://www.nature.com/articles/s41592-026-03409-y",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-84475-2",
-      "channel": "bio-ax",
-      "title": "Genome-guided computational profiling of selected antibiotics for repurposing against multiple resistance proteins in multidrug-resistant Stenotrophomonas maltophilia",
-      "url": "https://www.nature.com/articles/s41598-026-84475-2",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41594-026-01943-z",
-      "channel": "bio-ax",
-      "title": "Multimodal large language model enables protein function prediction",
-      "url": "https://www.nature.com/articles/s41594-026-01943-z",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41592-026-03352-y",
-      "channel": "bio-ax",
-      "title": "Long-read RNA sequencing comes of age",
-      "url": "https://www.nature.com/articles/s41592-026-03352-y",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-83236-5",
-      "channel": "bio-ax",
-      "title": "Region-guided diffusion reduces identity leakage in ECG data sharing",
-      "url": "https://www.nature.com/articles/s41598-026-83236-5",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_drug_discovery",
-      "source_name": "Nature Drug Discovery",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-84475-2",
-      "channel": "bio-ax",
-      "title": "Genome-guided computational profiling of selected antibiotics for repurposing against multiple resistance proteins in multidrug-resistant Stenotrophomonas maltophilia",
-      "url": "https://www.nature.com/articles/s41598-026-84475-2",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-73229-9",
-      "channel": "bio-ax",
-      "title": "Cardiology insights from ECG data analysis with quantitative explainable AI",
-      "url": "https://www.nature.com/articles/s41598-026-73229-9",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s44185-026-00187-w",
-      "channel": "bio-ax",
-      "title": "Soil aggregate fractions shape microbial community attributes and multifunctionality in agricultural soils",
-      "url": "https://www.nature.com/articles/s44185-026-00187-w",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s42003-026-11543-8",
-      "channel": "bio-ax",
-      "title": "Simulations reveal hybridization in Caribbean Acropora restoration poses low risk of genetic swamping but limited potential for adaptive introgression",
-      "url": "https://www.nature.com/articles/s42003-026-11543-8",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41698-026-01801-7",
-      "channel": "bio-ax",
-      "title": "Spatial multi-omics reveals tumor–immune ecosystems driving immunotherapy resistance in PDAC",
-      "url": "https://www.nature.com/articles/s41698-026-01801-7",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_drug_discovery",
-      "source_name": "Nature Drug Discovery",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-72675-9",
-      "channel": "bio-ax",
-      "title": "Network pharmacology combined with experimental verification for exploring the potential mechanism of imperatorin in the treatment of epilepsy",
-      "url": "https://www.nature.com/articles/s41598-026-72675-9",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_drug_discovery",
-      "source_name": "Nature Drug Discovery",
-      "source_item_id": "https://www.nature.com/articles/s41387-026-00478-y",
-      "channel": "bio-ax",
-      "title": "Antrodia camphorata protects against renal inflammation, dysfunction, injury and fibrosis in the experimental diabetic nephropathy",
-      "url": "https://www.nature.com/articles/s41387-026-00478-y",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s44355-026-00089-5",
-      "channel": "bio-ax",
-      "title": "Development and multicenter validation of an artificial intelligence-based segmentation model for endoscopic submucosal dissection (with video)",
-      "url": "https://www.nature.com/articles/s44355-026-00089-5",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-84787-3",
-      "channel": "bio-ax",
-      "title": "MBEC-Net: multiscale boundary-enhanced and context-aware network for polyp segmentation",
-      "url": "https://www.nature.com/articles/s41598-026-84787-3",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-84753-z",
-      "channel": "bio-ax",
-      "title": "A combined computational and machine learning study of functionalized fullerenes for docking-score-based prioritization of cancer-related protein targets",
-      "url": "https://www.nature.com/articles/s41598-026-84753-z",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_compbio",
-      "source_name": "Nature Computational Biology",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-82069-6",
-      "channel": "bio-ax",
-      "title": "Transcriptomic profiling of ASFV-infected primary macrophages identifies a virulence-specific gene expression pattern",
-      "url": "https://www.nature.com/articles/s41598-026-82069-6",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "nature_drug_discovery",
-      "source_name": "Nature Drug Discovery",
-      "source_item_id": "https://www.nature.com/articles/s41598-026-84753-z",
-      "channel": "bio-ax",
-      "title": "A combined computational and machine learning study of functionalized fullerenes for docking-score-based prioritization of cancer-related protein targets",
-      "url": "https://www.nature.com/articles/s41598-026-84753-z",
-      "published_at": "2026-12-17T09:00:00+09:00",
-      "published_ts": 1797465600
-    },
-    {
-      "source": "medchemash",
-      "source_name": "The Curious Wavefunction",
-      "source_item_id": "https://medchemash.substack.com/p/what-are-the-real-challenges-for",
-      "channel": "bio-ax",
-      "title": "What are the real challenges for AI in drug discovery?",
-      "url": "https://medchemash.substack.com/p/what-are-the-real-challenges-for",
-      "published_at": "2026-12-17T06:36:41+09:00",
-      "published_ts": 1797457001
+      "title": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
+      "url": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
+      "published_at": "2026-12-18T22:30:55+09:00",
+      "published_ts": 1797600655
     },
     {
       "source": "endpoints",
       "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=603100",
+      "source_item_id": "https://endpoints.news/?p=603189",
       "channel": "bio-ax",
-      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
-      "url": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
-      "published_at": "2026-12-17T06:05:16+09:00",
-      "published_ts": 1797455116
+      "title": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
+      "url": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/",
+      "published_at": "2026-12-18T21:00:49+09:00",
+      "published_ts": 1797595249
+    },
+    {
+      "source": "endpoints",
+      "source_name": "Endpoints News",
+      "source_item_id": "https://endpoints.news/?p=603440",
+      "channel": "bio-ax",
+      "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+      "url": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+      "published_at": "2026-12-18T20:00:02+09:00",
+      "published_ts": 1797591602
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.29391v1",
+      "channel": "bio-ax",
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "url": "https://arxiv.org/abs/2612.29391",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "published_ts": 1797570000
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.28996v1",
+      "channel": "bio-ax",
+      "title": "Molecularizing Modern AI Models",
+      "url": "https://arxiv.org/abs/2612.28996",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "published_ts": 1797570000
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.28900v1",
+      "channel": "bio-ax",
+      "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
+      "url": "https://arxiv.org/abs/2612.28900",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "published_ts": 1797570000
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.27676v1",
+      "channel": "bio-ax",
+      "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
+      "url": "https://arxiv.org/abs/2612.27676",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "published_ts": 1797570000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41698-026-01816-0",
+      "channel": "bio-ax",
+      "title": "Clinical multiomics for cancer therapy",
+      "url": "https://www.nature.com/articles/s41698-026-01816-0",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41514-026-00588-y",
+      "channel": "bio-ax",
+      "title": "Dissecting the shared mechanisms of X- and Y-chromosome loss in genome aging",
+      "url": "https://www.nature.com/articles/s41514-026-00588-y",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84927-9",
+      "channel": "bio-ax",
+      "title": "Green synthesis of silver nanoparticles using spittlebug foam with physicochemical, metabolomic and biological characterization",
+      "url": "https://www.nature.com/articles/s41598-026-84927-9",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41467-026-81144-w",
+      "channel": "bio-ax",
+      "title": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+      "url": "https://www.nature.com/articles/s41467-026-81144-w",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41746-026-03537-x",
+      "channel": "bio-ax",
+      "title": "SHAPE-AI: expert-informed development and content validation of the survey of human performance evaluation for AI in healthcare",
+      "url": "https://www.nature.com/articles/s41746-026-03537-x",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-69012-5",
+      "channel": "bio-ax",
+      "title": "Enhancing semantic segmentation accuracy for small tumors by integrating structural properties",
+      "url": "https://www.nature.com/articles/s41598-026-69012-5",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41538-026-01294-5",
+      "channel": "bio-ax",
+      "title": "Whey protein isolate binding attenuates the α-glucosidase inhibitory and postprandial glucose-lowering effects of tea polyphenols",
+      "url": "https://www.nature.com/articles/s41538-026-01294-5",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-82593-5",
+      "channel": "bio-ax",
+      "title": "Genome-wide analysis of DTX family genes in cassava (Manihot esculenta Crantz)",
+      "url": "https://www.nature.com/articles/s41598-026-82593-5",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s43588-026-01116-4",
+      "channel": "bio-ax",
+      "title": "Towards engineering and understanding biomolecular systems",
+      "url": "https://www.nature.com/articles/s43588-026-01116-4",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s43588-026-01104-8",
+      "channel": "bio-ax",
+      "title": "Hit or miss: open problems in generative structure-based drug design",
+      "url": "https://www.nature.com/articles/s43588-026-01104-8",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/d41586-026-04172-y",
+      "channel": "bio-ax",
+      "title": "Briefing Chat: What's in store for AI in 2027?",
+      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s43588-026-01104-8",
+      "channel": "bio-ax",
+      "title": "Hit or miss: open problems in generative structure-based drug design",
+      "url": "https://www.nature.com/articles/s43588-026-01104-8",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41746-026-03703-1",
+      "channel": "bio-ax",
+      "title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure",
+      "url": "https://www.nature.com/articles/s41746-026-03703-1",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s42003-026-11629-3",
+      "channel": "bio-ax",
+      "title": "Learning dynamics of unsupervised deep learning reveal epoch-specific genetic architectures of brain morphology",
+      "url": "https://www.nature.com/articles/s42003-026-11629-3",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s42003-026-11380-9",
+      "channel": "bio-ax",
+      "title": "Reliable prediction of short linear motifs in the human proteome",
+      "url": "https://www.nature.com/articles/s42003-026-11380-9",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s44488-026-00037-5",
+      "channel": "bio-ax",
+      "title": "MedResp acoustic transformer: noise-robust and interpretable respiratory sound classification in hybrid domains",
+      "url": "https://www.nature.com/articles/s44488-026-00037-5",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s44488-026-00038-4",
+      "channel": "bio-ax",
+      "title": "Quantitative mapping of antigen specificity in adaptive immune repertoire embedding spaces",
+      "url": "https://www.nature.com/articles/s44488-026-00038-4",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84002-3",
+      "channel": "bio-ax",
+      "title": "Machine learning-based prediction of plant functional types from ecological site conditions for sustainable landscape design",
+      "url": "https://www.nature.com/articles/s41598-026-84002-3",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/d41586-026-04106-8",
+      "channel": "bio-ax",
+      "title": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "url": "https://www.nature.com/articles/d41586-026-04106-8",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-83824-5",
+      "channel": "bio-ax",
+      "title": "Online adaptive dynamic programming based reinforcement learning for optimal tracking control of cancer-tumor-immune systems",
+      "url": "https://www.nature.com/articles/s41598-026-83824-5",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-82496-5",
+      "channel": "bio-ax",
+      "title": "Federated graph transformer and clinical language modeling for multimodal depression analysis",
+      "url": "https://www.nature.com/articles/s41598-026-82496-5",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-78670-4",
+      "channel": "bio-ax",
+      "title": "A 3D fibrin-only model for non-plasmin fibrinolysis: the role of surface-to-volume ratio and dehydration",
+      "url": "https://www.nature.com/articles/s41598-026-78670-4",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-78115-y",
+      "channel": "bio-ax",
+      "title": "Relative toxicity of fosthiazate and oxamyl nanoformulations and their conventional formulations against the root knot nematode, Meloidogyne incognita infecting eggplant",
+      "url": "https://www.nature.com/articles/s41598-026-78115-y",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41588-026-02868-5",
+      "channel": "bio-ax",
+      "title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database",
+      "url": "https://www.nature.com/articles/s41588-026-02868-5",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84426-x",
+      "channel": "bio-ax",
+      "title": "Strip-posture aggregation and factorized directional attention for lightweight fall posture detection under leakage-aware evaluation",
+      "url": "https://www.nature.com/articles/s41598-026-84426-x",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s43588-026-01098-3",
+      "channel": "bio-ax",
+      "title": "Welcome to the machine, a new era in enhanced sampling of rare events",
+      "url": "https://www.nature.com/articles/s43588-026-01098-3",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41588-026-02864-9",
+      "channel": "bio-ax",
+      "title": "Powerful mapping of cis-genetic effects on gene expression across diverse populations identifies disease-critical genes",
+      "url": "https://www.nature.com/articles/s41588-026-02864-9",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-71612-0",
+      "channel": "bio-ax",
+      "title": "Serum metabolite ratios identify candidate metabolic signatures associated with pancreatic cancer",
+      "url": "https://www.nature.com/articles/s41598-026-71612-0",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-83987-1",
+      "channel": "bio-ax",
+      "title": "Proteomic profiling of in vitro cultured neonatal and adult megakaryopoiesis",
+      "url": "https://www.nature.com/articles/s41598-026-83987-1",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84279-4",
+      "channel": "bio-ax",
+      "title": "FOTNet: multi-scale topological deep learning for lung cancer detection on CT imaging",
+      "url": "https://www.nature.com/articles/s41598-026-84279-4",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-81348-6",
+      "channel": "bio-ax",
+      "title": "Geometry-aware intelligent prediction method for dynamic brain functional connectivity based on Riemannian functional model averaging",
+      "url": "https://www.nature.com/articles/s41598-026-81348-6",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84011-2",
+      "channel": "bio-ax",
+      "title": "Rethinking semantic priors for point-supervised nuclei segmentation",
+      "url": "https://www.nature.com/articles/s41598-026-84011-2",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s43588-026-01107-5",
+      "channel": "bio-ax",
+      "title": "Interference-resilient and generalizable fluorescence microscopy signal detection without interference modeling using DEPAF",
+      "url": "https://www.nature.com/articles/s43588-026-01107-5",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84714-6",
+      "channel": "bio-ax",
+      "title": "Antidiabetic potential of 4-iodo-3,5-dimethyl-1-tosyl-1 H-pyrazole in a high-fat diet/low-dose streptozotocin rat model of type 2 diabetes mellitus",
+      "url": "https://www.nature.com/articles/s41598-026-84714-6",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41467-026-81139-7",
+      "channel": "bio-ax",
+      "title": "Engineered probiotic-mediated retinoic acid delivery for acne vulgaris treatment",
+      "url": "https://www.nature.com/articles/s41467-026-81139-7",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-83560-w",
+      "channel": "bio-ax",
+      "title": "Comparative phytochemical characterization, biological activities and ex vivo skin permeation of Lathyrus latifolius extracts from parent plants and in vitro shoot cultures",
+      "url": "https://www.nature.com/articles/s41598-026-83560-w",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41467-026-81150-y",
+      "channel": "bio-ax",
+      "title": "EvoPlantMeth reveals DNA methylation patterns and functional relevance in plants through interpretable deep learning",
+      "url": "https://www.nature.com/articles/s41467-026-81150-y",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84920-2",
+      "channel": "bio-ax",
+      "title": "The pattern of mixed halogenation on benzotriazole affects ligand selectivity between the two catalytic subunits of human protein kinase CK2",
+      "url": "https://www.nature.com/articles/s41598-026-84920-2",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84708-4",
+      "channel": "bio-ax",
+      "title": "Machine learning models for predicting subjective refractive error from non-cycloplegic data in Chinese school-aged children",
+      "url": "https://www.nature.com/articles/s41598-026-84708-4",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84875-4",
+      "channel": "bio-ax",
+      "title": "QSTR-based ecotoxicity assessment of structurally diverse heterocyclic fungicides across three aquatic trophic levels",
+      "url": "https://www.nature.com/articles/s41598-026-84875-4",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-80590-2",
+      "channel": "bio-ax",
+      "title": "HDGP-Net: a lightweight hierarchical directional gated pyramid network for retinal vessel segmentation",
+      "url": "https://www.nature.com/articles/s41598-026-80590-2",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-83405-6",
+      "channel": "bio-ax",
+      "title": "Automated macrolinguistic discourse analysis for transdiagnostic detection of language impairments",
+      "url": "https://www.nature.com/articles/s41598-026-83405-6",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84920-2",
+      "channel": "bio-ax",
+      "title": "The pattern of mixed halogenation on benzotriazole affects ligand selectivity between the two catalytic subunits of human protein kinase CK2",
+      "url": "https://www.nature.com/articles/s41598-026-84920-2",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84757-9",
+      "channel": "bio-ax",
+      "title": "Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs",
+      "url": "https://www.nature.com/articles/s41598-026-84757-9",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84713-7",
+      "channel": "bio-ax",
+      "title": "A lightweight lychee detection network for orchard harvesting robots via ODConv and spatial feature restoration",
+      "url": "https://www.nature.com/articles/s41598-026-84713-7",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84759-7",
+      "channel": "bio-ax",
+      "title": "Nano-propolis modulates aflatoxin B₁-associated cell death phenotypes and transcriptional responses of p53, caspase-3/9, NF-κB, miR-155, and TLR4 in A549 cells",
+      "url": "https://www.nature.com/articles/s41598-026-84759-7",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41467-026-81115-1",
+      "channel": "bio-ax",
+      "title": "A context-aware single-cell proteomics analysis pipeline",
+      "url": "https://www.nature.com/articles/s41467-026-81115-1",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41746-026-03557-7",
+      "channel": "bio-ax",
+      "title": "An AI-driven framework for surgical planning and guide design in impacted teeth extraction",
+      "url": "https://www.nature.com/articles/s41746-026-03557-7",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "nature_drug_discovery",
+      "source_name": "Nature Drug Discovery",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-75997-w",
+      "channel": "bio-ax",
+      "title": "Lactucin inhibits esophageal squamous cell carcinoma progression via targeting EGFR/AKT/mTOR signaling",
+      "url": "https://www.nature.com/articles/s41598-026-75997-w",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "published_ts": 1797552000
+    },
+    {
+      "source": "endpoints",
+      "source_name": "Endpoints News",
+      "source_item_id": "https://endpoints.news/?p=603481",
+      "channel": "bio-ax",
+      "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
+      "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+      "published_at": "2026-12-18T07:48:45+09:00",
+      "published_ts": 1797547725
+    },
+    {
+      "source": "endpoints",
+      "source_name": "Endpoints News",
+      "source_item_id": "https://endpoints.news/?p=603460",
+      "channel": "bio-ax",
+      "title": "HHS cracks down on clinics' 340B eligibility",
+      "url": "https://endpoints.news/hhs-cracks-down-on-clinics-340b-eligibility/",
+      "published_at": "2026-12-18T07:22:45+09:00",
+      "published_ts": 1797546165
     }
   ],
   "summary": {
     "status": "ok",
     "provider": "agy",
     "model": "gemini-4-neon-high",
-    "markdown": "### 핵심 트렌드\n\n- **바이오 AI의 가설 생성·검증 확장**: Anthropic이 AI 생물학 가설 목록 'Claude Conjectures'를 공개하고 검증에 1억 달러를 지원합니다. 단백질·RNA 모델과 임상 진단 AI 연구가 이어지는 한편, 신약개발 AI의 현실적 과제와 Epic의 AI 법안 로비 등 제도 논의도 부각됩니다.\n- **mRNA 백신·세포치료제의 진전과 과제**: Merck·Moderna의 mRNA 암 백신이 방광암 효능 신호를 보였으나 대량 생산이 다음 관문입니다. Umoja·Legend의 체내 항암 공학 바이러스(#ASH26)가 주목받는 반면, 자가면역 CAR-T 안전성 점검과 Tenaya의 유전자치료제 중단도 전해졌습니다.\n- **호흡기·중국발 자산과 상업화 자본 유입**: GSK의 Clement 인수(14억 달러)·중국 폐질환 NewCo 투자, 중국발 TSLPxIL-33 이중항체 기업 Airfield(2.85억 달러) 출범이 눈에 띕니다. Perceptive Advisors도 19억 달러 규모 의약품 출시 지원 크레딧 펀드를 조성했습니다.\n- **정밀 오믹스 인프라 고도화**: IBD 약물 반응 단일세포 지도 계획, PDAC 면역항암제 내성 공간 멀티오믹스, 롱리드 RNA 시퀀싱 성숙과 벤치마크(LongBench) 등 기반 기술이 강화되고 있습니다.\n\n### 종합 의견 및 전망\n\n오늘 흐름은 바이오·AI가 **개념 증명을 넘어 실험 검증과 제조·상업화 실행 단계로 이동** 중임을 보여줍니다. Zealand의 비만 임상·Tenaya의 유전자치료제 중단처럼 파이프라인 재정비가 이뤄지는 가운데, 검증된 효능과 생산 역량, 호흡기·중국발 자산 중심으로 자본이 집중되는 선별적 흐름이 이어질 전망입니다.",
+    "markdown": "### 핵심 흐름\n\n- **규제 효율화와 임상·약가 감독의 병행**: FDA가 임상시험 서류 간소화와 속도 제고 파일럿을 추진하는 한편, Praxis의 효능 조기 종료 임상에 편향 우려를 제기하며 엄격한 검증 기조를 병행했습니다. 독일의 제약 시장 매력도 제고 조치와 HHS의 340B 자격 단속 등 정책 변화도 두드러집니다.\n- **대형 딜·신약 승인과 2027년 판도 재편**: Novo의 CagriSema 승인 및 공격적 가격 정책, 6일 만에 87억 달러(biobucks) 계약을 이끌어낸 중국-스웨덴 siRNA 바이오텍 사례가 주목받았습니다. Sobi·Eisai 등 리더십 교체와 함께 2026년 결산 및 JPM 2027 아젠다 논의도 본격화되고 있습니다.\n- **생성형 AI의 실무 진입과 신뢰성 점검**: Enveda의 Anthropic 협업 및 IND 제출 활용, 항체 설계(Latent-X3)·생체분자 역접힘(ComplexMPNN) 등 연구·개발 실무 적용이 확대되고 있습니다. 동시에 구조 기반 생성 신약설계의 미해결 과제, Claude의 기이한 생물학적 추론, 의료 AI 평가 도구(SHAPE-AI) 등 검증 이슈도 함께 부각됐습니다.\n- **멀티오믹스·의료 영상 AI의 세분화**: 암 임상 멀티오믹스, 공간 오믹스, 단일세포 프로테오믹스 분석부터 폐암 CT, 심초음파, 호흡음, 희귀질환 표현형 진단까지 질환별 특화 AI 모델 연구가 폭넓게 이어졌습니다.\n\n### 종합 의견 및 전망\n\n연말과 JPM을 앞둔 바이오·헬스케어 업계는 **규제·임상 속도전, 신약·siRNA 중심의 상업적 경쟁, 그리고 AI의 실질적 검증**이라는 세 축으로 움직이고 있습니다. 특히 AI가 IND 제출과 항체·분자 설계 같은 실무 단계로 깊숙이 진입한 만큼, 2027년에는 기술의 화제성보다 **규제 수용성과 신뢰성, 임상적 효용을 입증하는 역량**이 핵심 경쟁력이 될 전망입니다.",
     "error": "",
     "auth_expired": false,
-    "summarized_at": "2026-12-18T06:04:37+09:00"
+    "summarized_at": "2026-12-19T06:04:27+09:00"
   }
 }
