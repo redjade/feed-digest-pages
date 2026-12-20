@@ -1,11 +1,11 @@
 {
   "meta": {
-    "digest_date": "2026-12-20",
+    "digest_date": "2026-12-21",
     "channel": "ai-labs",
     "channel_name": "AI Labs",
-    "window_start": "2026-12-19T06:00:00+09:00",
-    "window_end": "2026-12-20T06:00:00+09:00",
-    "built_at": "2026-12-20T06:03:29+09:00",
+    "window_start": "2026-12-20T06:00:00+09:00",
+    "window_end": "2026-12-21T06:00:00+09:00",
+    "built_at": "2026-12-21T06:03:32+09:00",
     "item_count": 0,
     "source_counts": {
       "openai_news": 0,
@@ -35,6 +35,6 @@
     "markdown": "해당 대상 기간에 수집된 글이 없어 트렌드 요약을 생성하지 않았습니다.",
     "error": "",
     "auth_expired": false,
-    "summarized_at": "2026-12-20T06:03:29+09:00"
+    "summarized_at": "2026-12-21T06:03:32+09:00"
   }
 }
