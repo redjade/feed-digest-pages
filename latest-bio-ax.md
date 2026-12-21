@@ -1,51 +1,88 @@
-# 일간 피드 다이제스트 — Bio × AX (2026-12-21)
+# 일간 피드 다이제스트 — Bio × AX (2026-12-22)
 
 - **채널**: Bio × AX (`bio-ax`)
-- **실행 일시**: 2026-12-21 06:03 KST
-- **대상 기간**: 2026-12-20 06:00:00 ~ 2026-12-21 06:00:00 KST
-- **총 수집 건수**: 20건 (The Curious Wavefunction 1건, Nature Drug Discovery 4건, Nature Computational Biology 15건)
+- **실행 일시**: 2026-12-22 05:51 KST
+- **대상 기간**: 2026-12-21 05:50:00 ~ 2026-12-22 05:50:00 KST
+- **총 수집 건수**: 61건 (Endpoints News 15건, STAT Biotech 1건, Nature Drug Discovery 10건, Nature Computational Biology 34건, arXiv q-bio.BM 1건)
 
-## The Curious Wavefunction (1건)
+## Endpoints News (15건)
 
-- [Drug design at the speed of thought](https://medchemash.substack.com/p/drug-design-at-the-speed-of-thought) — 2026-12-21 03:13 KST
+- [FDA drafts guidance on statistical methods for pediatric drug work](https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/) — 2026-12-22 04:34 KST
+- [GSK stops new enrollment of key ADC to probe sepsis concern](https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/) — 2026-12-22 04:19 KST
+- [Germany’s plan to sweeten rebate divides drugmakers’ investment plans](https://endpoints.news/germanys-plan-to-sweeten-rebate-divides-drugmakers-investment-plans/) — 2026-12-22 02:57 KST
+- [Artios Pharma, Diagonal Therapeutics file for IPOs to kick off 2027 listings](https://endpoints.news/artios-pharma-diagonal-therapeutics-file-for-ipos-to-kick-off-2027-listings/) — 2026-12-22 01:46 KST
+- [Amgen leans heavily into siRNAs with major Soufflé deal](https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/) — 2026-12-22 01:39 KST
+- [AstraZeneca ends Silence partnership; Cure Ventures' second fund](https://endpoints.news/astrazeneca-ends-silence-partnership-cure-ventures-second-fund/) — 2026-12-22 01:37 KST
+- [Congress passes year-end healthcare bill benefiting biosimilars and generics](https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/) — 2026-12-22 00:39 KST
+- [AbbVie expands its obesity pipeline with a $150M upfront deal in China](https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/) — 2026-12-22 00:07 KST
+- [QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS](https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/) — 2026-12-21 23:51 KST
+- [Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy](https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/) — 2026-12-21 21:37 KST
+- [FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients](https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/) — 2026-12-21 21:12 KST
+- [Novartis’ ianalumab fails as frontline therapy for immune blood disorder](https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/) — 2026-12-21 21:09 KST
+- [FDA rejects Camurus’ acromegaly drug for the third time](https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/) — 2026-12-21 20:57 KST
+- [Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M](https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/) — 2026-12-21 15:30 KST
+- [Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M](https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/) — 2026-12-21 12:12 KST
 
-## Nature Drug Discovery (4건)
+## STAT Biotech (1건)
 
-- [Machine learning-guided identification of CDK6-targeting compounds using QSAR, molecular docking, and molecular dynamics](https://www.nature.com/articles/s41598-026-84977-z) — 2026-12-20 09:00 KST
-- [Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb](https://www.nature.com/articles/s41598-026-68173-7) — 2026-12-20 09:00 KST
-- [Synthesis and preliminary biological and computational evaluation of tryptamine-derived indole-imidazole hybrids](https://www.nature.com/articles/s41598-026-82651-y) — 2026-12-20 09:00 KST
-- [Identification of 1,3-benzodioxole and benzoquinone derivatives from fermented Antrodia camphorata as effective cholinesterase inhibitors](https://www.nature.com/articles/s41598-026-81155-z) — 2026-12-20 09:00 KST
+- [STAT+: FDA raises concerns about bias with Praxis trial](https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/) — 2026-12-21 23:51 KST
 
-## Nature Computational Biology (15건)
+## Nature Drug Discovery (10건)
 
-- [Decoding the RNAi machinery of Ampelomyces mycoparasites and their plant pathogenic and mycoparasitic relatives](https://www.nature.com/articles/s41598-026-84955-5) — 2026-12-20 09:00 KST
-- [Evaluating scaffolding-oriented multi-agent large language model system for clinical interview training](https://www.nature.com/articles/s41746-026-03083-6) — 2026-12-20 09:00 KST
-- [Multi-criteria pruning with recovery and evidence-graph reconstruction for cardiovascular disease classification in prolonged ECG recordings](https://www.nature.com/articles/s41746-026-03608-z) — 2026-12-20 09:00 KST
-- [Digital pathology-based quantification of SARS-CoV-2 antigen in lung tissues of experimentally infected golden Syrian hamsters](https://www.nature.com/articles/s41598-026-85211-6) — 2026-12-20 09:00 KST
-- [Machine learning-guided identification of CDK6-targeting compounds using QSAR, molecular docking, and molecular dynamics](https://www.nature.com/articles/s41598-026-84977-z) — 2026-12-20 09:00 KST
-- [Cross-omic genetic architecture of epigenetic, proteomic, and metabolomic aging clocks](https://www.nature.com/articles/s41514-026-00625-w) — 2026-12-20 09:00 KST
-- [Temporal multiomics features outperform frontier large language models (LLMs) for Alzheimer’s disease blood biomarker discovery](https://www.nature.com/articles/s43856-026-02040-4) — 2026-12-20 09:00 KST
-- [MSABR-Net: multi-scale attention and boundary refinement for kidney stone segmentation and quantitative analysis of CT images](https://www.nature.com/articles/s41598-026-83241-8) — 2026-12-20 09:00 KST
-- [Adaptation depth varies across tasks in few-shot transfer from a frozen dermatology foundation model](https://www.nature.com/articles/s41598-026-84440-z) — 2026-12-20 09:00 KST
-- [Real-world evidence and artificial intelligence in the development of non-invasive biomarkers for precision oncology](https://www.nature.com/articles/s41698-026-01824-0) — 2026-12-20 09:00 KST
-- [Acoustic feature-based speech depression recognition using bidirectional LSTM and transformer architectures](https://www.nature.com/articles/s41598-026-80609-8) — 2026-12-20 09:00 KST
-- [Transcriptomic immune stratification of LUAD using putative exosome-related genes identifies POSTN as a potential target for anti-PD-1 combination therapy](https://www.nature.com/articles/s41598-026-82551-1) — 2026-12-20 09:00 KST
-- [Characterization of fetal cortical development using Spectral Analysis of Gyrification (SPANGY)](https://www.nature.com/articles/s42003-026-11606-w) — 2026-12-20 09:00 KST
-- [Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation](https://www.nature.com/articles/s41538-026-01342-0) — 2026-12-20 09:00 KST
-- [Author Correction: Benchmarking single-cell multi-modal data integrations](https://www.nature.com/articles/s41592-026-03425-y) — 2026-12-20 09:00 KST
+- [Efficacy and safety assessment of modified saengmaeksan in rodents as an antihypertensive agent](https://www.nature.com/articles/s41598-026-84253-0) — 2026-12-21 09:00 KST
+- [Microwave assisted synthesis of oxadiazole based bioactive analogs supported by In Vitro, in silico and DFT studies](https://www.nature.com/articles/s41598-026-83318-4) — 2026-12-21 09:00 KST
+- [A drug perturbation framework for therapeutic discovery in critical illness](https://www.nature.com/articles/s43856-026-02063-x) — 2026-12-21 09:00 KST
+- [Unveiling the anticancer potential of new ciprofloxacin/thiazole chalcone hybrids: design, synthesis​, and mechanistic study](https://www.nature.com/articles/s41598-026-79349-6) — 2026-12-21 09:00 KST
+- [Sensitivity profiling reveals consistent drug responses across preclinical neuroblastoma models](https://www.nature.com/articles/s41698-026-01838-8) — 2026-12-21 09:00 KST
+- [Low complexity, high reward](https://www.nature.com/articles/s41568-026-01016-9) — 2026-12-21 09:00 KST
+- [X-ray crystallographic fragment screening reveals novel and conformationally dynamic ligand-binding sites in Mycobacterium tuberculosis FtsZ](https://www.nature.com/articles/s44511-026-00009-5) — 2026-12-21 09:00 KST
+- [Effect of Ag/ZnO bimetallic nanocomposite synthesized using Aloe vera gel in inhibiting HT-29 colon cancer cell proliferation](https://www.nature.com/articles/s41598-026-85029-2) — 2026-12-21 09:00 KST
+- [Integrated screening of Lycium barbarum polyphenols as functional food ingredients for alleviating obesity-related lipid accumulation](https://www.nature.com/articles/s41538-026-01321-5) — 2026-12-21 09:00 KST
+- [Larvicidal efficacy of selected medicinal plant extracts against larvae of medically important malaria and arbovirus vectors](https://www.nature.com/articles/s41598-026-85191-7) — 2026-12-21 09:00 KST
 
-> **해당 기간 새 글 없음 (9개 소스)**: Decoding Bio, Bits in Bio, Owl Posting, Asimov Press, BowTiedBiotech, Endpoints News, STAT Biotech, Drug Discovery Trends, arXiv q-bio.BM
+## Nature Computational Biology (34건)
+
+- [Multi-sensor locomotion mode recognition for smart lower-limb prostheses using bilateral sEMG and IMU signals and a convolutional neural network](https://www.nature.com/articles/s41598-026-85182-8) — 2026-12-21 09:00 KST
+- [Identification of the critical state in multistep development of esophageal squamous cell carcinoma using single-cell network flow entropy](https://www.nature.com/articles/s41598-026-84477-0) — 2026-12-21 09:00 KST
+- [An unsupervised anomaly-based severity proxy for voice pathology assessment](https://www.nature.com/articles/s41598-026-83757-z) — 2026-12-21 09:00 KST
+- [Clinician engagement modifies effectiveness of AI-enabled ECG screening](https://www.nature.com/articles/s41746-026-03271-4) — 2026-12-21 09:00 KST
+- [Microwave assisted synthesis of oxadiazole based bioactive analogs supported by In Vitro, in silico and DFT studies](https://www.nature.com/articles/s41598-026-83318-4) — 2026-12-21 09:00 KST
+- [Adaptive prototype and context reasoning for self-supervised few-shot medical image segmentation](https://www.nature.com/articles/s41598-026-82907-7) — 2026-12-21 09:00 KST
+- [DNA Ark framework for cryptography-aware DNA storage in space biomanufacturing](https://www.nature.com/articles/s41526-026-00671-4) — 2026-12-21 09:00 KST
+- [Calibrating the AI-enabled cancer lab as a new instrument](https://www.nature.com/articles/s43018-026-01299-9) — 2026-12-21 09:00 KST
+- [AI and the autonomous future of cancer research labs](https://www.nature.com/articles/s43018-026-01310-3) — 2026-12-21 09:00 KST
+- [Deep learning-based automated localization of the midpalatal suture slice among adjacent axial CBCT sections](https://www.nature.com/articles/s41598-026-83846-z) — 2026-12-21 09:00 KST
+- [From non-targeted profiling to regulatory-relevant evidence: a tiered, multi-omics decision framework for cultivated meat safety](https://www.nature.com/articles/s41538-026-01304-6) — 2026-12-21 09:00 KST
+- [Secure watermarking framework for electrocardiogram using fuzzy and metaheuristic optimization techniques](https://www.nature.com/articles/s41598-026-82892-x) — 2026-12-21 09:00 KST
+- [Basketball motion target detection and tracking via pose estimation and graph convolution networks](https://www.nature.com/articles/s41598-026-83988-0) — 2026-12-21 09:00 KST
+- [Uncertainty-aware ischemic stroke lesion segmentation using multimodal deep learning and explainable artificial intelligence](https://www.nature.com/articles/s41598-026-85054-1) — 2026-12-21 09:00 KST
+- [LLM-assisted functional gene annotation](https://www.nature.com/articles/s41598-026-73722-1) — 2026-12-21 09:00 KST
+- [AI-enabled uncertainty-aware embryo ranking from time-lapse imaging for development-stage IVF decision support](https://www.nature.com/articles/s41598-026-84493-0) — 2026-12-21 09:00 KST
+- [Understanding and predicting highly pathogenic avian influenza outbreaks in India through spatio-temporal analysis and environmental risk modelling](https://www.nature.com/articles/s41598-026-83936-y) — 2026-12-21 09:00 KST
+- [Learning multi-view pyramidal representations via adaptive fusion and cascaded edge-aware attention for robust polyp segmentation](https://www.nature.com/articles/s41598-026-84250-3) — 2026-12-21 09:00 KST
+- [A drug perturbation framework for therapeutic discovery in critical illness](https://www.nature.com/articles/s43856-026-02063-x) — 2026-12-21 09:00 KST
+- [Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP](https://www.nature.com/articles/s43588-026-01102-w) — 2026-12-21 09:00 KST
+- [Template-based RNA structure prediction advanced through a blind code competition](https://www.nature.com/articles/s41592-026-03293-6) — 2026-12-21 09:00 KST
+- [Setting cell snapshots in motion](https://www.nature.com/articles/s43588-026-01110-w) — 2026-12-21 09:00 KST
+- [Artifical general intelligence is coming: taming it will require democratic reforms](https://www.nature.com/articles/d41586-026-04045-4) — 2026-12-21 09:00 KST
+- [Author Correction: Towards efficient perturbation for the noncoding genome](https://www.nature.com/articles/s41467-026-81061-y) — 2026-12-21 09:00 KST
+- [Boltz-1: democratizing biomolecular interaction modeling](https://www.nature.com/articles/s41592-026-03389-z) — 2026-12-21 09:00 KST
+- [Systematic evaluation of super-resolution methods in spatial transcriptomics](https://www.nature.com/articles/s41592-026-03396-0) — 2026-12-21 09:00 KST
+- [Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS-EM](https://www.nature.com/articles/s41592-026-03390-6) — 2026-12-21 09:00 KST
+- [An agentic AI spatial molecular foundation model of the brain](https://www.nature.com/articles/s41592-026-03322-4) — 2026-12-21 09:00 KST
+- [Multilayer regulatory network analysis identifies ABA- and kinase-associated drought response modules and putative miRNA regulatory interactions in peach (Prunus persica (L.) Batsch)](https://www.nature.com/articles/s41598-026-84593-x) — 2026-12-21 09:00 KST
+- [X-ray crystallographic fragment screening reveals novel and conformationally dynamic ligand-binding sites in Mycobacterium tuberculosis FtsZ](https://www.nature.com/articles/s44511-026-00009-5) — 2026-12-21 09:00 KST
+- [Tri-Encoder MoPoE-VAE for knee osteoarthritis severity grading with partial-input robustness](https://www.nature.com/articles/s41598-026-84858-5) — 2026-12-21 09:00 KST
+- [A temporal-physiologically constrained hierarchical ensemble model for multi-task upper-limb muscle fatigue estimation](https://www.nature.com/articles/s41598-026-85115-5) — 2026-12-21 09:00 KST
+- [Multi-omics insights on the disease trajectory linking COPD and lung cancer](https://www.nature.com/articles/s41598-026-67072-1) — 2026-12-21 09:00 KST
+- [A dual-channel deep learning model for rapid diagnosis and Gleason grading of prostate cancer](https://www.nature.com/articles/s41598-026-71985-2) — 2026-12-21 09:00 KST
+
+## arXiv q-bio.BM (1건)
+
+- [MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping](https://arxiv.org/abs/2612.00998) — 2026-12-21 14:00 KST
+
+> **해당 기간 새 글 없음 (7개 소스)**: Decoding Bio, The Curious Wavefunction, Bits in Bio, Owl Posting, Asimov Press, BowTiedBiotech, Drug Discovery Trends
 
 ## 하루치 트렌드와 방향 요약 및 의견
 
-### 핵심 흐름
-
-- **멀티오믹스 강세와 LLM의 역할 분화**: 노화 시계, 폐선암(LUAD) 면역 층화, 식품 마이크로바이옴 등 멀티오믹스 기반 연구가 두드러집니다. 임상 면담 훈련용 멀티에이전트 LLM처럼 교육 영역에서는 LLM 활용이 구체화되는 한편, 알츠하이머 혈액 바이오마커 발굴에서는 시계열 멀티오믹스가 최신 LLM을 앞선다는 결과가 제시되며 각 접근의 적합 영역이 구분되고 있습니다.
-- **임상 모달리티 전반의 정밀 AI와 전이학습 검증**: CT 신장결석 분할, 장시간 심전도(ECG) 심혈관 질환 분류, 디지털 병리 정량화, 음성 기반 우울증 인식 등 다양한 생체·임상 데이터에서 특화 모델 연구가 고도화되고 있습니다. 피부과 파운데이션 모델의 퓨샷(few-shot) 적응 깊이 분석과 실사용 근거(RWE)를 결합한 비침습 종양 바이오마커 논의처럼 현장 적용성을 점검하는 흐름도 뚜렷합니다.
-- **계산 신약 설계와 천연물·합성 탐색의 공존**: 신약 설계 가속화 담론과 함께 머신러닝·QSAR·분자 도킹·분자 동역학을 결합한 CDK6 표적 탐색 및 하이브리드 화합물 평가가 소개됐습니다. 동시에 히말라야 고산 약초와 발효 *Antrodia camphorata* 유래 콜린에스터라제 저해제 등 천연물 기반 활성 발굴도 병행되고 있습니다.
-
-### 종합 의견 및 전망
-
-오늘 흐름은 바이오·의료 AI가 범용 모델 도입 단계를 넘어 **도메인 특화 데이터와의 정밀한 결합**으로 성숙하고 있음을 보여줍니다. 시계열 멀티오믹스가 최신 LLM을 상회하거나 파운데이션 모델의 과제별 적응 깊이를 따지는 연구는, 향후 단순한 모델 규모보다 생물학적 표현력과 임상 맥락에 맞춘 설계가 핵심 경쟁력이 될 것임을 시사합니다. 신약 탐색 역시 계산 파이프라인과 천연물·합성 화학 검증이 상호 보완하며 속도를 높이는 방향이 지속될 전망입니다.
-
-_요약 생성: `agy (gemini-4-neon-high)`_
+_2단계 LLM 요약이 아직 실행되지 않았습니다. 실행하려면 `feed-digest summarize --channel bio-ax --date 2026-12-22` 를 사용하세요._

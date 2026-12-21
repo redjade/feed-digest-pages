@@ -1,19 +1,19 @@
 {
   "meta": {
-    "digest_date": "2026-12-21",
+    "digest_date": "2026-12-22",
     "channel": "ai-labs",
     "channel_name": "AI Labs",
-    "window_start": "2026-12-20T06:00:00+09:00",
-    "window_end": "2026-12-21T06:00:00+09:00",
-    "built_at": "2026-12-21T06:03:32+09:00",
-    "item_count": 0,
+    "window_start": "2026-12-21T05:50:00+09:00",
+    "window_end": "2026-12-22T05:50:00+09:00",
+    "built_at": "2026-12-22T05:51:54+09:00",
+    "item_count": 6,
     "source_counts": {
-      "openai_news": 0,
+      "openai_news": 3,
       "deepmind_blog": 0,
       "nvidia_blog": 0,
       "nvidia_dev": 0,
-      "anthropic_news": 0,
-      "anthropic_research": 0,
+      "anthropic_news": 2,
+      "anthropic_research": 1,
       "anthropic_engineering": 0
     },
     "source_names": {
@@ -27,14 +27,67 @@
     },
     "warnings": []
   },
-  "items": [],
-  "summary": {
-    "status": "ok",
-    "provider": "agy",
-    "model": "gemini-4-neon-high",
-    "markdown": "해당 대상 기간에 수집된 글이 없어 트렌드 요약을 생성하지 않았습니다.",
-    "error": "",
-    "auth_expired": false,
-    "summarized_at": "2026-12-21T06:03:32+09:00"
-  }
+  "items": [
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/voyager",
+      "channel": "ai-labs",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T23:00:00+09:00",
+      "published_ts": 1797861600
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/gpt-ada-physics",
+      "channel": "ai-labs",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published_at": "2026-12-21T15:00:00+09:00",
+      "published_ts": 1797832800
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/next-generation-game-development",
+      "channel": "ai-labs",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published_at": "2026-12-21T14:44:00+09:00",
+      "published_ts": 1797831840
+    },
+    {
+      "source": "anthropic_news",
+      "source_name": "Anthropic News",
+      "source_item_id": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "channel": "ai-labs",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published_at": "2026-12-21T09:00:00+09:00",
+      "published_ts": 1797811200
+    },
+    {
+      "source": "anthropic_research",
+      "source_name": "Anthropic Research",
+      "source_item_id": "https://www.anthropic.com/research/aligning-claude",
+      "channel": "ai-labs",
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "published_at": "2026-12-21T09:00:00+09:00",
+      "published_ts": 1797811200
+    },
+    {
+      "source": "anthropic_news",
+      "source_name": "Anthropic News",
+      "source_item_id": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "channel": "ai-labs",
+      "title": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "published_at": "2026-12-21T09:00:00+09:00",
+      "published_ts": 1797811200
+    }
+  ],
+  "summary": null
 }

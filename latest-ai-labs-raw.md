@@ -1,10 +1,23 @@
-# 일간 피드 다이제스트 — AI Labs (2026-12-21)
+# 일간 피드 다이제스트 — AI Labs (2026-12-22)
 
 - **채널**: AI Labs (`ai-labs`)
-- **실행 일시**: 2026-12-21 06:03 KST
-- **대상 기간**: 2026-12-20 06:00:00 ~ 2026-12-21 06:00:00 KST
-- **총 수집 건수**: 0건
+- **실행 일시**: 2026-12-22 05:51 KST
+- **대상 기간**: 2026-12-21 05:50:00 ~ 2026-12-22 05:50:00 KST
+- **총 수집 건수**: 6건 (OpenAI News 3건, Anthropic News 2건, Anthropic Research 1건)
 
-- 해당 기간 내 게시된 글이 없습니다.
+## OpenAI News (3건)
 
-> **해당 기간 새 글 없음 (7개 소스)**: OpenAI News, Google DeepMind, NVIDIA Blog, NVIDIA Developer, Anthropic News, Anthropic Research, Anthropic Engineering
+- [Introducing OpenAI Voyager](https://openai.com/index/voyager) — 2026-12-21 23:00 KST
+- [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) — 2026-12-21 15:00 KST
+- [The next generation of game development](https://openai.com/index/next-generation-game-development) — 2026-12-21 14:44 KST
+
+## Anthropic News (2건)
+
+- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — 2026-12-21 09:00 KST
+- [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution) — 2026-12-21 09:00 KST
+
+## Anthropic Research (1건)
+
+- [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude) — 2026-12-21 09:00 KST
+
+> **해당 기간 새 글 없음 (4개 소스)**: Google DeepMind, NVIDIA Blog, NVIDIA Developer, Anthropic Engineering
