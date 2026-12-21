@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:51:54+09:00",
+  "updated_at": "2026-12-22T05:53:40+09:00",
   "default_channel": "kr-dev",
   "base_url": "https://redjade.github.io/feed-digest-pages",
   "channels": [
@@ -9,8 +9,8 @@
       "description": "한국어 개발·AI 커뮤니티 데일리 (긱뉴스, 파이토치 KR)",
       "digest_date": "2026-12-22",
       "item_count": 70,
-      "summary_status": "none",
-      "summary_provider": "none",
+      "summary_status": "ok",
+      "summary_provider": "agy",
       "urls": {
         "home_url": "https://redjade.github.io/feed-digest-pages/",
         "raw_md": "https://redjade.github.io/feed-digest-pages/latest-kr-dev-raw.md",
@@ -27,8 +27,8 @@
       "description": "글로벌 AI 랩 공식 뉴스·연구·엔지니어링",
       "digest_date": "2026-12-22",
       "item_count": 6,
-      "summary_status": "none",
-      "summary_provider": "none",
+      "summary_status": "ok",
+      "summary_provider": "agy",
       "urls": {
         "home_url": "https://redjade.github.io/feed-digest-pages/",
         "raw_md": "https://redjade.github.io/feed-digest-pages/latest-ai-labs-raw.md",
@@ -45,8 +45,8 @@
       "description": "AI 신약개발·단백질 설계·TechBio 뉴스레터·일간지·논문",
       "digest_date": "2026-12-22",
       "item_count": 61,
-      "summary_status": "none",
-      "summary_provider": "none",
+      "summary_status": "ok",
+      "summary_provider": "agy",
       "urls": {
         "home_url": "https://redjade.github.io/feed-digest-pages/",
         "raw_md": "https://redjade.github.io/feed-digest-pages/latest-bio-ax-raw.md",
