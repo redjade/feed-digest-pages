@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "digest_date": "2026-12-23",
+    "channel": "ai-labs",
+    "channel_name": "AI Labs",
+    "window_start": "2026-12-22T05:50:00+09:00",
+    "window_end": "2026-12-23T05:50:00+09:00",
+    "built_at": "2026-12-23T05:51:54+09:00",
+    "item_count": 5,
+    "source_counts": {
+      "openai_news": 3,
+      "deepmind_blog": 1,
+      "nvidia_blog": 0,
+      "nvidia_dev": 0,
+      "anthropic_news": 0,
+      "anthropic_research": 1,
+      "anthropic_engineering": 0
+    },
+    "source_names": {
+      "openai_news": "OpenAI News",
+      "deepmind_blog": "Google DeepMind",
+      "nvidia_blog": "NVIDIA Blog",
+      "nvidia_dev": "NVIDIA Developer",
+      "anthropic_news": "Anthropic News",
+      "anthropic_research": "Anthropic Research",
+      "anthropic_engineering": "Anthropic Engineering"
+    },
+    "warnings": []
+  },
+  "items": [
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/chatgpt-financial-services-updates",
+      "channel": "ai-labs",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-23T04:00:00+09:00",
+      "published_ts": 1797966000
+    },
+    {
+      "source": "deepmind_blog",
+      "source_name": "Google DeepMind",
+      "source_item_id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "channel": "ai-labs",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published_at": "2026-12-22T23:02:46+09:00",
+      "published_ts": 1797948166
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/openai-safety-cases-update",
+      "channel": "ai-labs",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T21:00:00+09:00",
+      "published_ts": 1797940800
+    },
+    {
+      "source": "anthropic_research",
+      "source_name": "Anthropic Research",
+      "source_item_id": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "channel": "ai-labs",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "published_ts": 1797897600
+    },
+    {
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "channel": "ai-labs",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "published_ts": 1797897600
+    }
+  ],
+  "summary": null
+}

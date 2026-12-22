@@ -1,18 +1,18 @@
 {
   "meta": {
-    "digest_date": "2026-12-22",
+    "digest_date": "2026-12-23",
     "channel": "ai-labs",
     "channel_name": "AI Labs",
-    "window_start": "2026-12-21T05:50:00+09:00",
-    "window_end": "2026-12-22T05:50:00+09:00",
-    "built_at": "2026-12-22T05:51:54+09:00",
-    "item_count": 6,
+    "window_start": "2026-12-22T05:50:00+09:00",
+    "window_end": "2026-12-23T05:50:00+09:00",
+    "built_at": "2026-12-23T05:51:54+09:00",
+    "item_count": 5,
     "source_counts": {
       "openai_news": 3,
-      "deepmind_blog": 0,
+      "deepmind_blog": 1,
       "nvidia_blog": 0,
       "nvidia_dev": 0,
-      "anthropic_news": 2,
+      "anthropic_news": 0,
       "anthropic_research": 1,
       "anthropic_engineering": 0
     },
@@ -31,71 +31,53 @@
     {
       "source": "openai_news",
       "source_name": "OpenAI News",
-      "source_item_id": "https://openai.com/index/voyager",
+      "source_item_id": "https://openai.com/index/chatgpt-financial-services-updates",
       "channel": "ai-labs",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "published_at": "2026-12-21T23:00:00+09:00",
-      "published_ts": 1797861600
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-23T04:00:00+09:00",
+      "published_ts": 1797966000
+    },
+    {
+      "source": "deepmind_blog",
+      "source_name": "Google DeepMind",
+      "source_item_id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "channel": "ai-labs",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published_at": "2026-12-22T23:02:46+09:00",
+      "published_ts": 1797948166
     },
     {
       "source": "openai_news",
       "source_name": "OpenAI News",
-      "source_item_id": "https://openai.com/index/gpt-ada-physics",
+      "source_item_id": "https://openai.com/index/openai-safety-cases-update",
       "channel": "ai-labs",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "published_at": "2026-12-21T15:00:00+09:00",
-      "published_ts": 1797832800
-    },
-    {
-      "source": "openai_news",
-      "source_name": "OpenAI News",
-      "source_item_id": "https://openai.com/index/next-generation-game-development",
-      "channel": "ai-labs",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "published_at": "2026-12-21T14:44:00+09:00",
-      "published_ts": 1797831840
-    },
-    {
-      "source": "anthropic_news",
-      "source_name": "Anthropic News",
-      "source_item_id": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "channel": "ai-labs",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "published_at": "2026-12-21T09:00:00+09:00",
-      "published_ts": 1797811200
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T21:00:00+09:00",
+      "published_ts": 1797940800
     },
     {
       "source": "anthropic_research",
       "source_name": "Anthropic Research",
-      "source_item_id": "https://www.anthropic.com/research/aligning-claude",
+      "source_item_id": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
       "channel": "ai-labs",
-      "title": "Sharing our current approach to aligning Claude",
-      "url": "https://www.anthropic.com/research/aligning-claude",
-      "published_at": "2026-12-21T09:00:00+09:00",
-      "published_ts": 1797811200
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "published_ts": 1797897600
     },
     {
-      "source": "anthropic_news",
-      "source_name": "Anthropic News",
-      "source_item_id": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source": "openai_news",
+      "source_name": "OpenAI News",
+      "source_item_id": "https://openai.com/index/opening-an-openai-office-in-canada",
       "channel": "ai-labs",
-      "title": "Updating Claude’s constitution",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "published_at": "2026-12-21T09:00:00+09:00",
-      "published_ts": 1797811200
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "published_ts": 1797897600
     }
   ],
-  "summary": {
-    "status": "ok",
-    "provider": "agy",
-    "model": "gemini-4-neon-high",
-    "markdown": "### 핵심 흐름\n\n- **양대 AI 기업의 주요 발표 집중**: Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 선보였고, OpenAI도 OpenAI Voyager를 공개하며 두 선도 기업의 굵직한 발표가 하루에 집중되었습니다.\n- **모델 공개와 정렬·헌법의 동시 제시**: Anthropic은 새 모델 발표와 같은 시각에 Claude 정렬 접근법과 헌법(constitution) 업데이트를 나란히 공개했습니다. 모델 세대 교체와 함께 정렬 원칙과 기준의 투명한 공유를 병행하는 기조가 뚜렷합니다.\n- **기초 과학 및 게임 분야로의 적용 확장**: OpenAI는 GPT-Ada를 통한 물리학계의 오랜 난제 진전 사례와 차세대 게임 개발을 함께 조명하며, 과학 연구와 창작·엔터테인먼트 영역으로 AI 활용 폭을 넓히는 방향을 보였습니다.\n\n### 종합 의견 및 전망\n\n오늘 피드에서는 OpenAI와 Anthropic의 대비되는 메시지가 눈에 띕니다. Anthropic은 신규 모델군 출시와 더불어 정렬 방식 및 헌법 개정을 전면에 내세워 신뢰성과 원칙 정립에 무게를 두었고, OpenAI는 Voyager 공개와 함께 물리학 난제 연구 및 게임 개발 등 구체적인 도메인 확장을 부각했습니다. 향후 프런티어 AI 경쟁은 모델 업그레이드 자체를 넘어, 투명한 정렬 체계의 제시와 과학·산업 현장에서의 실질적 진전이라는 두 축으로 더욱 선명해질 전망입니다.",
-    "error": "",
-    "auth_expired": false,
-    "summarized_at": "2026-12-22T05:53:02+09:00"
-  }
+  "summary": null
 }
