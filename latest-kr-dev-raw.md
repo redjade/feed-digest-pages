@@ -1,64 +1,67 @@
-# 일간 피드 다이제스트 — KR Dev & AI (2026-12-23)
+# 일간 피드 다이제스트 — KR Dev & AI (2026-12-24)
 
 - **채널**: KR Dev & AI (`kr-dev`)
-- **실행 일시**: 2026-12-23 05:51 KST
-- **대상 기간**: 2026-12-22 05:50:00 ~ 2026-12-23 05:50:00 KST
-- **총 수집 건수**: 52건 (긱뉴스 45건, 파이토치 KR 읽을거리 7건)
+- **실행 일시**: 2026-12-24 05:51 KST
+- **대상 기간**: 2026-12-23 05:50:00 ~ 2026-12-24 05:50:00 KST
+- **총 수집 건수**: 55건 (긱뉴스 50건, 파이토치 KR 읽을거리 5건)
 
-## 긱뉴스 (45건)
+## 긱뉴스 (50건)
 
-- [골관절염으로 손상된 관절, 동물실험에서 주사 한 번으로 4~8주 만에 회복](https://news.hada.io/topic?id=39518) — 2026-12-23 04:31 KST
-- [Claude Opus 5.6, 예외 대상이 아니면 데이터 보관 필수](https://news.hada.io/topic?id=39517) — 2026-12-23 03:31 KST
-- [Astra, SAT 솔버 MARK에 실험 코드 통합 요청 거절](https://news.hada.io/topic?id=39516) — 2026-12-23 02:43 KST
-- [양성 질환인 자궁내막증은 암과 어디까지 닮았나?](https://news.hada.io/topic?id=39515) — 2026-12-23 02:40 KST
-- [Mistral, 과학 연구용 공개 AI와 시뮬레이션 도구를 만드는 연구팀 Mistral Discovery 출범](https://news.hada.io/topic?id=39514) — 2026-12-23 02:37 KST
-- [Bosch, 히트펌프 로컬 조회와 원격 제어용 공식 API 공개](https://news.hada.io/topic?id=39513) — 2026-12-23 01:36 KST
-- [Aurora 베타 공개, M1부터 M6까지 애플 실리콘 맥에 리눅스 설치 지원](https://news.hada.io/topic?id=39512) — 2026-12-23 01:33 KST
-- [Apple Container - Apple Silicon Mac에서 리눅스 컨테이너를 경량 가상 머신으로 실행 (2025)](https://news.hada.io/topic?id=39511) — 2026-12-22 23:31 KST
-- [Show GN: 아이의 서재 - 영유아를 위한 나이별 대출 순위](https://news.hada.io/topic?id=39509) — 2026-12-22 22:49 KST
-- [Show HN: EU의 MiFID II 규정 덕분에 개별 체결 내역까지 무료로 제공하는 주가 API, Sparcero](https://news.hada.io/topic?id=39508) — 2026-12-22 22:31 KST
-- [Flash를 죽인 공은 왜 Steve Jobs가 다 가져갔나?](https://news.hada.io/topic?id=39507) — 2026-12-22 22:02 KST
-- [Git 2.98 출시 - 3.0 기본값 변경 예고와 대규모 저장소 푸시 성능 개선](https://news.hada.io/topic?id=39505) — 2026-12-22 20:38 KST
-- [Ask HN: AI 관련 글을 제외한 첫 페이지를 하나 더 만들 수 없을까요?](https://news.hada.io/topic?id=39504) — 2026-12-22 20:35 KST
-- [Show GN: MUMU – 코딩 에이전트가 MCP로 그리고 사람이 화면에서 고치는 업무 흐름도](https://news.hada.io/topic?id=39503) — 2026-12-22 19:55 KST
-- [Anthropic Max 구독을 해지합니다](https://news.hada.io/topic?id=39501) — 2026-12-22 19:30 KST
-- [Ask HN: Claude Code에서 어디로 갈아타셨나요?](https://news.hada.io/topic?id=39497) — 2026-12-22 18:37 KST
-- [내 웹사이트 보안 감사를 맡겼더니 Claude가 XSS 검토를 멈추고 ‘Defense Access’ 등록을 제안](https://news.hada.io/topic?id=39496) — 2026-12-22 18:34 KST
-- [Show GN: Snowpost - 친구 트리에 편지를 걸면 트리가 자라는 크리스마스 게임](https://news.hada.io/topic?id=39494) — 2026-12-22 16:51 KST
-- [Anthropic의 Opus 5.6, 사용자가 자신의 가계도를 조사하던 중 안전장치로 응답 중단](https://news.hada.io/topic?id=39492) — 2026-12-22 16:31 KST
-- [미 연방의원 533명 중 459명, Anthropic 네트워크 관련 기록에 등장](https://news.hada.io/topic?id=39491) — 2026-12-22 15:33 KST
-- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://news.hada.io/topic?id=39490) — 2026-12-22 14:29 KST
-- [Show GN: Appcanto - 스토어·광고 수익을 한곳에 모으고 Claude·Cursor에서 조회하는 앱](https://news.hada.io/topic?id=39488) — 2026-12-22 13:50 KST
-- [DeepSeek의 저가 공세가 Anthropic의 AI 규제 로비를 부추겼을까?](https://news.hada.io/topic?id=39487) — 2026-12-22 13:44 KST
-- [Claude 5.6 사용기 - 단, Anthropic이 허락하는 일에 한해](https://news.hada.io/topic?id=39486) — 2026-12-22 13:41 KST
-- [Kimi K3.2 Flash 출시 - 100만 토큰 컨텍스트를 지원하는 저비용 멀티모달 모델](https://news.hada.io/topic?id=39485) — 2026-12-22 13:38 KST
-- [Show GN: ctrbute - 올해 오픈소스 기여자 한 분 한 분께 감사 인사를 전하고 싶어서 만든 GitHub 연감·결산](https://news.hada.io/topic?id=39483) — 2026-12-22 13:13 KST
-- [Meta, Anna’s Archive에서 받은 불법 복제 도서 82TiB를 토렌트로 재배포한 의혹](https://news.hada.io/topic?id=39481) — 2026-12-22 12:36 KST
-- [Daniel Litt “Opus 5.6에 산술기하학 질문하자 곧바로 5.5로 강등”](https://news.hada.io/topic?id=39480) — 2026-12-22 12:33 KST
-- [Show GN: packetracing - 시각화 디자인을 통한 워크플로우 이해하기](https://news.hada.io/topic?id=39478) — 2026-12-22 12:11 KST
-- [Show GN: SecondPhone – 남는 공폰을 AI가 쓰는 MCP 서버로](https://news.hada.io/topic?id=39474) — 2026-12-22 11:24 KST
-- [a16z의 2027년 빅 아이디어 46가지](https://news.hada.io/topic?id=39472) — 2026-12-22 10:50 KST
-- [2027년 데이터 엔지니어링 전망 - AI 에이전트가 데이터를 읽고 직접 행동하는 시대](https://news.hada.io/topic?id=39471) — 2026-12-22 10:40 KST
-- [스콧 갤러웨이의 2027년 전망 - AI 쇼핑 에이전트는 과대평가됐고, 이미 지은 데이터센터가 가장 귀하다](https://news.hada.io/topic?id=39470) — 2026-12-22 10:30 KST
-- [Starship 16차 비행, 부스터와 상단 우주선 모두 발사탑에서 회수 시도](https://news.hada.io/topic?id=39469) — 2026-12-22 09:42 KST
-- [Clef-2 - Qwen4 기반으로 추론 성능을 강화한 Cloudflare의 오픈소스 의사결정 모델](https://news.hada.io/topic?id=39468) — 2026-12-22 09:40 KST
-- [Claude, BPE 토크나이저 작성 도중 “안전 분류기가 응답을 막았다”](https://news.hada.io/topic?id=39467) — 2026-12-22 09:37 KST
-- [sherpa-onnx - 인터넷 없이 기기에서 실행하는 올인원 음성 AI 라이브러리](https://news.hada.io/topic?id=39466) — 2026-12-22 09:30 KST
-- [보안 패치만 받으며 ‘안정 버전’을 오래 쓰는 시대가 저물까?](https://news.hada.io/topic?id=39465) — 2026-12-22 09:12 KST
-- [개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요?](https://news.hada.io/topic?id=39464) — 2026-12-22 09:09 KST
-- [Show GN: artifact-renderer - AI에게 HTML 대신 JSON 스펙을 쓰게 하는 로컬 아티팩트 렌더러](https://news.hada.io/topic?id=39463) — 2026-12-22 08:44 KST
-- [commontraces - 코딩 에이전트의 실제 작업 기록을 모아 CC0으로 공개하는 프로젝트](https://news.hada.io/topic?id=39462) — 2026-12-22 08:32 KST
-- [AI가 난제를 풀어도 나는 수학의 미래가 두렵지 않다](https://news.hada.io/topic?id=39461) — 2026-12-22 07:44 KST
-- [Claude 구독을 끊는 대신 코딩 에이전트의 작업 기록을 공개하자](https://news.hada.io/topic?id=39460) — 2026-12-22 07:35 KST
-- [Claude Opus 5.6과 Claude Sonnet 5.6 시스템 카드 [PDF]](https://news.hada.io/topic?id=39457) — 2026-12-22 06:33 KST
-- [Google Antigravity 모바일 앱 출시 - 스마트폰에서 코딩 작업을 맡기고 변경 내역까지 검토](https://news.hada.io/topic?id=39456) — 2026-12-22 05:51 KST
+- [Show HN: MesmerTools 무료 TTS 생성기 - 내 기기에서 10가지 목소리로 텍스트 읽기](https://news.hada.io/topic?id=39579) — 2026-12-24 05:33 KST
+- [Show GN: Somewhere, 2AM - 수달이 되어 낯선 사람과 함께 쉬는 심야 마을 본문](https://news.hada.io/topic?id=39578) — 2026-12-24 05:12 KST
+- [AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과](https://news.hada.io/topic?id=39577) — 2026-12-24 04:38 KST
+- [Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진](https://news.hada.io/topic?id=39576) — 2026-12-24 04:35 KST
+- [발더스 게이트 II](https://news.hada.io/topic?id=39575) — 2026-12-24 03:43 KST
+- [Shellvetica, 폰트 안에서 실행되는 운영체제](https://news.hada.io/topic?id=39574) — 2026-12-24 03:40 KST
+- [GLM-5.4 - Z.ai의 첫 루프 트랜스포머 기반 플래그십 모델 가중치 공개](https://news.hada.io/topic?id=39573) — 2026-12-24 03:37 KST
+- [Anthropic, Claude 5.6부터 JSON 스키마 준수를 보장하지 않고 실패한 응답에도 과금한다고 발표](https://news.hada.io/topic?id=39572) — 2026-12-24 02:37 KST
+- [할리우드를 대표한 터프가이 겸 오스카 수상 감독 클린트 이스트우드, 96세로 별세](https://news.hada.io/topic?id=39571) — 2026-12-24 02:34 KST
+- [Show GN: co-Link - PC 블루투스 하나로 듀얼센스 햅틱과 LDAC 헤드폰 함께 쓰기](https://news.hada.io/topic?id=39570) — 2026-12-24 02:33 KST
+- [해커 뉴스의 문서화되지 않은 기능들](https://news.hada.io/topic?id=39569) — 2026-12-24 01:32 KST
+- [Show GN: ComfyUI 워크플로 한 번 실행 비용을 계산해 주는 도구](https://news.hada.io/topic?id=39568) — 2026-12-24 00:45 KST
+- [‘쓰라린 교훈’은 지금도 계속된다](https://news.hada.io/topic?id=39567) — 2026-12-24 00:35 KST
+- [Ask HN: ‘AI 안전과 가드레일’은 결국 우리를 디스토피아로 이끌까?](https://news.hada.io/topic?id=39566) — 2026-12-23 23:36 KST
+- [UTM 5, macOS 27의 Apple Virtualization에서 스냅샷과 일회용 VM 지원](https://news.hada.io/topic?id=39565) — 2026-12-23 23:33 KST
+- [Microsoft의 건물 윤곽선 데이터 14억 건을 분석해 보니](https://news.hada.io/topic?id=39564) — 2026-12-23 23:19 KST
+- [AI 탐지기는 글을 누가 썼는지보다 언제 썼는지를 구분하는 걸까?](https://news.hada.io/topic?id=39562) — 2026-12-23 22:36 KST
+- [Show GN: JPyRust - Java ↔ Python 브릿지를 같이 고민하며 만들어 갈 개발자를 찾습니다!](https://news.hada.io/topic?id=39561) — 2026-12-23 21:36 KST
+- [Tell HN: Claude가 내가 하는 일을 모조리 가로막는다](https://news.hada.io/topic?id=39559) — 2026-12-23 20:34 KST
+- [Show GN: 포토제니(PhotoJeni) - 각자의 휴대폰에서 함께 찍는 네컷 사진](https://news.hada.io/topic?id=39558) — 2026-12-23 20:28 KST
+- [Show GN: SETO - 내가 쓰는 버전이 어떤 취약점에 걸리는지 보여주는 표](https://news.hada.io/topic?id=39556) — 2026-12-23 18:25 KST
+- [Show GN: ops-harness - 여러 프로젝트를 한곳에서 관리하고, AI 에이전트가 맞는 프로젝트를 찾아 작업을 이어 ...](https://news.hada.io/topic?id=39555) — 2026-12-23 18:05 KST
+- [Mistral, 월 74.99달러에 Vibe 사용량을 Pro의 5배로 늘린 Max 요금제 출시](https://news.hada.io/topic?id=39554) — 2026-12-23 17:31 KST
+- [Show GN: Rotoscoper - 웹사이트의 모션까지 측정해서 재현하는 에이전트 스킬 (오픈소스)](https://news.hada.io/topic?id=39551) — 2026-12-23 16:30 KST
+- [Cloudflare, Responsible AI 페이지에서 고객 데이터를 LLM 학습에 쓰지 않는다는 문구 삭제](https://news.hada.io/topic?id=39548) — 2026-12-23 14:31 KST
+- [JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와 IDE CLI 발표](https://news.hada.io/topic?id=39547) — 2026-12-23 13:52 KST
+- [Show GN: SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B LLM 구동하기](https://news.hada.io/topic?id=39545) — 2026-12-23 12:25 KST
+- [뉴욕 주지사, 웹 크롤러 운영자의 신원 공개를 의무화하는 법안에 거부권 행사](https://news.hada.io/topic?id=39542) — 2026-12-23 10:31 KST
+- [성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도](https://news.hada.io/topic?id=39541) — 2026-12-23 10:20 KST
+- [대부분의 조언은 그 말을 한 사람에게는 맞다](https://news.hada.io/topic?id=39540) — 2026-12-23 10:10 KST
+- [연차를 이기는 건 의욕이다 - AI 시대의 주니어 엔지니어를 위한 조언](https://news.hada.io/topic?id=39539) — 2026-12-23 10:00 KST
+- [Show GN: PareKit - 파일을 서버로 보내지 않는 이미지·PDF 도구 모음](https://news.hada.io/topic?id=39538) — 2026-12-23 09:51 KST
+- [WeMM-Embedding-Omni - 문서와 이미지, 소리, 영상을 함께 검색하는 9억 파라미터 임베딩 모델](https://news.hada.io/topic?id=39537) — 2026-12-23 09:50 KST
+- [LangBot - 여러 메신저의 AI 봇과 자동화 작업을 한곳에서 관리하는 플랫폼](https://news.hada.io/topic?id=39536) — 2026-12-23 09:40 KST
+- [Blood - 네이티브 코드와 WebAssembly로 컴파일되는 시스템 프로그래밍 언어](https://news.hada.io/topic?id=39535) — 2026-12-23 09:31 KST
+- [Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드](https://news.hada.io/topic?id=39534) — 2026-12-23 09:30 KST
+- [놓치는 즐거움: 기술 피드는 덜 읽고 내 데이터로 직접 검증하기](https://news.hada.io/topic?id=39533) — 2026-12-23 09:22 KST
+- [작은 웹사이트를 찾기 어렵다면, 각자의 북마크를 공개하자 (2021)](https://news.hada.io/topic?id=39532) — 2026-12-23 09:19 KST
+- [프로그래밍 언어 이론 연구에서 생성형 AI를 어디까지 쓸 것인가](https://news.hada.io/topic?id=39531) — 2026-12-23 09:16 KST
+- [LLM으로 쓴 제보가 몰리며 치솟는 hyper의 보안 유지 비용](https://news.hada.io/topic?id=39530) — 2026-12-23 09:13 KST
+- [웹 콘텐츠에 Liquid Glass 효과를 적용하는 Apple의 비공개 CSS 속성](https://news.hada.io/topic?id=39529) — 2026-12-23 09:10 KST
+- [Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나](https://news.hada.io/article/anthropic-kicking-away-the-ladder) — 2026-12-23 09:07 KST
+- [Claude의 안전장치가 오히려 Anthropic에 대한 신뢰를 해칠까?](https://news.hada.io/topic?id=39527) — 2026-12-23 08:58 KST
+- [Ask HN: 2026년에 읽은 책 중 가장 좋았던 책은 무엇인가요?](https://news.hada.io/topic?id=39526) — 2026-12-23 08:56 KST
+- [Google이 밝힌 Gemini의 선두권 복귀 비결 - 오늘의 실패를 내일의 학습 과제로](https://news.hada.io/topic?id=39524) — 2026-12-23 08:53 KST
+- [나는 AI 기업의 통치에 동의하지 않는다](https://news.hada.io/topic?id=39523) — 2026-12-23 08:50 KST
+- [OpenRouter, AI 추론 제공사의 데이터 미보관 약속을 검증하는 Verified ZDR 도입](https://news.hada.io/topic?id=39522) — 2026-12-23 08:36 KST
+- [Tell HN: /newest에서 흥미로운 글을 추천해 주세요](https://news.hada.io/topic?id=39521) — 2026-12-23 08:33 KST
+- [Ask HN: 업무에서 Claude 사용을 중단할 계획인가요?](https://news.hada.io/topic?id=39520) — 2026-12-23 06:57 KST
+- [SpaceX, Starship 16차 비행에서 발사탑 하나로 1단과 2단 모두 회수](https://news.hada.io/topic?id=39519) — 2026-12-23 06:32 KST
 
-## 파이토치 KR 읽을거리 (7건)
+## 파이토치 KR 읽을거리 (5건)
 
-- [PaperDraw: 여러 AI 에이전트가 그린 논문 그림 시안 중 저자가 고른 것을 다듬어 LaTeX 원고에 넣는 도구](https://discuss.pytorch.kr/t/paperdraw-ai-latex/12902) — 2026-12-22 19:00 KST
-- [에이전틱 코딩이 수동 코딩보다 더 피로한 이유: 인지 연구로 설명한 Google 엔지니어의 가설과 작업 습관에 대한 가설 제안](https://discuss.pytorch.kr/t/google/12926) — 2026-12-22 15:30 KST
-- [Anthropic, 가격은 그대로인 Claude Opus 5.6과 Sonnet 5.6 출시 및 헌법 v2 공개 (단, Opus는 사전 학습 연구 차단)](https://discuss.pytorch.kr/t/anthropic-claude-opus-5-6-sonnet-5-6-v2-opus/12934) — 2026-12-22 14:00 KST
-- [How Agents Work – 오픈소스 AI 에이전트 34개의 설계 사례를 정리한 가이드와 스킬](https://discuss.pytorch.kr/t/how-agents-work-ai-34/12933) — 2026-12-22 13:42 KST
-- [Agent Skills로 에이전트 인가 표준의 빈자리 메우기: AAIF 블로그가 정리한 3가지 활용법과 4가지 한계](https://discuss.pytorch.kr/t/agent-skills-aaif-3-4/12922) — 2026-12-22 11:30 KST
-- [대화형 AI에 한글(HWP) 파일을 넣을 때: 네 가지 길에서 남는 것과 깨지는 것, 올린 뒤 1분 점검](https://discuss.pytorch.kr/t/ai-hwp-1/12931) — 2026-12-22 10:00 KST
-- [Meta, 32GB 메모리에서 1M 컨텍스트를 쓰는 30B 로컬 에이전트 모델 Muse Glimmer 1.5 공개 (단, 이미지 입력은 일부 엔진에 패치 필요)](https://discuss.pytorch.kr/t/meta-32gb-1m-30b-muse-glimmer-1-5/12912) — 2026-12-22 08:30 KST
+- [CryptoPerpML: 딥러닝 트레이딩 시스템의 누수 검증과 부분 체결 회계를 합성 데이터로 실행하는 PyTorch 프로젝트](https://discuss.pytorch.kr/t/cryptoperpml-pytorch/12909) — 2026-12-23 19:30 KST
+- [맥북에서도 돌아가는 4B 디퓨전 LLM, 학습부터 서빙까지 (trida-stack)](https://discuss.pytorch.kr/t/4b-llm-trida-stack/12953) — 2026-12-23 15:52 KST
+- [PSIVal: Meta가 소개한 몇 달 단위 개인 에이전트 평가, 자사 최고 모델 통과율 27.6% (단, 평가 세트는 비공개)](https://discuss.pytorch.kr/t/psival-meta-27-6/12829) — 2026-12-23 15:30 KST
+- [NVIDIA, Nemotron 3.5 Decision으로 코딩 에이전트가 더 작은 모델로 전환(Hand-off)하는 시점을 학습하여 비용을 절감한 사례 공유](https://discuss.pytorch.kr/t/nvidia-nemotron-3-5-decision-hand-off/12904) — 2026-12-23 11:30 KST
+- [Fish Audio, 전사 없이 통화 음성을 듣는 보이스 에이전트 모델 Realtime1-Mini와 턴 감지 모델 ATD 공개](https://discuss.pytorch.kr/t/fish-audio-realtime1-mini-atd/12919) — 2026-12-23 08:30 KST
