@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "digest_date": "2026-12-25",
+    "channel": "bio-ax",
+    "channel_name": "Bio × AX",
+    "window_start": "2026-12-24T05:50:00+09:00",
+    "window_end": "2026-12-25T05:50:00+09:00",
+    "built_at": "2026-12-25T05:51:53+09:00",
+    "item_count": 12,
+    "source_counts": {
+      "decodingbio": 0,
+      "medchemash": 0,
+      "bitsinbio": 0,
+      "owlposting": 0,
+      "asimov_press": 0,
+      "bowtiedbiotech": 1,
+      "endpoints": 1,
+      "stat_biotech": 0,
+      "drugdisc_trends": 0,
+      "nature_drug_discovery": 0,
+      "nature_compbio": 4,
+      "arxiv_qbio_bm": 6
+    },
+    "source_names": {
+      "decodingbio": "Decoding Bio",
+      "medchemash": "The Curious Wavefunction",
+      "bitsinbio": "Bits in Bio",
+      "owlposting": "Owl Posting",
+      "asimov_press": "Asimov Press",
+      "bowtiedbiotech": "BowTiedBiotech",
+      "endpoints": "Endpoints News",
+      "stat_biotech": "STAT Biotech",
+      "drugdisc_trends": "Drug Discovery Trends",
+      "nature_drug_discovery": "Nature Drug Discovery",
+      "nature_compbio": "Nature Computational Biology",
+      "arxiv_qbio_bm": "arXiv q-bio.BM"
+    },
+    "warnings": []
+  },
+  "items": [
+    {
+      "source": "bowtiedbiotech",
+      "source_name": "BowTiedBiotech",
+      "source_item_id": "https://bowtiedbiotech.substack.com/p/the-drug-worked-the-fda-said-no-ep",
+      "channel": "bio-ax",
+      "title": "The Drug Worked. The FDA Said No. | Ep. 1155",
+      "url": "https://bowtiedbiotech.substack.com/p/the-drug-worked-the-fda-said-no-ep",
+      "published_at": "2026-12-25T04:29:24+09:00",
+      "published_ts": 1798140564
+    },
+    {
+      "source": "endpoints",
+      "source_name": "Endpoints News",
+      "source_item_id": "https://endpoints.news/?p=603956",
+      "channel": "bio-ax",
+      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+      "url": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
+      "published_at": "2026-12-24T20:42:29+09:00",
+      "published_ts": 1798112549
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.17958v2",
+      "channel": "bio-ax",
+      "title": "FragBART: fragment-masked denoising for molecular generation with SAFE",
+      "url": "https://arxiv.org/abs/2612.17958",
+      "published_at": "2026-12-24T14:00:00+09:00",
+      "published_ts": 1798088400
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2609.27185v2",
+      "channel": "bio-ax",
+      "title": "Protein aggregation as a free-boundary problem. I. A coarse-grained model and its limits",
+      "url": "https://arxiv.org/abs/2609.27185",
+      "published_at": "2026-12-24T14:00:00+09:00",
+      "published_ts": 1798088400
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.31601v2",
+      "channel": "bio-ax",
+      "title": "Are protein structures predicted by AlphaFold2 physically realistic or artificial?",
+      "url": "https://arxiv.org/abs/2612.31601",
+      "published_at": "2026-12-24T14:00:00+09:00",
+      "published_ts": 1798088400
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.07960v2",
+      "channel": "bio-ax",
+      "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
+      "url": "https://arxiv.org/abs/2612.07960",
+      "published_at": "2026-12-24T14:00:00+09:00",
+      "published_ts": 1798088400
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.39648v1",
+      "channel": "bio-ax",
+      "title": "Local sheaf spectral analysis of protein-ligand binding energies",
+      "url": "https://arxiv.org/abs/2612.39648",
+      "published_at": "2026-12-24T14:00:00+09:00",
+      "published_ts": 1798088400
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.38435v1",
+      "channel": "bio-ax",
+      "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "url": "https://arxiv.org/abs/2612.38435",
+      "published_at": "2026-12-24T14:00:00+09:00",
+      "published_ts": 1798088400
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-85379-x",
+      "channel": "bio-ax",
+      "title": "PolypGuard: a confidence-guided selective refinement framework for robust colorectal polyp classification",
+      "url": "https://www.nature.com/articles/s41598-026-85379-x",
+      "published_at": "2026-12-24T09:00:00+09:00",
+      "published_ts": 1798070400
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41598-026-84524-w",
+      "channel": "bio-ax",
+      "title": "Phase-level action quality assessment of cricket batting technique using RGB and pose-based movement representations",
+      "url": "https://www.nature.com/articles/s41598-026-84524-w",
+      "published_at": "2026-12-24T09:00:00+09:00",
+      "published_ts": 1798070400
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s42003-026-11534-9",
+      "channel": "bio-ax",
+      "title": "Glydentify enables explainable prediction of glycosyltransferase donor substrates using deep learning",
+      "url": "https://www.nature.com/articles/s42003-026-11534-9",
+      "published_at": "2026-12-24T09:00:00+09:00",
+      "published_ts": 1798070400
+    },
+    {
+      "source": "nature_compbio",
+      "source_name": "Nature Computational Biology",
+      "source_item_id": "https://www.nature.com/articles/s41746-026-03625-y",
+      "channel": "bio-ax",
+      "title": "The scale-performance gap in personalized medicine",
+      "url": "https://www.nature.com/articles/s41746-026-03625-y",
+      "published_at": "2026-12-24T09:00:00+09:00",
+      "published_ts": 1798070400
+    }
+  ],
+  "summary": null
+}

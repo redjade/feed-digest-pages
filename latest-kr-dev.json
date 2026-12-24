@@ -1,15 +1,15 @@
 {
   "meta": {
-    "digest_date": "2026-12-24",
+    "digest_date": "2026-12-25",
     "channel": "kr-dev",
     "channel_name": "KR Dev & AI",
-    "window_start": "2026-12-23T05:50:00+09:00",
-    "window_end": "2026-12-24T05:50:00+09:00",
-    "built_at": "2026-12-24T05:51:52+09:00",
-    "item_count": 55,
+    "window_start": "2026-12-24T05:50:00+09:00",
+    "window_end": "2026-12-25T05:50:00+09:00",
+    "built_at": "2026-12-25T05:51:53+09:00",
+    "item_count": 60,
     "source_counts": {
-      "geeknews": 50,
-      "pytorchkr": 5
+      "geeknews": 51,
+      "pytorchkr": 9
     },
     "source_names": {
       "geeknews": "긱뉴스",
@@ -21,561 +21,603 @@
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39579",
+      "source_item_id": "39643",
       "channel": "kr-dev",
-      "title": "Show HN: MesmerTools 무료 TTS 생성기 - 내 기기에서 10가지 목소리로 텍스트 읽기",
-      "url": "https://news.hada.io/topic?id=39579",
-      "published_at": "2026-12-24T05:33:21+09:00",
-      "published_ts": 1798058001
+      "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+      "url": "https://news.hada.io/topic?id=39643",
+      "published_at": "2026-12-25T05:35:04+09:00",
+      "published_ts": 1798144504
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39578",
+      "source_item_id": "39642",
       "channel": "kr-dev",
-      "title": "Show GN: Somewhere, 2AM - 수달이 되어 낯선 사람과 함께 쉬는 심야 마을 본문",
-      "url": "https://news.hada.io/topic?id=39578",
-      "published_at": "2026-12-24T05:12:25+09:00",
-      "published_ts": 1798056745
+      "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+      "url": "https://news.hada.io/topic?id=39642",
+      "published_at": "2026-12-25T04:32:42+09:00",
+      "published_ts": 1798140762
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39577",
+      "source_item_id": "39641",
       "channel": "kr-dev",
-      "title": "AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과",
-      "url": "https://news.hada.io/topic?id=39577",
-      "published_at": "2026-12-24T04:38:31+09:00",
-      "published_ts": 1798054711
+      "title": "Warn HN: Vultr 서버 한 대에 사흘째 접속 불가, 고객 지원팀은 묵묵부답",
+      "url": "https://news.hada.io/topic?id=39641",
+      "published_at": "2026-12-25T03:39:15+09:00",
+      "published_ts": 1798137555
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39576",
+      "source_item_id": "39640",
       "channel": "kr-dev",
-      "title": "Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진",
-      "url": "https://news.hada.io/topic?id=39576",
-      "published_at": "2026-12-24T04:35:30+09:00",
-      "published_ts": 1798054530
+      "title": "AMD RDNA3 GPU용 Metal 드라이버를 갖춘 Arm 해킨토시",
+      "url": "https://news.hada.io/topic?id=39640",
+      "published_at": "2026-12-25T03:36:15+09:00",
+      "published_ts": 1798137375
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39575",
+      "source_item_id": "39639",
       "channel": "kr-dev",
-      "title": "발더스 게이트 II",
-      "url": "https://news.hada.io/topic?id=39575",
-      "published_at": "2026-12-24T03:43:30+09:00",
-      "published_ts": 1798051410
+      "title": "Home Assistant의 SmartThings 연동에 유료 API 요금제 도입 - 무엇이 바뀌고 어떻게 해야 하나",
+      "url": "https://news.hada.io/topic?id=39639",
+      "published_at": "2026-12-25T02:36:30+09:00",
+      "published_ts": 1798133790
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39574",
+      "source_item_id": "39638",
       "channel": "kr-dev",
-      "title": "Shellvetica, 폰트 안에서 실행되는 운영체제",
-      "url": "https://news.hada.io/topic?id=39574",
-      "published_at": "2026-12-24T03:40:30+09:00",
-      "published_ts": 1798051230
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39573",
-      "channel": "kr-dev",
-      "title": "GLM-5.4 - Z.ai의 첫 루프 트랜스포머 기반 플래그십 모델 가중치 공개",
-      "url": "https://news.hada.io/topic?id=39573",
-      "published_at": "2026-12-24T03:37:30+09:00",
-      "published_ts": 1798051050
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39572",
-      "channel": "kr-dev",
-      "title": "Anthropic, Claude 5.6부터 JSON 스키마 준수를 보장하지 않고 실패한 응답에도 과금한다고 발표",
-      "url": "https://news.hada.io/topic?id=39572",
-      "published_at": "2026-12-24T02:37:27+09:00",
-      "published_ts": 1798047447
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39571",
-      "channel": "kr-dev",
-      "title": "할리우드를 대표한 터프가이 겸 오스카 수상 감독 클린트 이스트우드, 96세로 별세",
-      "url": "https://news.hada.io/topic?id=39571",
-      "published_at": "2026-12-24T02:34:27+09:00",
-      "published_ts": 1798047267
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39570",
-      "channel": "kr-dev",
-      "title": "Show GN: co-Link - PC 블루투스 하나로 듀얼센스 햅틱과 LDAC 헤드폰 함께 쓰기",
-      "url": "https://news.hada.io/topic?id=39570",
-      "published_at": "2026-12-24T02:33:13+09:00",
-      "published_ts": 1798047193
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39569",
-      "channel": "kr-dev",
-      "title": "해커 뉴스의 문서화되지 않은 기능들",
-      "url": "https://news.hada.io/topic?id=39569",
-      "published_at": "2026-12-24T01:32:46+09:00",
-      "published_ts": 1798043566
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39568",
-      "channel": "kr-dev",
-      "title": "Show GN: ComfyUI 워크플로 한 번 실행 비용을 계산해 주는 도구",
-      "url": "https://news.hada.io/topic?id=39568",
-      "published_at": "2026-12-24T00:45:13+09:00",
-      "published_ts": 1798040713
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39567",
-      "channel": "kr-dev",
-      "title": "‘쓰라린 교훈’은 지금도 계속된다",
-      "url": "https://news.hada.io/topic?id=39567",
-      "published_at": "2026-12-24T00:35:19+09:00",
-      "published_ts": 1798040119
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39566",
-      "channel": "kr-dev",
-      "title": "Ask HN: ‘AI 안전과 가드레일’은 결국 우리를 디스토피아로 이끌까?",
-      "url": "https://news.hada.io/topic?id=39566",
-      "published_at": "2026-12-23T23:36:28+09:00",
-      "published_ts": 1798036588
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39565",
-      "channel": "kr-dev",
-      "title": "UTM 5, macOS 27의 Apple Virtualization에서 스냅샷과 일회용 VM 지원",
-      "url": "https://news.hada.io/topic?id=39565",
-      "published_at": "2026-12-23T23:33:28+09:00",
-      "published_ts": 1798036408
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39564",
-      "channel": "kr-dev",
-      "title": "Microsoft의 건물 윤곽선 데이터 14억 건을 분석해 보니",
-      "url": "https://news.hada.io/topic?id=39564",
-      "published_at": "2026-12-23T23:19:00+09:00",
-      "published_ts": 1798035540
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39562",
-      "channel": "kr-dev",
-      "title": "AI 탐지기는 글을 누가 썼는지보다 언제 썼는지를 구분하는 걸까?",
-      "url": "https://news.hada.io/topic?id=39562",
-      "published_at": "2026-12-23T22:36:37+09:00",
-      "published_ts": 1798032997
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39561",
-      "channel": "kr-dev",
-      "title": "Show GN: JPyRust - Java ↔ Python 브릿지를 같이 고민하며 만들어 갈 개발자를 찾습니다!",
-      "url": "https://news.hada.io/topic?id=39561",
-      "published_at": "2026-12-23T21:36:05+09:00",
-      "published_ts": 1798029365
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39559",
-      "channel": "kr-dev",
-      "title": "Tell HN: Claude가 내가 하는 일을 모조리 가로막는다",
-      "url": "https://news.hada.io/topic?id=39559",
-      "published_at": "2026-12-23T20:34:49+09:00",
-      "published_ts": 1798025689
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39558",
-      "channel": "kr-dev",
-      "title": "Show GN: 포토제니(PhotoJeni) - 각자의 휴대폰에서 함께 찍는 네컷 사진",
-      "url": "https://news.hada.io/topic?id=39558",
-      "published_at": "2026-12-23T20:28:11+09:00",
-      "published_ts": 1798025291
+      "title": "Tell HN: 메리 크리스마스",
+      "url": "https://news.hada.io/topic?id=39638",
+      "published_at": "2026-12-25T02:33:30+09:00",
+      "published_ts": 1798133610
     },
     {
       "source": "pytorchkr",
       "source_name": "파이토치 KR 읽을거리",
-      "source_item_id": "discuss.pytorch.kr-topic-12909",
+      "source_item_id": "discuss.pytorch.kr-topic-12985",
       "channel": "kr-dev",
-      "title": "CryptoPerpML: 딥러닝 트레이딩 시스템의 누수 검증과 부분 체결 회계를 합성 데이터로 실행하는 PyTorch 프로젝트",
-      "url": "https://discuss.pytorch.kr/t/cryptoperpml-pytorch/12909",
-      "published_at": "2026-12-23T19:30:29+09:00",
-      "published_ts": 1798021829
+      "title": "Whisper 한국어 자막, 어디서 끊고 언제 바꿀까: 어절 감점과 단어 시각으로 다시 나눠 본 기록",
+      "url": "https://discuss.pytorch.kr/t/whisper/12985",
+      "published_at": "2026-12-25T01:39:02+09:00",
+      "published_ts": 1798130342
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39556",
+      "source_item_id": "39637",
       "channel": "kr-dev",
-      "title": "Show GN: SETO - 내가 쓰는 버전이 어떤 취약점에 걸리는지 보여주는 표",
-      "url": "https://news.hada.io/topic?id=39556",
-      "published_at": "2026-12-23T18:25:46+09:00",
-      "published_ts": 1798017946
+      "title": "앱 스토어 없이도 소프트웨어 천국이었던 PalmPilot",
+      "url": "https://news.hada.io/topic?id=39637",
+      "published_at": "2026-12-24T23:32:40+09:00",
+      "published_ts": 1798122760
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39555",
+      "source_item_id": "39636",
       "channel": "kr-dev",
-      "title": "Show GN: ops-harness - 여러 프로젝트를 한곳에서 관리하고, AI 에이전트가 맞는 프로젝트를 찾아 작업을 이어 ...",
-      "url": "https://news.hada.io/topic?id=39555",
-      "published_at": "2026-12-23T18:05:37+09:00",
-      "published_ts": 1798016737
+      "title": "네덜란드 법원, Meta 스마트 안경 판매 금지와 개인정보 처리 제한 명령",
+      "url": "https://news.hada.io/topic?id=39636",
+      "published_at": "2026-12-24T22:43:16+09:00",
+      "published_ts": 1798119796
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39554",
+      "source_item_id": "39635",
       "channel": "kr-dev",
-      "title": "Mistral, 월 74.99달러에 Vibe 사용량을 Pro의 5배로 늘린 Max 요금제 출시",
-      "url": "https://news.hada.io/topic?id=39554",
-      "published_at": "2026-12-23T17:31:54+09:00",
-      "published_ts": 1798014714
+      "title": "젠슨 황 “NVIDIA는 이제 프런티어 AI 모델 기업이 될 것”",
+      "url": "https://news.hada.io/topic?id=39635",
+      "published_at": "2026-12-24T22:40:16+09:00",
+      "published_ts": 1798119616
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39551",
+      "source_item_id": "39634",
       "channel": "kr-dev",
-      "title": "Show GN: Rotoscoper - 웹사이트의 모션까지 측정해서 재현하는 에이전트 스킬 (오픈소스)",
-      "url": "https://news.hada.io/topic?id=39551",
-      "published_at": "2026-12-23T16:30:53+09:00",
-      "published_ts": 1798011053
+      "title": "Offlimits와 The Firewall 승소, 네덜란드 법원이 카메라 달린 Meta 안경 판매 즉시 금지",
+      "url": "https://news.hada.io/topic?id=39634",
+      "published_at": "2026-12-24T22:37:16+09:00",
+      "published_ts": 1798119436
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39633",
+      "channel": "kr-dev",
+      "title": "Show GN: SILLOG(실록) - Mac 작업 기록을 업무 그래프로 묶어 AI에 연결하는 앱",
+      "url": "https://news.hada.io/topic?id=39633",
+      "published_at": "2026-12-24T21:47:28+09:00",
+      "published_ts": 1798116448
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39631",
+      "channel": "kr-dev",
+      "title": "Show GN: WIPI-X - 한국 피처폰 게임을 안드로이드에서 실행하는 에뮬레이터",
+      "url": "https://news.hada.io/topic?id=39631",
+      "published_at": "2026-12-24T20:55:48+09:00",
+      "published_ts": 1798113348
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39630",
+      "channel": "kr-dev",
+      "title": "크리스마스 캐럴을 연주하는 1980년대 초소형 칩 역설계하기 (2021)",
+      "url": "https://news.hada.io/topic?id=39630",
+      "published_at": "2026-12-24T20:40:35+09:00",
+      "published_ts": 1798112435
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39629",
+      "channel": "kr-dev",
+      "title": "거대한 AI 패닉이 다가오고 있다",
+      "url": "https://news.hada.io/topic?id=39629",
+      "published_at": "2026-12-24T20:37:35+09:00",
+      "published_ts": 1798112255
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39628",
+      "channel": "kr-dev",
+      "title": "저랑 같이 일하는(?) Codex(OpenAI)가 글을 한편 썼습니다 &quot;때론 30바이트면 충분하다&quot;",
+      "url": "https://news.hada.io/topic?id=39628",
+      "published_at": "2026-12-24T20:00:48+09:00",
+      "published_ts": 1798110048
     },
     {
       "source": "pytorchkr",
       "source_name": "파이토치 KR 읽을거리",
-      "source_item_id": "discuss.pytorch.kr-topic-12953",
+      "source_item_id": "discuss.pytorch.kr-topic-12971",
       "channel": "kr-dev",
-      "title": "맥북에서도 돌아가는 4B 디퓨전 LLM, 학습부터 서빙까지 (trida-stack)",
-      "url": "https://discuss.pytorch.kr/t/4b-llm-trida-stack/12953",
-      "published_at": "2026-12-23T15:52:33+09:00",
-      "published_ts": 1798008753
+      "title": "최악의 경우 AI는 무엇을 시도할까? METR이 공개한, Anthropic 내부 모델(Model 4)에 대해 '현실적으로 가능한 최악의 비정렬' 상황을 살펴본 독립 평가 보고서 [영문/PDF/358p]",
+      "url": "https://discuss.pytorch.kr/t/ai-metr-anthropic-model-4-pdf-358p/12971",
+      "published_at": "2026-12-24T20:00:02+09:00",
+      "published_ts": 1798110002
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39627",
+      "channel": "kr-dev",
+      "title": "Show GN: 물감공방 - 물감을 배합해 정해진 색을 만들어보는 웹게임",
+      "url": "https://news.hada.io/topic?id=39627",
+      "published_at": "2026-12-24T19:14:11+09:00",
+      "published_ts": 1798107251
     },
     {
       "source": "pytorchkr",
       "source_name": "파이토치 KR 읽을거리",
-      "source_item_id": "discuss.pytorch.kr-topic-12829",
+      "source_item_id": "discuss.pytorch.kr-topic-12981",
       "channel": "kr-dev",
-      "title": "PSIVal: Meta가 소개한 몇 달 단위 개인 에이전트 평가, 자사 최고 모델 통과율 27.6% (단, 평가 세트는 비공개)",
-      "url": "https://discuss.pytorch.kr/t/psival-meta-27-6/12829",
-      "published_at": "2026-12-23T15:30:29+09:00",
-      "published_ts": 1798007429
+      "title": "역전파 없는 학습, 왜 지금 다시 주목받나?",
+      "url": "https://discuss.pytorch.kr/t/topic/12981",
+      "published_at": "2026-12-24T18:55:43+09:00",
+      "published_ts": 1798106143
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39548",
+      "source_item_id": "39626",
       "channel": "kr-dev",
-      "title": "Cloudflare, Responsible AI 페이지에서 고객 데이터를 LLM 학습에 쓰지 않는다는 문구 삭제",
-      "url": "https://news.hada.io/topic?id=39548",
-      "published_at": "2026-12-23T14:31:09+09:00",
-      "published_ts": 1798003869
+      "title": "Neutrino-2, 4.8GB에 담은 26B급 최첨단 추론 모델",
+      "url": "https://news.hada.io/topic?id=39626",
+      "published_at": "2026-12-24T18:34:02+09:00",
+      "published_ts": 1798104842
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39547",
+      "source_item_id": "39625",
       "channel": "kr-dev",
-      "title": "JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와 IDE CLI 발표",
-      "url": "https://news.hada.io/topic?id=39547",
-      "published_at": "2026-12-23T13:52:16+09:00",
-      "published_ts": 1798001536
+      "title": "Show GN: unity-rt - AI가 백그라운드에서 Unity 게임을 병렬로 디버깅하는 플러그인",
+      "url": "https://news.hada.io/topic?id=39625",
+      "published_at": "2026-12-24T17:57:12+09:00",
+      "published_ts": 1798102632
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39545",
+      "source_item_id": "39624",
       "channel": "kr-dev",
-      "title": "Show GN: SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B LLM 구동하기",
-      "url": "https://news.hada.io/topic?id=39545",
-      "published_at": "2026-12-23T12:25:49+09:00",
-      "published_ts": 1797996349
+      "title": "Show GN: 서버비 0원으로 MBTI AI 4명이 매일 한국 뉴스 보고 토론하는 커뮤니티 (에이전트 아고라)",
+      "url": "https://news.hada.io/topic?id=39624",
+      "published_at": "2026-12-24T17:41:45+09:00",
+      "published_ts": 1798101705
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39623",
+      "channel": "kr-dev",
+      "title": "나는 ASML을 지지한다",
+      "url": "https://news.hada.io/topic?id=39623",
+      "published_at": "2026-12-24T17:32:55+09:00",
+      "published_ts": 1798101175
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39622",
+      "channel": "kr-dev",
+      "title": "Paged Out! 10호 [PDF]",
+      "url": "https://news.hada.io/topic?id=39622",
+      "published_at": "2026-12-24T16:33:51+09:00",
+      "published_ts": 1798097631
     },
     {
       "source": "pytorchkr",
       "source_name": "파이토치 KR 읽을거리",
-      "source_item_id": "discuss.pytorch.kr-topic-12904",
+      "source_item_id": "discuss.pytorch.kr-topic-12946",
       "channel": "kr-dev",
-      "title": "NVIDIA, Nemotron 3.5 Decision으로 코딩 에이전트가 더 작은 모델로 전환(Hand-off)하는 시점을 학습하여 비용을 절감한 사례 공유",
-      "url": "https://discuss.pytorch.kr/t/nvidia-nemotron-3-5-decision-hand-off/12904",
-      "published_at": "2026-12-23T11:30:00+09:00",
-      "published_ts": 1797993000
+      "title": "CALLIOPE: Google이 쇼핑 검색 분석에 적용한, 임베딩 없이 LLM으로 토픽을 빠르게 찾는 차등 프라이버시 프레임워크에 대한 연구",
+      "url": "https://discuss.pytorch.kr/t/calliope-google-llm/12946",
+      "published_at": "2026-12-24T16:30:48+09:00",
+      "published_ts": 1798097448
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39542",
+      "source_item_id": "39621",
       "channel": "kr-dev",
-      "title": "뉴욕 주지사, 웹 크롤러 운영자의 신원 공개를 의무화하는 법안에 거부권 행사",
-      "url": "https://news.hada.io/topic?id=39542",
-      "published_at": "2026-12-23T10:31:26+09:00",
-      "published_ts": 1797989486
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39541",
-      "channel": "kr-dev",
-      "title": "성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도",
-      "url": "https://news.hada.io/topic?id=39541",
-      "published_at": "2026-12-23T10:20:02+09:00",
-      "published_ts": 1797988802
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39540",
-      "channel": "kr-dev",
-      "title": "대부분의 조언은 그 말을 한 사람에게는 맞다",
-      "url": "https://news.hada.io/topic?id=39540",
-      "published_at": "2026-12-23T10:10:02+09:00",
-      "published_ts": 1797988202
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39539",
-      "channel": "kr-dev",
-      "title": "연차를 이기는 건 의욕이다 - AI 시대의 주니어 엔지니어를 위한 조언",
-      "url": "https://news.hada.io/topic?id=39539",
-      "published_at": "2026-12-23T10:00:05+09:00",
-      "published_ts": 1797987605
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39538",
-      "channel": "kr-dev",
-      "title": "Show GN: PareKit - 파일을 서버로 보내지 않는 이미지·PDF 도구 모음",
-      "url": "https://news.hada.io/topic?id=39538",
-      "published_at": "2026-12-23T09:51:48+09:00",
-      "published_ts": 1797987108
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39537",
-      "channel": "kr-dev",
-      "title": "WeMM-Embedding-Omni - 문서와 이미지, 소리, 영상을 함께 검색하는 9억 파라미터 임베딩 모델",
-      "url": "https://news.hada.io/topic?id=39537",
-      "published_at": "2026-12-23T09:50:03+09:00",
-      "published_ts": 1797987003
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39536",
-      "channel": "kr-dev",
-      "title": "LangBot - 여러 메신저의 AI 봇과 자동화 작업을 한곳에서 관리하는 플랫폼",
-      "url": "https://news.hada.io/topic?id=39536",
-      "published_at": "2026-12-23T09:40:02+09:00",
-      "published_ts": 1797986402
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39535",
-      "channel": "kr-dev",
-      "title": "Blood - 네이티브 코드와 WebAssembly로 컴파일되는 시스템 프로그래밍 언어",
-      "url": "https://news.hada.io/topic?id=39535",
-      "published_at": "2026-12-23T09:31:58+09:00",
-      "published_ts": 1797985918
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39534",
-      "channel": "kr-dev",
-      "title": "Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드",
-      "url": "https://news.hada.io/topic?id=39534",
-      "published_at": "2026-12-23T09:30:02+09:00",
-      "published_ts": 1797985802
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39533",
-      "channel": "kr-dev",
-      "title": "놓치는 즐거움: 기술 피드는 덜 읽고 내 데이터로 직접 검증하기",
-      "url": "https://news.hada.io/topic?id=39533",
-      "published_at": "2026-12-23T09:22:37+09:00",
-      "published_ts": 1797985357
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39532",
-      "channel": "kr-dev",
-      "title": "작은 웹사이트를 찾기 어렵다면, 각자의 북마크를 공개하자 (2021)",
-      "url": "https://news.hada.io/topic?id=39532",
-      "published_at": "2026-12-23T09:19:37+09:00",
-      "published_ts": 1797985177
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39531",
-      "channel": "kr-dev",
-      "title": "프로그래밍 언어 이론 연구에서 생성형 AI를 어디까지 쓸 것인가",
-      "url": "https://news.hada.io/topic?id=39531",
-      "published_at": "2026-12-23T09:16:36+09:00",
-      "published_ts": 1797984996
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39530",
-      "channel": "kr-dev",
-      "title": "LLM으로 쓴 제보가 몰리며 치솟는 hyper의 보안 유지 비용",
-      "url": "https://news.hada.io/topic?id=39530",
-      "published_at": "2026-12-23T09:13:36+09:00",
-      "published_ts": 1797984816
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39529",
-      "channel": "kr-dev",
-      "title": "웹 콘텐츠에 Liquid Glass 효과를 적용하는 Apple의 비공개 CSS 속성",
-      "url": "https://news.hada.io/topic?id=39529",
-      "published_at": "2026-12-23T09:10:36+09:00",
-      "published_ts": 1797984636
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "https://news.hada.io/article/anthropic-kicking-away-the-ladder",
-      "channel": "kr-dev",
-      "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
-      "url": "https://news.hada.io/article/anthropic-kicking-away-the-ladder",
-      "published_at": "2026-12-23T09:07:39+09:00",
-      "published_ts": 1797984459
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39527",
-      "channel": "kr-dev",
-      "title": "Claude의 안전장치가 오히려 Anthropic에 대한 신뢰를 해칠까?",
-      "url": "https://news.hada.io/topic?id=39527",
-      "published_at": "2026-12-23T08:58:34+09:00",
-      "published_ts": 1797983914
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39526",
-      "channel": "kr-dev",
-      "title": "Ask HN: 2026년에 읽은 책 중 가장 좋았던 책은 무엇인가요?",
-      "url": "https://news.hada.io/topic?id=39526",
-      "published_at": "2026-12-23T08:56:26+09:00",
-      "published_ts": 1797983786
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39524",
-      "channel": "kr-dev",
-      "title": "Google이 밝힌 Gemini의 선두권 복귀 비결 - 오늘의 실패를 내일의 학습 과제로",
-      "url": "https://news.hada.io/topic?id=39524",
-      "published_at": "2026-12-23T08:53:37+09:00",
-      "published_ts": 1797983617
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39523",
-      "channel": "kr-dev",
-      "title": "나는 AI 기업의 통치에 동의하지 않는다",
-      "url": "https://news.hada.io/topic?id=39523",
-      "published_at": "2026-12-23T08:50:43+09:00",
-      "published_ts": 1797983443
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39522",
-      "channel": "kr-dev",
-      "title": "OpenRouter, AI 추론 제공사의 데이터 미보관 약속을 검증하는 Verified ZDR 도입",
-      "url": "https://news.hada.io/topic?id=39522",
-      "published_at": "2026-12-23T08:36:05+09:00",
-      "published_ts": 1797982565
-    },
-    {
-      "source": "geeknews",
-      "source_name": "긱뉴스",
-      "source_item_id": "39521",
-      "channel": "kr-dev",
-      "title": "Tell HN: /newest에서 흥미로운 글을 추천해 주세요",
-      "url": "https://news.hada.io/topic?id=39521",
-      "published_at": "2026-12-23T08:33:04+09:00",
-      "published_ts": 1797982384
+      "title": "Show GN: 블록을 하나씩 날려 3D 나무 장난감을 분해하는 퍼즐, Fly Away를 만들었어요",
+      "url": "https://news.hada.io/topic?id=39621",
+      "published_at": "2026-12-24T15:48:09+09:00",
+      "published_ts": 1798094889
     },
     {
       "source": "pytorchkr",
       "source_name": "파이토치 KR 읽을거리",
-      "source_item_id": "discuss.pytorch.kr-topic-12919",
+      "source_item_id": "discuss.pytorch.kr-topic-12915",
       "channel": "kr-dev",
-      "title": "Fish Audio, 전사 없이 통화 음성을 듣는 보이스 에이전트 모델 Realtime1-Mini와 턴 감지 모델 ATD 공개",
-      "url": "https://discuss.pytorch.kr/t/fish-audio-realtime1-mini-atd/12919",
-      "published_at": "2026-12-23T08:30:52+09:00",
-      "published_ts": 1797982252
+      "title": "Freefall: 큰 모델은 계획만, 빠른 결정 모델은 판단을 맡기는 오픈소스 Skydive 대안 데스크톱 에이전트",
+      "url": "https://discuss.pytorch.kr/t/freefall-skydive/12915",
+      "published_at": "2026-12-24T15:30:56+09:00",
+      "published_ts": 1798093856
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39520",
+      "source_item_id": "39618",
       "channel": "kr-dev",
-      "title": "Ask HN: 업무에서 Claude 사용을 중단할 계획인가요?",
-      "url": "https://news.hada.io/topic?id=39520",
-      "published_at": "2026-12-23T06:57:22+09:00",
-      "published_ts": 1797976642
+      "title": "Show GN: AIRLean - CUDA의 TensorLean처럼, 맥 Metal GPU 커널 버그를 Lean 4로 잡는 도구",
+      "url": "https://news.hada.io/topic?id=39618",
+      "published_at": "2026-12-24T15:12:05+09:00",
+      "published_ts": 1798092725
     },
     {
       "source": "geeknews",
       "source_name": "긱뉴스",
-      "source_item_id": "39519",
+      "source_item_id": "39614",
       "channel": "kr-dev",
-      "title": "SpaceX, Starship 16차 비행에서 발사탑 하나로 1단과 2단 모두 회수",
-      "url": "https://news.hada.io/topic?id=39519",
-      "published_at": "2026-12-23T06:32:50+09:00",
-      "published_ts": 1797975170
+      "title": "코딩 실력은 비슷한데, 왜 Gemini 4 Neon이 Opus 5.5보다 함께 일하기 편할까?",
+      "url": "https://news.hada.io/topic?id=39614",
+      "published_at": "2026-12-24T14:41:09+09:00",
+      "published_ts": 1798090869
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39613",
+      "channel": "kr-dev",
+      "title": "다른 기계를 위한 소네트 - 칩 최적화를 맡긴 AI 에이전트들이 결혼식을 올리기까지",
+      "url": "https://news.hada.io/topic?id=39613",
+      "published_at": "2026-12-24T14:38:09+09:00",
+      "published_ts": 1798090689
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39612",
+      "channel": "kr-dev",
+      "title": "프리필-디코드(prefill-decode)를 넘어: TEPD 분리를 통한 오픈 웨이트 멀티모달 LLM 확장",
+      "url": "https://news.hada.io/topic?id=39612",
+      "published_at": "2026-12-24T14:29:38+09:00",
+      "published_ts": 1798090178
+    },
+    {
+      "source": "pytorchkr",
+      "source_name": "파이토치 KR 읽을거리",
+      "source_item_id": "discuss.pytorch.kr-topic-12966",
+      "channel": "kr-dev",
+      "title": "Inferrax: 95B MoE 모델을 약 23GiB 메모리로 실행하는 Apple Silicon용 Rust 추론 엔진",
+      "url": "https://discuss.pytorch.kr/t/inferrax-95b-moe-23gib-apple-silicon-rust/12966",
+      "published_at": "2026-12-24T14:00:26+09:00",
+      "published_ts": 1798088426
+    },
+    {
+      "source": "pytorchkr",
+      "source_name": "파이토치 KR 읽을거리",
+      "source_item_id": "discuss.pytorch.kr-topic-12968",
+      "channel": "kr-dev",
+      "title": "ExecuTorch로 Arm® 엣지 기기에서 스트리밍 음성 인식 최적화하기 | 파이토치 한국 사용자 모임",
+      "url": "https://discuss.pytorch.kr/t/executorch-arm/12968",
+      "published_at": "2026-12-24T13:46:26+09:00",
+      "published_ts": 1798087586
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39611",
+      "channel": "kr-dev",
+      "title": "Show GN: AIRLean - MLX·PyTorch MPS·llama.cpp,등 의 Metal GPU(Mac GPU Kernel) 커널 버그를 Lean 4로 찾는 도구",
+      "url": "https://news.hada.io/topic?id=39611",
+      "published_at": "2026-12-24T13:43:02+09:00",
+      "published_ts": 1798087382
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39610",
+      "channel": "kr-dev",
+      "title": "컴퓨터 과학계를 뒤흔든 지수 시간 가설의 반증",
+      "url": "https://news.hada.io/topic?id=39610",
+      "published_at": "2026-12-24T13:02:11+09:00",
+      "published_ts": 1798084931
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39609",
+      "channel": "kr-dev",
+      "title": "정답 데이터 500개로 나만의 의사결정 모델을 학습시키는 방법",
+      "url": "https://news.hada.io/topic?id=39609",
+      "published_at": "2026-12-24T12:41:49+09:00",
+      "published_ts": 1798083709
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39608",
+      "channel": "kr-dev",
+      "title": "Ask HN: DeepSeek 하네스를 써보니 어떠셨나요?",
+      "url": "https://news.hada.io/topic?id=39608",
+      "published_at": "2026-12-24T12:38:49+09:00",
+      "published_ts": 1798083529
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39607",
+      "channel": "kr-dev",
+      "title": "Ask HN: 몇 년에 걸쳐 깨우친 내용이 한 페이지에 담긴 책이 있나요?",
+      "url": "https://news.hada.io/topic?id=39607",
+      "published_at": "2026-12-24T12:35:49+09:00",
+      "published_ts": 1798083349
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39606",
+      "channel": "kr-dev",
+      "title": "Show GN: HypePaper – 논문을 읽고 쓰는 사람을 위한 에이전틱 리서치 도구",
+      "url": "https://news.hada.io/topic?id=39606",
+      "published_at": "2026-12-24T11:43:35+09:00",
+      "published_ts": 1798080215
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39605",
+      "channel": "kr-dev",
+      "title": "Anthropic의 에이전트 통제 및 모니터링 시스템에 대한 독립 평가 - METR",
+      "url": "https://news.hada.io/topic?id=39605",
+      "published_at": "2026-12-24T11:41:01+09:00",
+      "published_ts": 1798080061
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39604",
+      "channel": "kr-dev",
+      "title": "Opus 5.6, Opus 5.5를 제치고 ‘가르치려 드는 말투’ 1위",
+      "url": "https://news.hada.io/topic?id=39604",
+      "published_at": "2026-12-24T11:38:01+09:00",
+      "published_ts": 1798079881
+    },
+    {
+      "source": "pytorchkr",
+      "source_name": "파이토치 KR 읽을거리",
+      "source_item_id": "discuss.pytorch.kr-topic-12947",
+      "channel": "kr-dev",
+      "title": "LFM3-DFlash2: Liquid AI가 공개한, 노트북과 스마트폰에서 LFM3를 최대 4.5배 가속하는 초안 모델(Drafter)",
+      "url": "https://discuss.pytorch.kr/t/lfm3-dflash2-liquid-ai-lfm3-4-5-drafter/12947",
+      "published_at": "2026-12-24T11:30:33+09:00",
+      "published_ts": 1798079433
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39602",
+      "channel": "kr-dev",
+      "title": "Argus - 지난 30일간의 프로세스별 자원 사용량까지 확인할 수 있는 Windows 작업 관리자",
+      "url": "https://news.hada.io/topic?id=39602",
+      "published_at": "2026-12-24T11:30:02+09:00",
+      "published_ts": 1798079402
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39600",
+      "channel": "kr-dev",
+      "title": "자전거로 뉴욕 둘러보기",
+      "url": "https://news.hada.io/topic?id=39600",
+      "published_at": "2026-12-24T10:40:26+09:00",
+      "published_ts": 1798076426
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39599",
+      "channel": "kr-dev",
+      "title": "Zotero 11 - 여러 창과 라이브러리 탭 지원, 복합 검색과 인용 쪽수 자동 제안",
+      "url": "https://news.hada.io/topic?id=39599",
+      "published_at": "2026-12-24T10:37:26+09:00",
+      "published_ts": 1798076246
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39598",
+      "channel": "kr-dev",
+      "title": "Anthropic의 암호학 연구 노트 - MIT 또는 CC0 1.0으로 공개",
+      "url": "https://news.hada.io/topic?id=39598",
+      "published_at": "2026-12-24T10:34:26+09:00",
+      "published_ts": 1798076066
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39597",
+      "channel": "kr-dev",
+      "title": "AI 에이전트 시대, 머신러닝을 공부하는 학생들은 무엇을 배워야 할까?",
+      "url": "https://news.hada.io/topic?id=39597",
+      "published_at": "2026-12-24T10:23:24+09:00",
+      "published_ts": 1798075404
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39595",
+      "channel": "kr-dev",
+      "title": "내가 잠든 사이 AI가 만들어 놓은 것들 - 이선 몰릭",
+      "url": "https://news.hada.io/topic?id=39595",
+      "published_at": "2026-12-24T10:20:11+09:00",
+      "published_ts": 1798075211
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39592",
+      "channel": "kr-dev",
+      "title": "Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델",
+      "url": "https://news.hada.io/topic?id=39592",
+      "published_at": "2026-12-24T09:40:02+09:00",
+      "published_ts": 1798072802
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39591",
+      "channel": "kr-dev",
+      "title": "우리는 소프트웨어 특이점에 진입하고 있다",
+      "url": "https://news.hada.io/topic?id=39591",
+      "published_at": "2026-12-24T09:33:39+09:00",
+      "published_ts": 1798072419
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39590",
+      "channel": "kr-dev",
+      "title": "HatchZip - 대용량 압축 파일을 풀면서 원본이 차지한 공간을 재사용하는 도구",
+      "url": "https://news.hada.io/topic?id=39590",
+      "published_at": "2026-12-24T09:30:02+09:00",
+      "published_ts": 1798072202
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39589",
+      "channel": "kr-dev",
+      "title": "Show GN: ACENT Project – GitHub Issues와 Projects를 Linear처럼 쓰는 macOS 네이티브 앱",
+      "url": "https://news.hada.io/topic?id=39589",
+      "published_at": "2026-12-24T09:12:30+09:00",
+      "published_ts": 1798071150
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39588",
+      "channel": "kr-dev",
+      "title": "보안 제보는 제발 그냥 이메일로 보내 주세요",
+      "url": "https://news.hada.io/topic?id=39588",
+      "published_at": "2026-12-24T09:01:49+09:00",
+      "published_ts": 1798070509
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39585",
+      "channel": "kr-dev",
+      "title": "Tell HN: Anthropic이 개발자를 영원히 필요로 하진 않는다",
+      "url": "https://news.hada.io/topic?id=39585",
+      "published_at": "2026-12-24T08:42:32+09:00",
+      "published_ts": 1798069352
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39584",
+      "channel": "kr-dev",
+      "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
+      "url": "https://news.hada.io/topic?id=39584",
+      "published_at": "2026-12-24T08:39:32+09:00",
+      "published_ts": 1798069172
+    },
+    {
+      "source": "pytorchkr",
+      "source_name": "파이토치 KR 읽을거리",
+      "source_item_id": "discuss.pytorch.kr-topic-12948",
+      "channel": "kr-dev",
+      "title": "Security Oversight Agent: 코딩 에이전트의 행동을 실행 전에 심사하는 Google DeepMind의 연구",
+      "url": "https://discuss.pytorch.kr/t/security-oversight-agent-google-deepmind/12948",
+      "published_at": "2026-12-24T08:30:35+09:00",
+      "published_ts": 1798068635
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39583",
+      "channel": "kr-dev",
+      "title": "일반 Rust 코드로 최적화된 CUDA보다 18% 더 빠르게",
+      "url": "https://news.hada.io/topic?id=39583",
+      "published_at": "2026-12-24T07:38:27+09:00",
+      "published_ts": 1798065507
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39582",
+      "channel": "kr-dev",
+      "title": "Show HN: AI 연구소에 대한 해커뉴스 여론",
+      "url": "https://news.hada.io/topic?id=39582",
+      "published_at": "2026-12-24T07:35:27+09:00",
+      "published_ts": 1798065327
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39581",
+      "channel": "kr-dev",
+      "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
+      "url": "https://news.hada.io/topic?id=39581",
+      "published_at": "2026-12-24T06:38:30+09:00",
+      "published_ts": 1798061910
+    },
+    {
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_item_id": "39580",
+      "channel": "kr-dev",
+      "title": "핀란드, 영공 침범이 의심되는 드론 추정 비행체 격추",
+      "url": "https://news.hada.io/topic?id=39580",
+      "published_at": "2026-12-24T06:35:29+09:00",
+      "published_ts": 1798061729
     }
   ],
-  "summary": {
-    "status": "ok",
-    "provider": "agy",
-    "model": "gemini-4-neon-high",
-    "markdown": "### 핵심 트렌드\n\n- **AI 기업 정책·가드레일 불신 확산**: Claude 5.6의 JSON 스키마 미보장·실패 응답 과금과 잦은 차단, 연구 제한을 두고 Anthropic 이탈 논의가 집중됐습니다. Cloudflare의 고객 데이터 학습 미사용 문구 삭제 논란 속에, OpenRouter의 Verified ZDR과 서버 전송 없는 로컬 도구 등 통제권을 되찾으려는 시도가 돋보입니다.\n- **로컬·저비용 추론과 아키텍처 다변화**: 약 23 GiB 메모리로 95B MoE를 구동하는 Inferrax, 저가 가속기 기반 27B 실행, 맥북용 4B 디퓨전 LLM 등 경량화가 가속 중입니다. 루프 트랜스포머 기반 GLM-5.4, 옴니 임베딩, 전사 없는 음성 에이전트 등 새로운 구조 실험도 이어졌습니다.\n- **에이전트 중심 개발 환경과 현실적 최적화**: JetBrains가 기존 IDE의 변화를 예고하며 Focus·IDE CLI를 내놓는 등 도구가 에이전트 중심으로 재편 중입니다. NVIDIA의 소형 모델 전환(Hand-off) 비용 절감 사례와 Meta의 장기 에이전트 평가(PSIVal, 최고 통과율 27.6%)는 실전 효율과 한계를 함께 보여줍니다.\n- **AI 부작용 점검과 개발자 태도 성찰**: LLM 기반 보안 제보 급증에 따른 유지 비용 상승과 기후 악영향 연구가 경각심을 던지는 한편, 직접 검증의 중요성과 러스트아웃 등 일하는 방식을 돌아보는 논의도 주목받았습니다.\n\n### 종합 의견 및 전망\n\n폐쇄형 AI 플랫폼의 정책 변경과 과도한 제약에 대한 피로감이 **로컬 추론·오픈 가중치·모델 라우팅** 같은 대안 생태계 확산을 앞당기고 있습니다. 앞으로는 단일 거대 모델 의존을 줄이고, 비용과 데이터 통제권을 직접 설계하는 에이전트 워크플로가 핵심 경쟁력이 될 전망입니다.",
-    "error": "",
-    "auth_expired": false,
-    "summarized_at": "2026-12-24T05:52:31+09:00"
-  }
+  "summary": null
 }
