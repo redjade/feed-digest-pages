@@ -11,4 +11,6 @@
 
 ## 하루치 트렌드와 방향 요약 및 의견
 
-_2단계 LLM 요약이 아직 실행되지 않았습니다. 실행하려면 `feed-digest summarize --channel ai-labs --date 2026-12-25` 를 사용하세요._
+해당 대상 기간에 수집된 글이 없어 트렌드 요약을 생성하지 않았습니다.
+
+_요약 생성: `agy (gemini-4-neon-high)`_
