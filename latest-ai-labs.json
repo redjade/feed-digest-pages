@@ -28,5 +28,13 @@
     "warnings": []
   },
   "items": [],
-  "summary": null
+  "summary": {
+    "status": "ok",
+    "provider": "agy",
+    "model": "gemini-4-neon-high",
+    "markdown": "해당 대상 기간에 수집된 글이 없어 트렌드 요약을 생성하지 않았습니다.",
+    "error": "",
+    "auth_expired": false,
+    "summarized_at": "2026-12-26T05:52:39+09:00"
+  }
 }
