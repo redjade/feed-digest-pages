@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "digest_date": "2026-12-26",
+    "channel": "bio-ax",
+    "channel_name": "Bio × AX",
+    "window_start": "2026-12-25T05:50:00+09:00",
+    "window_end": "2026-12-26T05:50:00+09:00",
+    "built_at": "2026-12-26T05:51:54+09:00",
+    "item_count": 2,
+    "source_counts": {
+      "decodingbio": 0,
+      "medchemash": 0,
+      "bitsinbio": 0,
+      "owlposting": 0,
+      "asimov_press": 0,
+      "bowtiedbiotech": 1,
+      "endpoints": 0,
+      "stat_biotech": 0,
+      "drugdisc_trends": 0,
+      "nature_drug_discovery": 0,
+      "nature_compbio": 0,
+      "arxiv_qbio_bm": 1
+    },
+    "source_names": {
+      "decodingbio": "Decoding Bio",
+      "medchemash": "The Curious Wavefunction",
+      "bitsinbio": "Bits in Bio",
+      "owlposting": "Owl Posting",
+      "asimov_press": "Asimov Press",
+      "bowtiedbiotech": "BowTiedBiotech",
+      "endpoints": "Endpoints News",
+      "stat_biotech": "STAT Biotech",
+      "drugdisc_trends": "Drug Discovery Trends",
+      "nature_drug_discovery": "Nature Drug Discovery",
+      "nature_compbio": "Nature Computational Biology",
+      "arxiv_qbio_bm": "arXiv q-bio.BM"
+    },
+    "warnings": []
+  },
+  "items": [
+    {
+      "source": "bowtiedbiotech",
+      "source_name": "BowTiedBiotech",
+      "source_item_id": "https://bowtiedbiotech.substack.com/p/your-weekly-biotech-news-fix-ep-1156",
+      "channel": "bio-ax",
+      "title": "Your Weekly Biotech News Fix | Ep. 1156",
+      "url": "https://bowtiedbiotech.substack.com/p/your-weekly-biotech-news-fix-ep-1156",
+      "published_at": "2026-12-26T01:30:50+09:00",
+      "published_ts": 1798216250
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2611.37495v3",
+      "channel": "bio-ax",
+      "title": "CytoCoScientist: Drift-Resistant Autonomous Biological Discovery with Re$^2$Act",
+      "url": "https://arxiv.org/abs/2611.37495",
+      "published_at": "2026-12-25T14:00:00+09:00",
+      "published_ts": 1798174800
+    }
+  ],
+  "summary": null
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:52:50+09:00",
+  "updated_at": "2026-12-26T05:51:55+09:00",
   "default_channel": "kr-dev",
   "base_url": "https://redjade.github.io/feed-digest-pages",
   "channels": [
@@ -7,10 +7,10 @@
       "id": "kr-dev",
       "name": "KR Dev & AI",
       "description": "한국어 개발·AI 커뮤니티 데일리 (긱뉴스, 파이토치 KR)",
-      "digest_date": "2026-12-25",
-      "item_count": 60,
-      "summary_status": "ok",
-      "summary_provider": "agy",
+      "digest_date": "2026-12-26",
+      "item_count": 54,
+      "summary_status": "none",
+      "summary_provider": "none",
       "urls": {
         "home_url": "https://redjade.github.io/feed-digest-pages/",
         "raw_md": "https://redjade.github.io/feed-digest-pages/latest-kr-dev-raw.md",
@@ -25,10 +25,10 @@
       "id": "ai-labs",
       "name": "AI Labs",
       "description": "글로벌 AI 랩 공식 뉴스·연구·엔지니어링",
-      "digest_date": "2026-12-25",
+      "digest_date": "2026-12-26",
       "item_count": 0,
-      "summary_status": "ok",
-      "summary_provider": "agy",
+      "summary_status": "none",
+      "summary_provider": "none",
       "urls": {
         "home_url": "https://redjade.github.io/feed-digest-pages/",
         "raw_md": "https://redjade.github.io/feed-digest-pages/latest-ai-labs-raw.md",
@@ -43,10 +43,10 @@
       "id": "bio-ax",
       "name": "Bio × AX",
       "description": "AI 신약개발·단백질 설계·TechBio 뉴스레터·일간지·논문",
-      "digest_date": "2026-12-25",
-      "item_count": 12,
-      "summary_status": "ok",
-      "summary_provider": "agy",
+      "digest_date": "2026-12-26",
+      "item_count": 2,
+      "summary_status": "none",
+      "summary_provider": "none",
       "urls": {
         "home_url": "https://redjade.github.io/feed-digest-pages/",
         "raw_md": "https://redjade.github.io/feed-digest-pages/latest-bio-ax-raw.md",
@@ -148,6 +148,15 @@
     "2026-12-25-bio-ax.raw.md",
     "2026-12-25-kr-dev.json",
     "2026-12-25-kr-dev.md",
-    "2026-12-25-kr-dev.raw.md"
+    "2026-12-25-kr-dev.raw.md",
+    "2026-12-26-ai-labs.json",
+    "2026-12-26-ai-labs.md",
+    "2026-12-26-ai-labs.raw.md",
+    "2026-12-26-bio-ax.json",
+    "2026-12-26-bio-ax.md",
+    "2026-12-26-bio-ax.raw.md",
+    "2026-12-26-kr-dev.json",
+    "2026-12-26-kr-dev.md",
+    "2026-12-26-kr-dev.raw.md"
   ]
 }
