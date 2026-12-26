@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "digest_date": "2026-12-27",
+    "channel": "bio-ax",
+    "channel_name": "Bio × AX",
+    "window_start": "2026-12-26T05:50:00+09:00",
+    "window_end": "2026-12-27T05:50:00+09:00",
+    "built_at": "2026-12-27T05:51:13+09:00",
+    "item_count": 1,
+    "source_counts": {
+      "decodingbio": 0,
+      "medchemash": 1,
+      "bitsinbio": 0,
+      "owlposting": 0,
+      "asimov_press": 0,
+      "bowtiedbiotech": 0,
+      "endpoints": 0,
+      "stat_biotech": 0,
+      "drugdisc_trends": 0,
+      "nature_drug_discovery": 0,
+      "nature_compbio": 0,
+      "arxiv_qbio_bm": 0
+    },
+    "source_names": {
+      "decodingbio": "Decoding Bio",
+      "medchemash": "The Curious Wavefunction",
+      "bitsinbio": "Bits in Bio",
+      "owlposting": "Owl Posting",
+      "asimov_press": "Asimov Press",
+      "bowtiedbiotech": "BowTiedBiotech",
+      "endpoints": "Endpoints News",
+      "stat_biotech": "STAT Biotech",
+      "drugdisc_trends": "Drug Discovery Trends",
+      "nature_drug_discovery": "Nature Drug Discovery",
+      "nature_compbio": "Nature Computational Biology",
+      "arxiv_qbio_bm": "arXiv q-bio.BM"
+    },
+    "warnings": [
+      "Nature Drug Discovery: 대상 기간 내 성공한 수집 이력이 없습니다.",
+      "Nature Computational Biology: 대상 기간 내 성공한 수집 이력이 없습니다."
+    ]
+  },
+  "items": [
+    {
+      "source": "medchemash",
+      "source_name": "The Curious Wavefunction",
+      "source_item_id": "https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist",
+      "channel": "bio-ax",
+      "title": "How an AI and a medicinal chemist can work together",
+      "url": "https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist",
+      "published_at": "2026-12-27T00:21:34+09:00",
+      "published_ts": 1798298494
+    }
+  ],
+  "summary": null
+}
