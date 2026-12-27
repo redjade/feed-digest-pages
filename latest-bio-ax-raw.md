@@ -1,9 +1,9 @@
-# 일간 피드 다이제스트 — Bio × AX (2026-12-27)
+# 일간 피드 다이제스트 — Bio × AX (2026-12-28)
 
 - **채널**: Bio × AX (`bio-ax`)
-- **실행 일시**: 2026-12-27 05:51 KST
-- **대상 기간**: 2026-12-26 05:50:00 ~ 2026-12-27 05:50:00 KST
-- **총 수집 건수**: 1건 (The Curious Wavefunction 1건)
+- **실행 일시**: 2026-12-28 05:51 KST
+- **대상 기간**: 2026-12-27 05:50:00 ~ 2026-12-28 05:50:00 KST
+- **총 수집 건수**: 2건 (The Curious Wavefunction 1건, BowTiedBiotech 1건)
 
 > **수집 커버리지 참고**
 > - Nature Drug Discovery: 대상 기간 내 성공한 수집 이력이 없습니다.
@@ -11,6 +11,10 @@
 
 ## The Curious Wavefunction (1건)
 
-- [How an AI and a medicinal chemist can work together](https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist) — 2026-12-27 00:21 KST
+- [Sol Snyder (1938-2026)](https://medchemash.substack.com/p/sol-snyder-1938-2026) — 2026-12-27 08:11 KST
 
-> **해당 기간 새 글 없음 (11개 소스)**: Decoding Bio, Bits in Bio, Owl Posting, Asimov Press, BowTiedBiotech, Endpoints News, STAT Biotech, Drug Discovery Trends, Nature Drug Discovery, Nature Computational Biology, arXiv q-bio.BM
+## BowTiedBiotech (1건)
+
+- [Biotech Market Dynamics and Therapeutic Innovations | Ep. 1157](https://bowtiedbiotech.substack.com/p/biotech-market-dynamics-and-therapeutic) — 2026-12-28 04:30 KST
+
+> **해당 기간 새 글 없음 (10개 소스)**: Decoding Bio, Bits in Bio, Owl Posting, Asimov Press, Endpoints News, STAT Biotech, Drug Discovery Trends, Nature Drug Discovery, Nature Computational Biology, arXiv q-bio.BM
