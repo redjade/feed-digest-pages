@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "digest_date": "2026-12-29",
+    "channel": "bio-ax",
+    "channel_name": "Bio × AX",
+    "window_start": "2026-12-28T05:50:00+09:00",
+    "window_end": "2026-12-29T05:50:00+09:00",
+    "built_at": "2026-12-29T05:52:05+09:00",
+    "item_count": 2,
+    "source_counts": {
+      "decodingbio": 0,
+      "medchemash": 0,
+      "bitsinbio": 0,
+      "owlposting": 0,
+      "asimov_press": 0,
+      "bowtiedbiotech": 1,
+      "endpoints": 1,
+      "stat_biotech": 0,
+      "drugdisc_trends": 0,
+      "nature_drug_discovery": 0,
+      "nature_compbio": 0,
+      "arxiv_qbio_bm": 0
+    },
+    "source_names": {
+      "decodingbio": "Decoding Bio",
+      "medchemash": "The Curious Wavefunction",
+      "bitsinbio": "Bits in Bio",
+      "owlposting": "Owl Posting",
+      "asimov_press": "Asimov Press",
+      "bowtiedbiotech": "BowTiedBiotech",
+      "endpoints": "Endpoints News",
+      "stat_biotech": "STAT Biotech",
+      "drugdisc_trends": "Drug Discovery Trends",
+      "nature_drug_discovery": "Nature Drug Discovery",
+      "nature_compbio": "Nature Computational Biology",
+      "arxiv_qbio_bm": "arXiv q-bio.BM"
+    },
+    "warnings": [
+      "Nature Drug Discovery: 대상 기간 내 성공한 수집 이력이 없습니다.",
+      "Nature Computational Biology: 대상 기간 내 성공한 수집 이력이 없습니다."
+    ]
+  },
+  "items": [
+    {
+      "source": "bowtiedbiotech",
+      "source_name": "BowTiedBiotech",
+      "source_item_id": "https://bowtiedbiotech.substack.com/p/biotech-market-research-pepg-ep-1158",
+      "channel": "bio-ax",
+      "title": "BIOTECH MARKET RESEARCH $PEPG | Ep. 1158",
+      "url": "https://bowtiedbiotech.substack.com/p/biotech-market-research-pepg-ep-1158",
+      "published_at": "2026-12-29T04:59:02+09:00",
+      "published_ts": 1798487942
+    },
+    {
+      "source": "endpoints",
+      "source_name": "Endpoints News",
+      "source_item_id": "https://endpoints.news/?p=603965",
+      "channel": "bio-ax",
+      "title": "Former HHS spokesperson calls Trump administration 'a joke'",
+      "url": "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
+      "published_at": "2026-12-29T03:00:22+09:00",
+      "published_ts": 1798480822
+    }
+  ],
+  "summary": null
+}
