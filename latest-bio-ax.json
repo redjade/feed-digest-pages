@@ -1,12 +1,12 @@
 {
   "meta": {
-    "digest_date": "2026-12-30",
+    "digest_date": "2026-12-31",
     "channel": "bio-ax",
     "channel_name": "Bio × AX",
-    "window_start": "2026-12-29T05:50:00+09:00",
-    "window_end": "2026-12-30T05:50:00+09:00",
-    "built_at": "2026-12-30T05:52:05+09:00",
-    "item_count": 11,
+    "window_start": "2026-12-30T05:50:00+09:00",
+    "window_end": "2026-12-31T05:50:00+09:00",
+    "built_at": "2026-12-31T05:52:04+09:00",
+    "item_count": 5,
     "source_counts": {
       "decodingbio": 0,
       "medchemash": 0,
@@ -15,11 +15,11 @@
       "asimov_press": 0,
       "bowtiedbiotech": 0,
       "endpoints": 1,
-      "stat_biotech": 0,
+      "stat_biotech": 1,
       "drugdisc_trends": 0,
       "nature_drug_discovery": 0,
       "nature_compbio": 0,
-      "arxiv_qbio_bm": 10
+      "arxiv_qbio_bm": 3
     },
     "source_names": {
       "decodingbio": "Decoding Bio",
@@ -41,121 +41,53 @@
     {
       "source": "endpoints",
       "source_name": "Endpoints News",
-      "source_item_id": "https://endpoints.news/?p=603989",
+      "source_item_id": "https://endpoints.news/?p=604033",
       "channel": "bio-ax",
-      "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
-      "url": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
-      "published_at": "2026-12-30T04:25:45+09:00",
-      "published_ts": 1798572345
+      "title": "Oura refreshes registration filing months after postponing IPO",
+      "url": "https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/",
+      "published_at": "2026-12-31T05:11:10+09:00",
+      "published_ts": 1798661470
+    },
+    {
+      "source": "stat_biotech",
+      "source_name": "STAT Biotech",
+      "source_item_id": "https://www.statnews.com/?p=1565308",
+      "channel": "bio-ax",
+      "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+      "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/",
+      "published_at": "2026-12-30T18:30:00+09:00",
+      "published_ts": 1798623000
     },
     {
       "source": "arxiv_qbio_bm",
       "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.27676v2",
+      "source_item_id": "oai:arXiv.org:2612.46659v1",
       "channel": "bio-ax",
-      "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
-      "url": "https://arxiv.org/abs/2612.27676",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "published_ts": 1798520400
+      "title": "Stronger Baselines for Text-Guided Protein Design",
+      "url": "https://arxiv.org/abs/2612.46659",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "published_ts": 1798606800
     },
     {
       "source": "arxiv_qbio_bm",
       "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.25498v3",
+      "source_item_id": "oai:arXiv.org:2612.46350v1",
       "channel": "bio-ax",
-      "title": "Allosteric pathways revisited: conduction without a dominant path",
-      "url": "https://arxiv.org/abs/2612.25498",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "published_ts": 1798520400
+      "title": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
+      "url": "https://arxiv.org/abs/2612.46350",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "published_ts": 1798606800
     },
     {
       "source": "arxiv_qbio_bm",
       "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.45361v1",
+      "source_item_id": "oai:arXiv.org:2612.45825v1",
       "channel": "bio-ax",
-      "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
-      "url": "https://arxiv.org/abs/2612.45361",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "published_ts": 1798520400
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.44996v1",
-      "channel": "bio-ax",
-      "title": "CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures",
-      "url": "https://arxiv.org/abs/2612.44996",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "published_ts": 1798520400
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.43852v1",
-      "channel": "bio-ax",
-      "title": "Radical-pair spin dynamics as an exactly verifiable hardware benchmark for open-system quantum simulation",
-      "url": "https://arxiv.org/abs/2612.43852",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "published_ts": 1798520400
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.43002v1",
-      "channel": "bio-ax",
-      "title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
-      "url": "https://arxiv.org/abs/2612.43002",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "published_ts": 1798520400
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.42104v1",
-      "channel": "bio-ax",
-      "title": "SPIN-BO: Source-Guided Protein-Protein Interaction Discovery for New Targets",
-      "url": "https://arxiv.org/abs/2612.42104",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "published_ts": 1798520400
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.43806v1",
-      "channel": "bio-ax",
-      "title": "Developability-Guided Antibody Design Using FlashTAP",
-      "url": "https://arxiv.org/abs/2612.43806",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "published_ts": 1798520400
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.43781v1",
-      "channel": "bio-ax",
-      "title": "Mapping geometric attention in protein design with Orbital Attention",
-      "url": "https://arxiv.org/abs/2612.43781",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "published_ts": 1798520400
-    },
-    {
-      "source": "arxiv_qbio_bm",
-      "source_name": "arXiv q-bio.BM",
-      "source_item_id": "oai:arXiv.org:2612.43728v1",
-      "channel": "bio-ax",
-      "title": "Equilibrium Transfer Entropy and Calibrated Simplicial Hodge Diagnostics for Protein Allostery",
-      "url": "https://arxiv.org/abs/2612.43728",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "published_ts": 1798520400
+      "title": "TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models",
+      "url": "https://arxiv.org/abs/2612.45825",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "published_ts": 1798606800
     }
   ],
-  "summary": {
-    "status": "ok",
-    "provider": "agy",
-    "model": "gemini-4-neon-high",
-    "markdown": "### 핵심 흐름\n\n- **단백질·항체 AI 설계의 효율화와 실용화**: 범용 생체분자 역접힘, 인코더 중심의 희소 언어 모델, 기하학적 어텐션 등 아키텍처 최적화 연구와 함께, 개발 가능성 기반 항체 설계 및 신규 타깃 대상 단백질-단백질 상호작용(PPI) 탐색처럼 실제 신약 개발 조건을 반영하는 흐름이 두드러집니다.\n- **물리·실험 결합 시뮬레이션의 확장**: 화학 공간 전반을 다루는 범용 해밀토니안 플로우 맵 기반 분자동역학, 원시 Cryo-EM 데이터에서 전-원자 앙상블을 도출하는 기법, 라디칼 쌍 스핀 동역학을 개방계 양자 시뮬레이션 벤치마크로 활용하는 등 정밀 계산·검증 영역이 넓어지고 있습니다.\n- **단백질 알로스테리 분석의 정교화**: 단일 지배 경로에 의존하지 않는 전도 관점과 평형 전이 엔트로피·심플리셜 호지 진단 등 수리적 도구를 활용해 알로스테리 메커니즘을 재해석하려는 시도가 이어졌습니다.\n- **바이오 산업계 특허 분쟁**: 학술 프리프린트 비중이 압도적인 가운데, 모더나의 특허 소송 항소심 승소 소식이 산업계 주요 이슈로 자리했습니다.\n\n### 종합 의견 및 전망\n\n이번 피드는 계산생물학(q-bio.BM) 연구가 중심을 이루며, 바이오 AI가 모델 구조의 효율화와 물리·실험 데이터(Cryo-EM·동역학) 결합, 그리고 개발 가능성·신규 타깃 탐색 등 실용적 설계 요건으로 빠르게 수렴하고 있음을 보여줍니다. 앞으로도 범용 예측·설계 모델에 정밀한 물리적 동역학과 개발 가능성 지표를 통합하는 방향이 바이오 연구의 핵심 경쟁력이 될 전망입니다.",
-    "error": "",
-    "auth_expired": false,
-    "summarized_at": "2026-12-30T05:53:02+09:00"
-  }
+  "summary": null
 }

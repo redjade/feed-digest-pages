@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "digest_date": "2026-12-31",
+    "channel": "bio-ax",
+    "channel_name": "Bio × AX",
+    "window_start": "2026-12-30T05:50:00+09:00",
+    "window_end": "2026-12-31T05:50:00+09:00",
+    "built_at": "2026-12-31T05:52:04+09:00",
+    "item_count": 5,
+    "source_counts": {
+      "decodingbio": 0,
+      "medchemash": 0,
+      "bitsinbio": 0,
+      "owlposting": 0,
+      "asimov_press": 0,
+      "bowtiedbiotech": 0,
+      "endpoints": 1,
+      "stat_biotech": 1,
+      "drugdisc_trends": 0,
+      "nature_drug_discovery": 0,
+      "nature_compbio": 0,
+      "arxiv_qbio_bm": 3
+    },
+    "source_names": {
+      "decodingbio": "Decoding Bio",
+      "medchemash": "The Curious Wavefunction",
+      "bitsinbio": "Bits in Bio",
+      "owlposting": "Owl Posting",
+      "asimov_press": "Asimov Press",
+      "bowtiedbiotech": "BowTiedBiotech",
+      "endpoints": "Endpoints News",
+      "stat_biotech": "STAT Biotech",
+      "drugdisc_trends": "Drug Discovery Trends",
+      "nature_drug_discovery": "Nature Drug Discovery",
+      "nature_compbio": "Nature Computational Biology",
+      "arxiv_qbio_bm": "arXiv q-bio.BM"
+    },
+    "warnings": []
+  },
+  "items": [
+    {
+      "source": "endpoints",
+      "source_name": "Endpoints News",
+      "source_item_id": "https://endpoints.news/?p=604033",
+      "channel": "bio-ax",
+      "title": "Oura refreshes registration filing months after postponing IPO",
+      "url": "https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/",
+      "published_at": "2026-12-31T05:11:10+09:00",
+      "published_ts": 1798661470
+    },
+    {
+      "source": "stat_biotech",
+      "source_name": "STAT Biotech",
+      "source_item_id": "https://www.statnews.com/?p=1565308",
+      "channel": "bio-ax",
+      "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+      "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/",
+      "published_at": "2026-12-30T18:30:00+09:00",
+      "published_ts": 1798623000
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.46659v1",
+      "channel": "bio-ax",
+      "title": "Stronger Baselines for Text-Guided Protein Design",
+      "url": "https://arxiv.org/abs/2612.46659",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "published_ts": 1798606800
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.46350v1",
+      "channel": "bio-ax",
+      "title": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
+      "url": "https://arxiv.org/abs/2612.46350",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "published_ts": 1798606800
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.45825v1",
+      "channel": "bio-ax",
+      "title": "TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models",
+      "url": "https://arxiv.org/abs/2612.45825",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "published_ts": 1798606800
+    }
+  ],
+  "summary": null
+}
