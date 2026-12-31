@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "digest_date": "2027-01-01",
+    "channel": "bio-ax",
+    "channel_name": "Bio × AX",
+    "window_start": "2026-12-31T05:50:00+09:00",
+    "window_end": "2027-01-01T05:50:00+09:00",
+    "built_at": "2027-01-01T05:52:03+09:00",
+    "item_count": 7,
+    "source_counts": {
+      "decodingbio": 0,
+      "medchemash": 0,
+      "bitsinbio": 0,
+      "owlposting": 0,
+      "asimov_press": 0,
+      "bowtiedbiotech": 2,
+      "endpoints": 2,
+      "stat_biotech": 1,
+      "drugdisc_trends": 0,
+      "nature_drug_discovery": 0,
+      "nature_compbio": 0,
+      "arxiv_qbio_bm": 2
+    },
+    "source_names": {
+      "decodingbio": "Decoding Bio",
+      "medchemash": "The Curious Wavefunction",
+      "bitsinbio": "Bits in Bio",
+      "owlposting": "Owl Posting",
+      "asimov_press": "Asimov Press",
+      "bowtiedbiotech": "BowTiedBiotech",
+      "endpoints": "Endpoints News",
+      "stat_biotech": "STAT Biotech",
+      "drugdisc_trends": "Drug Discovery Trends",
+      "nature_drug_discovery": "Nature Drug Discovery",
+      "nature_compbio": "Nature Computational Biology",
+      "arxiv_qbio_bm": "arXiv q-bio.BM"
+    },
+    "warnings": []
+  },
+  "items": [
+    {
+      "source": "bowtiedbiotech",
+      "source_name": "BowTiedBiotech",
+      "source_item_id": "https://bowtiedbiotech.substack.com/p/the-race-to-human-biology-ep-1160",
+      "channel": "bio-ax",
+      "title": "The Race to Human Biology | Ep. 1160",
+      "url": "https://bowtiedbiotech.substack.com/p/the-race-to-human-biology-ep-1160",
+      "published_at": "2027-01-01T01:30:49+09:00",
+      "published_ts": 1798734649
+    },
+    {
+      "source": "endpoints",
+      "source_name": "Endpoints News",
+      "source_item_id": "https://endpoints.news/?p=604060",
+      "channel": "bio-ax",
+      "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
+      "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+      "published_at": "2027-01-01T00:54:51+09:00",
+      "published_ts": 1798732491
+    },
+    {
+      "source": "endpoints",
+      "source_name": "Endpoints News",
+      "source_item_id": "https://endpoints.news/?p=604049",
+      "channel": "bio-ax",
+      "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+      "url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+      "published_at": "2026-12-31T23:12:16+09:00",
+      "published_ts": 1798726336
+    },
+    {
+      "source": "stat_biotech",
+      "source_name": "STAT Biotech",
+      "source_item_id": "https://www.statnews.com/?p=1566364",
+      "channel": "bio-ax",
+      "title": "STAT+: The top medical advances of 2026",
+      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+      "published_at": "2026-12-31T18:30:00+09:00",
+      "published_ts": 1798709400
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.48764v1",
+      "channel": "bio-ax",
+      "title": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
+      "url": "https://arxiv.org/abs/2612.48764",
+      "published_at": "2026-12-31T14:00:00+09:00",
+      "published_ts": 1798693200
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.47335v1",
+      "channel": "bio-ax",
+      "title": "OFold: Scaling and Balancing Biomolecular Structure Prediction with Geometric MoE",
+      "url": "https://arxiv.org/abs/2612.47335",
+      "published_at": "2026-12-31T14:00:00+09:00",
+      "published_ts": 1798693200
+    },
+    {
+      "source": "bowtiedbiotech",
+      "source_name": "BowTiedBiotech",
+      "source_item_id": "https://bowtiedbiotech.substack.com/p/fda-speed-and-biotech-economics-ep",
+      "channel": "bio-ax",
+      "title": "FDA Speed and Biotech Economics | Ep. 1159",
+      "url": "https://bowtiedbiotech.substack.com/p/fda-speed-and-biotech-economics-ep",
+      "published_at": "2026-12-31T08:33:14+09:00",
+      "published_ts": 1798673594
+    }
+  ],
+  "summary": null
+}

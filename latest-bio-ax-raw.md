@@ -1,22 +1,27 @@
-# 일간 피드 다이제스트 — Bio × AX (2026-12-31)
+# 일간 피드 다이제스트 — Bio × AX (2027-01-01)
 
 - **채널**: Bio × AX (`bio-ax`)
-- **실행 일시**: 2026-12-31 05:52 KST
-- **대상 기간**: 2026-12-30 05:50:00 ~ 2026-12-31 05:50:00 KST
-- **총 수집 건수**: 5건 (Endpoints News 1건, STAT Biotech 1건, arXiv q-bio.BM 3건)
+- **실행 일시**: 2027-01-01 05:52 KST
+- **대상 기간**: 2026-12-31 05:50:00 ~ 2027-01-01 05:50:00 KST
+- **총 수집 건수**: 7건 (BowTiedBiotech 2건, Endpoints News 2건, STAT Biotech 1건, arXiv q-bio.BM 2건)
 
-## Endpoints News (1건)
+## BowTiedBiotech (2건)
 
-- [Oura refreshes registration filing months after postponing IPO](https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/) — 2026-12-31 05:11 KST
+- [The Race to Human Biology | Ep. 1160](https://bowtiedbiotech.substack.com/p/the-race-to-human-biology-ep-1160) — 2027-01-01 01:30 KST
+- [FDA Speed and Biotech Economics | Ep. 1159](https://bowtiedbiotech.substack.com/p/fda-speed-and-biotech-economics-ep) — 2026-12-31 08:33 KST
+
+## Endpoints News (2건)
+
+- [Seres caps 2026 with search for a new home for live biotherapeutics](https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/) — 2027-01-01 00:54 KST
+- [Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway](https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/) — 2026-12-31 23:12 KST
 
 ## STAT Biotech (1건)
 
-- [STAT+: 3 key issues to watch at the FDA in 2027](https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/) — 2026-12-30 18:30 KST
+- [STAT+: The top medical advances of 2026](https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/) — 2026-12-31 18:30 KST
 
-## arXiv q-bio.BM (3건)
+## arXiv q-bio.BM (2건)
 
-- [Stronger Baselines for Text-Guided Protein Design](https://arxiv.org/abs/2612.46659) — 2026-12-30 14:00 KST
-- [EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design](https://arxiv.org/abs/2612.46350) — 2026-12-30 14:00 KST
-- [TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models](https://arxiv.org/abs/2612.45825) — 2026-12-30 14:00 KST
+- [Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments](https://arxiv.org/abs/2612.48764) — 2026-12-31 14:00 KST
+- [OFold: Scaling and Balancing Biomolecular Structure Prediction with Geometric MoE](https://arxiv.org/abs/2612.47335) — 2026-12-31 14:00 KST
 
-> **해당 기간 새 글 없음 (9개 소스)**: Decoding Bio, The Curious Wavefunction, Bits in Bio, Owl Posting, Asimov Press, BowTiedBiotech, Drug Discovery Trends, Nature Drug Discovery, Nature Computational Biology
+> **해당 기간 새 글 없음 (8개 소스)**: Decoding Bio, The Curious Wavefunction, Bits in Bio, Owl Posting, Asimov Press, Drug Discovery Trends, Nature Drug Discovery, Nature Computational Biology
