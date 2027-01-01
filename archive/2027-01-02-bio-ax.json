@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "digest_date": "2027-01-02",
+    "channel": "bio-ax",
+    "channel_name": "Bio × AX",
+    "window_start": "2027-01-01T05:50:00+09:00",
+    "window_end": "2027-01-02T05:50:00+09:00",
+    "built_at": "2027-01-02T05:52:06+09:00",
+    "item_count": 6,
+    "source_counts": {
+      "decodingbio": 0,
+      "medchemash": 0,
+      "bitsinbio": 0,
+      "owlposting": 0,
+      "asimov_press": 0,
+      "bowtiedbiotech": 1,
+      "endpoints": 0,
+      "stat_biotech": 0,
+      "drugdisc_trends": 0,
+      "nature_drug_discovery": 0,
+      "nature_compbio": 0,
+      "arxiv_qbio_bm": 5
+    },
+    "source_names": {
+      "decodingbio": "Decoding Bio",
+      "medchemash": "The Curious Wavefunction",
+      "bitsinbio": "Bits in Bio",
+      "owlposting": "Owl Posting",
+      "asimov_press": "Asimov Press",
+      "bowtiedbiotech": "BowTiedBiotech",
+      "endpoints": "Endpoints News",
+      "stat_biotech": "STAT Biotech",
+      "drugdisc_trends": "Drug Discovery Trends",
+      "nature_drug_discovery": "Nature Drug Discovery",
+      "nature_compbio": "Nature Computational Biology",
+      "arxiv_qbio_bm": "arXiv q-bio.BM"
+    },
+    "warnings": []
+  },
+  "items": [
+    {
+      "source": "bowtiedbiotech",
+      "source_name": "BowTiedBiotech",
+      "source_item_id": "https://bowtiedbiotech.substack.com/p/your-weekly-biotech-news-fix-ep-1161",
+      "channel": "bio-ax",
+      "title": "Your Weekly Biotech News Fix | Ep. 1161",
+      "url": "https://bowtiedbiotech.substack.com/p/your-weekly-biotech-news-fix-ep-1161",
+      "published_at": "2027-01-02T01:30:46+09:00",
+      "published_ts": 1798821046
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2609.24907v2",
+      "channel": "bio-ax",
+      "title": "Nucleosome simulations suggest mechanisms of electrostatically-driven mesoscale chromatin evolution",
+      "url": "https://arxiv.org/abs/2609.24907",
+      "published_at": "2027-01-01T14:00:00+09:00",
+      "published_ts": 1798779600
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2607.05691v2",
+      "channel": "bio-ax",
+      "title": "Where to cut, how deep: BPE and Unigram-LM on chemistry SMILES",
+      "url": "https://arxiv.org/abs/2607.05691",
+      "published_at": "2027-01-01T14:00:00+09:00",
+      "published_ts": 1798779600
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.50359v1",
+      "channel": "bio-ax",
+      "title": "A Structure-Aware Pre-trained Language Model Can Improve RNA Secondary Structure Prediction",
+      "url": "https://arxiv.org/abs/2612.50359",
+      "published_at": "2027-01-01T14:00:00+09:00",
+      "published_ts": 1798779600
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.50318v1",
+      "channel": "bio-ax",
+      "title": "Transposons-endowed chromosome-naive initiation networks delineate transcriptomic identity signatures of development, aging, and aging-associated disorders across 21 human brain regions",
+      "url": "https://arxiv.org/abs/2612.50318",
+      "published_at": "2027-01-01T14:00:00+09:00",
+      "published_ts": 1798779600
+    },
+    {
+      "source": "arxiv_qbio_bm",
+      "source_name": "arXiv q-bio.BM",
+      "source_item_id": "oai:arXiv.org:2612.49822v1",
+      "channel": "bio-ax",
+      "title": "Deep generative modeling of protein-ligand induced fit with Riemannian diffusion bridges",
+      "url": "https://arxiv.org/abs/2612.49822",
+      "published_at": "2027-01-01T14:00:00+09:00",
+      "published_ts": 1798779600
+    }
+  ],
+  "summary": null
+}
